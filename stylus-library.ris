@@ -1,0 +1,6883 @@
+TY  - CONF
+TI  - How Low Should We Go? Understanding the Perception of Latency While Inking
+AU  - Annett, Michelle
+AU  - Ng, Albert
+AU  - Dietz, Paul
+AU  - Bischof, Walter F.
+AU  - Gupta, Anoop
+PY  - 2014
+T2  - Graphics Interface 2014, 167–174
+KW  - 延迟
+KW  - 视觉参照
+KW  - 心理物理
+KW  - 手写笔人因/ink
+UR  - https://graphicsinterface.org/proceedings/gi2014/gi2014-22/
+L1  - https://webdocs.cs.ualberta.ca/~wfb/publications/C-2014-GI-Latency.pdf
+ER  - 
+
+TY  - CONF
+TI  - In the Blink of an Eye: Investigating Latency Perception during Stylus Interaction
+AU  - Ng, Albert
+AU  - Annett, Michelle
+AU  - Dietz, Paul
+AU  - Gupta, Anoop
+AU  - Bischof, Walter F.
+PY  - 2014
+T2  - Proceedings of the SIGCHI Conference on Human Factors in Computing Systems
+SP  - 1103
+EP  - 1112
+DO  - 10.1145/2556288.2557037
+KW  - 延迟
+KW  - 心理物理
+KW  - 原型
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/2556288.2557037
+L1  - https://webdocs.cs.ualberta.ca/~wfb/publications/C-2014-SIGCHI-Latency.pdf
+ER  - 
+
+TY  - CONF
+TI  - Hands, Hover, and Nibs: Understanding Stylus Accuracy on Tablets
+AU  - Annett, Michelle
+AU  - Bischof, Walter F.
+PY  - 2015
+T2  - Graphics Interface 2015, 203–210
+KW  - 悬停
+KW  - 笔尖
+KW  - 精度
+KW  - 腕部支撑
+KW  - 手写笔人因/ink
+UR  - https://graphicsinterface.org/proceedings/gi2015/gi2015-26/
+L1  - https://graphicsinterface.org/wp-content/uploads/gi2015-26.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Exploring and Understanding Unintended Touch during Direct Pen Interaction
+AU  - Annett, Michelle
+AU  - Gupta, Anoop
+AU  - Bischof, Walter F.
+PY  - 2014
+JO  - ACM Transactions on Computer-Human Interaction
+VL  - 21
+IS  - 5
+SP  - 1
+EP  - 39
+DO  - 10.1145/2674915
+KW  - 防误触
+KW  - 双手交互
+KW  - 左利手
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/2674915
+L1  - https://webdocs.cs.ualberta.ca/~wfb/publications/J-2014-Annett-TOCHI.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A Comparative Evaluation of Spatial Targeting Behaviour Patterns for Finger and Stylus Tapping on Mobile Touchscreen Devices
+AU  - Buschek, Daniel
+AU  - Kinshofer, Julia
+AU  - Alt, Florian
+PY  - 2017
+JO  - Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies
+VL  - 1
+IS  - 4
+SP  - 1
+EP  - 21
+DO  - 10.1145/3161160
+KW  - 空间精度
+KW  - 个体差异
+KW  - 屏幕边缘
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/3161160
+L1  - https://www.mmi.ifi.lmu.de/pubdb/publications/pub/buschek2017imwut/buschek2017imwut.pdf
+ER  - 
+
+TY  - CONF
+TI  - Natural Use Profiles for the Pen: An Empirical Exploration of Pressure, Tilt, and Azimuth
+AU  - Xin, Yizhong
+AU  - Bi, Xiaojun
+AU  - Ren, Xiangshi
+PY  - 2012
+T2  - Proceedings of the SIGCHI Conference on Human Factors in Computing Systems
+SP  - 801
+EP  - 804
+DO  - 10.1145/2207676.2208518
+KW  - 笔压
+KW  - 倾斜
+KW  - 方位角
+KW  - 模式切换
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/2207676.2208518
+L1  - https://www3.cs.stonybrook.edu/~xiaojun/pdf/pta.pdf
+ER  - 
+
+TY  - CONF
+TI  - Glissade: Generating Balance Shifting Feedback to Facilitate Auxiliary Digital Pen Input
+AU  - Huang, Kai-Chieh
+AU  - Sun, Chen-Kuo
+AU  - Huang, Da-Yuan
+AU  - Chen, Yu-Chun
+AU  - Chang, Ruei-Che
+AU  - Hsu, Shuo-wen
+AU  - Yang, Chih-Yun
+AU  - Chen, Bing-Yu
+PY  - 2020
+T2  - Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems
+SP  - 1
+EP  - 13
+DO  - 10.1145/3313831.3376505
+KW  - 质心
+KW  - 配重
+KW  - 原型
+KW  - 本体感觉
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/3313831.3376505
+L1  - https://www.csie.ntu.edu.tw/~robin/docs/chi20_huang.pdf
+ER  - 
+
+TY  - CONF
+TI  - The Pen Is Mightier: Understanding Stylus Behaviour While Inking on Tablets
+AU  - Annett, Michelle
+AU  - Anderson, Fraser
+AU  - Bischof, Walter F.
+AU  - Gupta, Anoop
+PY  - 2014
+T2  - Graphics Interface 2014, 193–200
+KW  - 纸屏比较
+KW  - 质性
+KW  - 左利手
+KW  - 书写任务
+KW  - 手写笔人因/ink
+UR  - https://graphicsinterface.org/proceedings/gi2014/gi2014-25/
+L1  - https://sites.ualberta.ca/~wfb/publications/C-2014-GI-Pen.pdf
+ER  - 
+
+TY  - CONF
+TI  - PhantomPen: Virtualization of Pen Head for Digital Drawing Free from Pen Occlusion & Visual Parallax
+AU  - Lee, David
+AU  - Son, KyoungHee
+AU  - Lee, Joon Hyub
+AU  - Bae, Seok-Hyung
+PY  - 2012
+T2  - Proceedings of the 25th annual ACM symposium on User interface software and technology
+SP  - 331
+EP  - 340
+DO  - 10.1145/2380116.2380159
+KW  - 视觉遮挡
+KW  - 视差
+KW  - 精细绘画
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/2380116.2380159
+L1  - https://sketch.kaist.ac.kr/pdf/publications/2012_uist_phantompen.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Spiral Tracing on a Touchscreen Is Influenced by Age, Hand, Implement, and Friction
+AU  - Heintz, Brittany D.
+AU  - Keenan, Kevin G.
+PY  - 2018
+JO  - PLOS ONE
+VL  - 13
+IS  - 2
+SP  - e0191309
+DO  - 10.1371/journal.pone.0191309
+KW  - 摩擦
+KW  - 老年人
+KW  - 运动控制
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1371/journal.pone.0191309
+L1  - https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0191309&type=printable
+ER  - 
+
+TY  - JOUR
+TI  - Holding a Tablet Computer with One Hand: Effect of Tablet Design Features on Biomechanics and Subjective Usability among Users with Small Hands
+AU  - Pereira, Anna
+AU  - Miller, Tevis
+AU  - Huang, Yi-Min
+AU  - Odell, Dan
+AU  - Rempel, David
+PY  - 2013
+JO  - Ergonomics
+VL  - 56
+IS  - 9
+SP  - 1363
+EP  - 1375
+DO  - 10.1080/00140139.2013.820844
+KW  - 笔径
+KW  - 手型
+KW  - 握持
+KW  - 负荷
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1080/00140139.2013.820844
+L1  - https://stacks.cdc.gov/view/cdc/200157/cdc_200157_DS1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - An Electromyographic Study of Two Different Types of Ballpoint Pens: Investigation of a One Hour Writing Operation
+AU  - UDO, Hiroshi
+AU  - OTANI, Toru
+AU  - UDO, Akihiro
+AU  - YOSHINAGA, Fumitaka
+PY  - 2000
+JO  - INDUSTRIAL HEALTH
+VL  - 38
+IS  - 1
+SP  - 47
+EP  - 56
+DO  - 10.2486/indhealth.38.47
+KW  - 长时疲劳
+KW  - 圆珠笔外推
+KW  - 肌电
+KW  - 握区
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.2486/indhealth.38.47
+L1  - https://www.jstage.jst.go.jp/article/indhealth1963/38/1/38_1_47/_pdf
+ER  - 
+
+TY  - CONF
+TI  - Pressure Widgets
+AU  - Ramos, Gonzalo
+AU  - Boulos, Matthew
+AU  - Balakrishnan, Ravin
+PY  - 2004
+T2  - Proceedings of the SIGCHI Conference on Human Factors in Computing Systems
+SP  - 487
+EP  - 494
+DO  - 10.1145/985692.985754
+KW  - 压感
+KW  - 线宽映射
+KW  - 视觉反馈
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/985692.985754
+L1  - https://www.dgp.toronto.edu/public_user/ravin/papers/chi2004_pressurewidgets.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Is Handwriting Performance Affected by the Writing Surface? Comparing Preschoolers’, Second Graders’, and Adults’ Writing Performance on a Tablet vs. Paper
+AU  - Gerth, Sabrina
+AU  - Klassert, Annegret
+AU  - Dolk, Thomas
+AU  - Fliesser, Michael
+AU  - Fischer, Martin H.
+AU  - Nottbusch, Guido
+AU  - Festman, Julia
+PY  - 2016
+JO  - Frontiers in Psychology
+VL  - 7
+DO  - 10.3389/fpsyg.2016.01308
+KW  - 纸屏比较
+KW  - 儿童
+KW  - 自动化
+KW  - 书写质量
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.3389/fpsyg.2016.01308
+L1  - https://www.frontiersin.org/articles/10.3389/fpsyg.2016.01308/pdf
+ER  - 
+
+TY  - JOUR
+TI  - Muscle Activity during Handwriting on a Tablet: An Electromyographic Analysis of the Writing Process in Children and Adults
+AU  - Gerth, Sabrina
+AU  - Festman, Julia
+PY  - 2023
+JO  - Children
+VL  - 10
+IS  - 4
+SP  - 748
+DO  - 10.3390/children10040748
+KW  - 肌电
+KW  - 书写动力学
+KW  - 儿童
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.3390/children10040748
+L1  - https://www.mdpi.com/2227-9067/10/4/748/pdf
+ER  - 
+
+TY  - JOUR
+TI  - 触摸屏书写汉字之工整性与纸张书写相关性实验——以南京市某小学三年级学生为例
+AU  - 黄, 峰
+AU  - 高, 楠楠
+AU  - 仇, 宏斌
+AU  - 李, 艺
+PY  - 2015
+JO  - 中国电化教育，2015(11)，121–126
+KW  - 中文证据
+KW  - 汉字
+KW  - 工整性
+KW  - 手写笔人因/ink
+UR  - https://zdjy.cbpt.cnki.net/portal/journal/portal/client/paper/12a8016c936dbaaa1f96042ed4de7be9
+ER  - 
+
+TY  - JOUR
+TI  - The Role of Size of Input Box, Location of Input Box, Input Method and Display Size in Chinese Handwriting Performance and Preference on Mobile Devices
+AU  - Chen, Zhe
+AU  - Rau, Pei-Luen Patrick
+PY  - 2017
+JO  - Applied Ergonomics
+VL  - 59
+SP  - 215
+EP  - 224
+DO  - 10.1016/j.apergo.2016.08.011
+KW  - 中文证据
+KW  - 输入区域
+KW  - 汉字书写
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1016/j.apergo.2016.08.011
+ER  - 
+
+TY  - JOUR
+TI  - A Study of Inherent Pen Input Modalities for Precision Parameter Manipulations during Trajectory Tasks
+AU  - XIN, Yizhong
+AU  - REN, Xiangshi
+PY  - 2009
+JO  - IEICE Transactions on Information and Systems
+VL  - E92-D
+IS  - 12
+SP  - 2454
+EP  - 2461
+DO  - 10.1587/transinf.E92.D.2454
+KW  - 笔压
+KW  - 倾斜
+KW  - 方位角
+KW  - 滚转
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1587/transinf.E92.D.2454
+L1  - https://www.jstage.jst.go.jp/article/transinf/E92.D/12/E92.D_12_2454/_pdf/-char/en
+ER  - 
+
+TY  - JOUR
+TI  - Performance Study on Touch-Pens Size in Three Screen Tasks
+AU  - Wu, Fong-Gong
+AU  - Luo, Shuyi
+PY  - 2006
+JO  - Applied Ergonomics
+VL  - 37
+IS  - 2
+SP  - 149
+EP  - 158
+DO  - 10.1016/j.apergo.2005.05.011
+KW  - 笔径
+KW  - 长度
+KW  - 人因实验
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1016/j.apergo.2005.05.011
+ER  - 
+
+TY  - JOUR
+TI  - Emotional Factors and Physical Properties of Ballpoint Pens That Affect User Satisfaction: Implications for Pen and Stylus Design
+AU  - Kim, Kyungdoh
+AU  - Proctor, Robert W.
+AU  - Salvendy, Gavriel
+PY  - 2020
+JO  - Applied Ergonomics
+VL  - 85
+SP  - 103067
+DO  - 10.1016/j.apergo.2020.103067
+KW  - 感性工学
+KW  - 质感
+KW  - 配重
+KW  - 圆珠笔外推
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1016/j.apergo.2020.103067
+ER  - 
+
+TY  - JOUR
+TI  - Usability of the Stylus Pen in Mobile Electronic Documentation
+AU  - Park, Eunil
+AU  - Del Pobil, Angel
+AU  - Kwon, Sang
+PY  - 2015
+JO  - Electronics
+VL  - 4
+IS  - 4
+SP  - 922
+EP  - 932
+DO  - 10.3390/electronics4040922
+KW  - 真实任务
+KW  - 笔记
+KW  - 人因实验
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.3390/electronics4040922
+L1  - https://www.mdpi.com/2079-9292/4/4/922/pdf
+ER  - 
+
+TY  - JOUR
+TI  - Effects of Tablet Tilt Angle on Hand and Wrist Muscle Activation During Digital Handwriting: A Cross-Sectional Electromyographic Study in University Students
+AU  - Meng, Shanyuan
+AU  - Koo, Dong-Kyun
+AU  - Kwon, Jung-Won
+PY  - 2026
+JO  - Journal of Clinical Medicine
+VL  - 15
+IS  - 4
+SP  - 1514
+DO  - 10.3390/jcm15041514
+KW  - 姿势
+KW  - 平板倾角
+KW  - 肌电
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.3390/jcm15041514
+L1  - https://www.mdpi.com/2077-0383/15/4/1514/pdf
+ER  - 
+
+TY  - CONF
+TI  - Next-Point Prediction Metrics for Perceived Spatial Errors
+AU  - Nancel, Mathieu
+AU  - Vogel, Daniel
+AU  - De Araujo, Bruno
+AU  - Jota, Ricardo
+AU  - Casiez, Géry
+PY  - 2016
+T2  - Proceedings of the 29th Annual Symposium on User Interface Software and Technology
+SP  - 271
+EP  - 285
+DO  - 10.1145/2984511.2984590
+KW  - 预测
+KW  - 感知误差
+KW  - 定性与量化
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/2984511.2984590
+ER  - 
+
+TY  - CONF
+TI  - Live Sketchnoting Across Platforms: Exploring the Potential and Limitations of Analogue and Digital Tools
+AU  - Fernández Camporro, Marina
+AU  - Marquardt, Nicolai
+PY  - 2020
+T2  - Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems
+SP  - 1
+EP  - 12
+DO  - 10.1145/3313831.3376192
+KW  - 视觉笔记
+KW  - 定性访谈
+KW  - 注意分配
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/3313831.3376192
+L1  - https://discovery.ucl.ac.uk/id/eprint/10112390/1/CHI20%20Submission%20-%20Camera%20Ready%20RPS.pdf
+ER  - 
+
+TY  - RPRT
+TI  - 筆記のブレを利用したデジタルペンの重心の違いによる書き心地推定手法
+AU  - 伊藤, 奈々美
+AU  - 能宗, 巧
+AU  - 瀬崎, 夕陽
+AU  - 関口, 祐豊
+AU  - 中村, 聡史
+AU  - 近藤, 葉乃香
+AU  - 梅澤, 侑己
+AU  - 橋本, 忠樹
+PY  - 2025
+PB  - 情報処理学会研究報告，2025-HCI-215(34)，1–8
+KW  - 直接数字笔
+KW  - 质心
+KW  - 配重
+KW  - 汉字书写
+KW  - 负结果
+KW  - 手写笔人因/ink
+UR  - https://dl.nkmr-lab.org/papers/616
+L1  - https://dl.nkmr-lab.org/papers/616/paper.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The Relation between Pen Force and Pen-Point Kinematics in Handwriting
+AU  - Schomaker, L. R. B.
+AU  - Plamondon, R.
+PY  - 1990
+JO  - Biological Cybernetics
+VL  - 63
+IS  - 4
+SP  - 277
+EP  - 289
+DO  - 10.1007/BF00203451
+KW  - 速度–压力
+KW  - 运动控制
+KW  - 快慢记
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1007/BF00203451
+L1  - https://www.ai.rug.nl/~lambert/papers/pen-pressure.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Observational Models of Graphite Pencil Materials
+AU  - Sousa, Mario Costa
+AU  - Buchanan, John W.
+PY  - 2000
+JO  - Computer Graphics Forum
+VL  - 19
+IS  - 1
+SP  - 27
+EP  - 49
+DO  - 10.1111/1467-8659.00386
+KW  - 石墨
+KW  - 边缘质感
+KW  - 压力–浓淡
+KW  - 渲染
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1111/1467-8659.00386
+L1  - https://ires.cpsc.ucalgary.ca/publ/papers/2000/refs/Costa%20Sousa%20%26%20Buchanan%20%2700.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A Solid Model Based Virtual Hairy Brush
+AU  - Xu, Songhua
+AU  - Tang, Min
+AU  - Lau, Francis
+AU  - Pan, Yunhe
+PY  - 2002
+JO  - Computer Graphics Forum
+VL  - 21
+IS  - 3
+SP  - 299
+EP  - 308
+DO  - 10.1111/1467-8659.00589
+KW  - 书法
+KW  - 笔触渲染
+KW  - 笔锋
+KW  - 方向性
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1111/1467-8659.00589
+L1  - https://i.cs.hku.hk/~songhua/pub/EG02_Blackwell_DigitalLibrary.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Detection and Discrimination of Blur in Edges and Lines
+AU  - Hamerly, James R.
+AU  - Dvorak, Charles A.
+PY  - 1981
+JO  - Journal of the Optical Society of America
+VL  - 71
+IS  - 4
+SP  - 448
+DO  - 10.1364/JOSA.71.000448
+KW  - 视觉心理物理
+KW  - 边缘锐度
+KW  - JND
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1364/JOSA.71.000448
+L1  - https://pub-92a02ae455b849f6b7d7ef6ec43e58b9.r2.dev/publications/Old_T1A1/T1A1.5_97-114.pdf
+ER  - 
+
+TY  - ELEC
+TI  - Brush Behaviors
+AU  - Android Developers
+PY  - 2026
+PB  - Android Developers / Jetpack Ink 技术文档
+KW  - 笔刷引擎
+KW  - 压力–线宽
+KW  - 速度映射
+KW  - 倾角转线宽
+KW  - 手写笔人因/ink
+UR  - https://developer.android.com/agents/skills/jetpack-compose/ink/ink-custom-brush-builder/references/brush-behaviors
+ER  - 
+
+TY  - STAND
+TI  - Pointer Events Level 3
+AU  - World Wide Web Consortium
+PY  - 2026
+PB  - W3C Recommendation, 30 June 2026
+KW  - 传感器
+KW  - 笔迹日志
+KW  - 方位角
+KW  - 工程测量
+KW  - 手写笔人因/ink
+UR  - https://www.w3.org/TR/2026/REC-pointerevents3-20260630/
+ER  - 
+
+TY  - CONF
+TI  - As We May Ink? Learning from Everyday Analog Pen Use to Improve Digital Ink Experiences
+AU  - Riche, Yann
+AU  - Henry Riche, Nathalie
+AU  - Hinckley, Ken
+AU  - Panabaker, Sheri
+AU  - Fuelling, Sarah
+AU  - Williams, Sarah
+PY  - 2017
+T2  - Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems
+SP  - 3241
+EP  - 3253
+DO  - 10.1145/3025453.3025716
+KW  - 日记研究
+KW  - 质性
+KW  - 需求场景
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/3025453.3025716
+L1  - https://www.microsoft.com/en-us/research/wp-content/uploads/2017/04/riche-chi2017.pdf
+ER  - 
+
+TY  - JOUR
+TI  - 不同视觉反馈对笔倾斜输入性能的影响
+AU  - 辛, 义忠
+AU  - 刘, 若男
+AU  - 李, 岩
+PY  - 2017
+JO  - 计算机辅助设计与图形学学报，29(8)
+KW  - 中文证据
+KW  - 倾斜
+KW  - 视觉反馈
+KW  - 手写笔人因/ink
+UR  - https://www.jcad.cn/article/id/3c63de0e-cf25-41c9-abf6-242ab2d0316f
+ER  - 
+
+TY  - JOUR
+TI  - Analysis of the Pen Pressure and Grip Force Signal during Basic Drawing Tasks: The Timing and Speed Changes Impact Drawing Characteristics
+AU  - Gatouillat, Arthur
+AU  - Dumortier, Antoine
+AU  - Perera, Subashan
+AU  - Badr, Youakim
+AU  - Gehin, Claudine
+AU  - Sejdić, Ervin
+PY  - 2017
+JO  - Computers in Biology and Medicine
+VL  - 87
+SP  - 124
+EP  - 131
+DO  - 10.1016/j.compbiomed.2017.05.020
+KW  - 速度–压力
+KW  - 握力
+KW  - 速度准确权衡
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1016/j.compbiomed.2017.05.020
+ER  - 
+
+TY  - CONF
+TI  - A Comparison of Input Devices in Elemental Pointing and Dragging Tasks
+AU  - MacKenzie, I. Scott
+AU  - Sellen, Abigail
+AU  - Buxton, William A. S.
+PY  - 1991
+T2  - Proceedings of the SIGCHI conference on Human factors in computing systems Reaching through technology - CHI '91
+SP  - 161
+EP  - 166
+DO  - 10.1145/108844.108868
+KW  - 菲茨定律
+KW  - 点按
+KW  - 速度准确权衡
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/108844.108868
+L1  - https://www.yorku.ca/mack/p161-mackenzie.pdf
+ER  - 
+
+TY  - CONF
+TI  - Beyond Fitts’ Law: Models for Trajectory-Based HCI Tasks
+AU  - Accot, Johnny
+AU  - Zhai, Shumin
+PY  - 1997
+T2  - Proceedings of the ACM SIGCHI Conference on Human factors in computing systems
+SP  - 295
+EP  - 302
+DO  - 10.1145/258549.258760
+KW  - 轨迹律
+KW  - 描线
+KW  - 运动控制
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/258549.258760
+L1  - https://research.cs.vt.edu/ns/cs5724papers/2.humanperf.fitts.accot.beyondfitts.pdf
+ER  - 
+
+TY  - CONF
+TI  - 1€ Filter: A Simple Speed-Based Low-Pass Filter for Noisy Input in Interactive Systems
+AU  - Casiez, Géry
+AU  - Roussel, Nicolas
+AU  - Vogel, Daniel
+PY  - 2012
+T2  - Proceedings of the SIGCHI Conference on Human Factors in Computing Systems
+SP  - 2527
+EP  - 2530
+DO  - 10.1145/2207676.2208639
+KW  - 平滑
+KW  - 抖动
+KW  - 速度–时延
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/2207676.2208639
+L1  - https://gery.casiez.net/publications/CHI2012-casiez.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Make a Note of It: Comparison in Longhand, Keyboard, and Stylus Note-Taking Techniques
+AU  - Shell, Madelynn D.
+AU  - Strouth, Maranda
+AU  - Reynolds, Alexandria M.
+PY  - 2021
+JO  - Learning Assistance Review
+KW  - 课堂笔记
+KW  - 注意与记忆
+KW  - 生态效标
+KW  - 手写笔人因/ink
+UR  - https://eric.ed.gov/?id=EJ1317169
+L1  - https://files.eric.ed.gov/fulltext/EJ1317169.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Measuring the Tilt and Slant of Chinese Handwriting in Primary School Students: A Computerized Approach
+AU  - Li, Monica M. Q.
+AU  - Leung, Howard
+AU  - Li, Tim M. H.
+AU  - Li-Tsang, Cecilia W. P.
+PY  - 2019
+JO  - PLOS ONE
+VL  - 14
+IS  - 11
+SP  - e0223485
+DO  - 10.1371/journal.pone.0223485
+KW  - 中文证据
+KW  - 字形
+KW  - 运动学
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1371/journal.pone.0223485
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC6827900.1/PMC6827900.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Development and Preliminary Evaluation of a Computer-Assisted Assessment Tool for Chinese Prewriting Skills in Preschoolers
+AU  - Liu, Zhongling
+AU  - Wu, Dan
+AU  - Peng, Shaotong
+AU  - Dong, Chuanfei
+AU  - Huo, Yanyan
+AU  - Zhang, Yuanyuan
+AU  - Zhang, Jinmeng
+AU  - Zhong, Wei
+AU  - Liu, Duo
+AU  - Chen, Jinjin
+PY  - 2026
+JO  - Frontiers in Psychology
+VL  - 17
+DO  - 10.3389/fpsyg.2026.1793395
+KW  - 中文证据
+KW  - 模型验证
+KW  - 视觉运动整合
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.3389/fpsyg.2026.1793395
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC13245145.1/PMC13245145.1.pdf
+ER  - 
+
+TY  - CONF
+TI  - Digital Pen: Four Rounds of Ethnographic and Field Research
+AU  - Chapman, Christopher N.
+AU  - Lahav, Michal
+AU  - Burgess, Susan
+PY  - 2009
+T2  - 2009 42nd Hawaii International Conference on System Sciences
+SP  - 1
+EP  - 10
+DO  - 10.1109/HICSS.2009.162
+KW  - 民族志
+KW  - 日常使用
+KW  - 工作流
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1109/HICSS.2009.162
+L1  - https://quantuxbook.com/papers/REPRINT-chapman-lahav-burgess-HICSS-2009-digital-pen.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The Effects of Auditory Cues and Weighted Pens on Handwriting in Individuals with Parkinson’s Disease
+AU  - Latimer, Nicole
+AU  - Reelfs, Anna
+AU  - Halbert, Jamie
+AU  - Hansen, Julia
+AU  - Miller, Ashley
+AU  - Barton, Chloe
+AU  - Stuhr, Jamie
+AU  - Zaman, Andrew
+AU  - Stegemöller, Elizabeth L.
+PY  - 2024
+JO  - Journal of Hand Therapy
+VL  - 37
+IS  - 1
+SP  - 144
+EP  - 152
+DO  - 10.1016/j.jht.2023.08.004
+KW  - 无障碍
+KW  - 配重
+KW  - 纸笔外推
+KW  - 听觉线索
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1016/j.jht.2023.08.004
+ER  - 
+
+TY  - JOUR
+TI  - Adapting to the Surface: A Comparison of Handwriting Measures When Writing on a Tablet Computer and on Paper
+AU  - Gerth, Sabrina
+AU  - Dolk, Thomas
+AU  - Klassert, Annegret
+AU  - Fliesser, Michael
+AU  - Fischer, Martin H.
+AU  - Nottbusch, Guido
+AU  - Festman, Julia
+PY  - 2016
+JO  - Human Movement Science
+VL  - 48
+SP  - 62
+EP  - 73
+DO  - 10.1016/j.humov.2016.04.006
+KW  - 纸屏比较
+KW  - 适应
+KW  - 运动学
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1016/j.humov.2016.04.006
+ER  - 
+
+TY  - JOUR
+TI  - Pen Pressure Control in Trajectory-Based Interaction
+AU  - Yin, Jibin
+AU  - Ren, Xiangshi
+AU  - Zhai, Shumin
+PY  - 2010
+JO  - Behaviour &amp; Information Technology
+VL  - 29
+IS  - 2
+SP  - 137
+EP  - 148
+DO  - 10.1080/01449290902904733
+KW  - 压感
+KW  - 运动控制
+KW  - 线宽跟踪
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1080/01449290902904733
+L1  - https://www.tandfonline.com/doi/pdf/10.1080/01449290902904733
+ER  - 
+
+TY  - JOUR
+TI  - Effects of Pen Design on Drawing and Writing Performance
+AU  - Goonetilleke, Ravindra S.
+AU  - Hoffmann, Errol R.
+AU  - Luximon, Ameersing
+PY  - 2009
+JO  - Applied Ergonomics
+VL  - 40
+IS  - 2
+SP  - 292
+EP  - 301
+DO  - 10.1016/j.apergo.2008.04.015
+KW  - 中文样本
+KW  - 笔杆截面
+KW  - 舒适
+KW  - 描线
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1016/j.apergo.2008.04.015
+L1  - https://repository.hkust.edu.hk/ir/bitstream/1783.1-3458/1/pen.pdf
+ER  - 
+
+TY  - CONF
+TI  - Hand Occlusion with Tablet-sized Direct Pen Input
+AU  - Vogel, Daniel
+AU  - Cudmore, Matthew
+AU  - Casiez, Géry
+AU  - Balakrishnan, Ravin
+AU  - Keliher, Liam
+PY  - 2009
+T2  - Proceedings of the SIGCHI Conference on Human Factors in Computing Systems
+SP  - 557
+EP  - 566
+DO  - 10.1145/1518701.1518787
+KW  - 遮挡
+KW  - 手部几何
+KW  - 可见性
+KW  - 手写笔人因/ink
+UR  - https://doi.org/10.1145/1518701.1518787
+L1  - https://www.dgp.toronto.edu/~ravin/papers/chi2009_occlusion.pdf
+ER  - 
+
+TY  - CONF
+TI  - RealPen: Providing Realism in Handwriting Tasks on Touch Surfaces using Auditory-Tactile Feedback
+AU  - Cho, Youngjun
+AU  - Bianchi, Andrea
+AU  - Marquardt, Nicolai
+AU  - Bianchi-Berthouze, Nadia
+PY  - 2016
+T2  - Proceedings of the 29th Annual Symposium on User Interface Software and Technology
+SP  - 195
+EP  - 205
+DO  - 10.1145/2984511.2984550
+KW  - 声音
+KW  - 振动
+KW  - 多感官
+KW  - 主动笔
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1145/2984511.2984550
+L1  - https://make.kaist.ac.kr/files/2016/Cho_RealPen_UIST16.pdf
+ER  - 
+
+TY  - RPRT
+TI  - 書き心地の改善に向けたペン先の摩擦が筆記のブレに及ぼす影響
+AU  - 能宗, 巧
+AU  - 瀬崎, 夕陽
+AU  - 小林, 沙利
+AU  - 関口, 祐豊
+AU  - 中村, 聡史
+AU  - 近藤, 葉乃香
+AU  - 梅澤, 侑己
+AU  - 橋本, 忠樹
+PY  - 2025
+PB  - IPSJ SIG Technical Report, 2025-HCI-211(15)
+KW  - 笔尖
+KW  - 摩擦
+KW  - 汉字
+KW  - 定量
+KW  - 感官评价
+KW  - 手写笔人因/haptic
+UR  - https://ipsj.ixsq.nii.ac.jp/records/241827
+L1  - https://dl.nkmr-lab.org/papers/547/paper.pdf
+ER  - 
+
+TY  - CONF
+TI  - Improvement of Writing Experience for Pen-input Devices by means of Textured Glass Surfaces
+AU  - Fujita, Naoki
+AU  - Kinoshita, Takumi
+AU  - Iwao, Masaru
+AU  - Masuda, Noriaki
+AU  - Nakanishi, Yoshitaka
+PY  - 2022
+T2  - Proceedings of the International Display Workshops
+SP  - 1136
+DO  - 10.36463/idw.2022.1136
+KW  - 摩擦
+KW  - 笔尖
+KW  - 纹理玻璃
+KW  - 台架
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.36463/idw.2022.1136
+L1  - https://pub-files.atlas.jp/fs/public/idw2022/ver_1/abstract/en/INP5-02.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Friction control of elastic materials on glass by means of textured surfaces
+AU  - Fujita, Naoki
+AU  - Kinoshita, Takumi
+AU  - Iwao, Masaru
+AU  - Masuda, Noriaki
+AU  - Nakanishi, Yoshitaka
+PY  - 2022
+JO  - Scientific Reports
+VL  - 12
+IS  - 1
+DO  - 10.1038/s41598-022-19338-7
+KW  - 摩擦
+KW  - 表面材料
+KW  - 台架
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1038/s41598-022-19338-7
+L1  - https://www.nature.com/articles/s41598-022-19338-7.pdf
+ER  - 
+
+TY  - JOUR
+TI  - User experience of a stylus pen that can provide the texture of pen and paper
+AU  - Ahn, Jinho
+AU  - Park, Kyeongjin
+AU  - Kim, Kyungdoh
+PY  - 2019
+JO  - South African Journal of Industrial Engineering
+VL  - 30
+IS  - 2
+DO  - 10.7166/30-2-2078
+KW  - 被动质感
+KW  - 任务绩效
+KW  - 偏好
+KW  - 绘画
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.7166/30-2-2078
+ER  - 
+
+TY  - JOUR
+TI  - FeelPen: A Haptic Stylus Displaying Multimodal Texture Feels on Touchscreens
+AU  - Kodak, Bence L.
+AU  - Vardar, Yasemin
+PY  - 2023
+JO  - IEEE/ASME Transactions on Mechatronics
+VL  - 28
+IS  - 5
+SP  - 2930
+EP  - 2940
+DO  - 10.1109/TMECH.2023.3264787
+KW  - 振动
+KW  - 顺应性
+KW  - 温度
+KW  - 多感官
+KW  - 质感
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1109/TMECH.2023.3264787
+L1  - https://pure.tudelft.nl/ws/portalfiles/portal/166892041/FeelPen_A_Haptic_Stylus_Displaying_Multimodal_Texture_Feels_on_Touchscreens.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Characterizing Detection Thresholds for Six Orthogonal Modes of Vibrotactile Display Via Stylus With Precision Grasp
+AU  - Zhang, Ruisi
+AU  - Abbott, Jake J.
+PY  - 2022
+JO  - IEEE Transactions on Haptics
+VL  - 15
+IS  - 1
+SP  - 164
+EP  - 177
+DO  - 10.1109/TOH.2021.3109078
+KW  - 振动阈值
+KW  - 方向
+KW  - 心理物理
+KW  - 配重
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1109/TOH.2021.3109078
+L1  - https://mmrobotics.mech.utah.edu/wp-content/uploads/2023/01/Zhang_TOH22.pdf
+ER  - 
+
+TY  - CONF
+TI  - EV-Pen: Leveraging Electrovibration Haptic Feedback in Pen Interaction
+AU  - Wang, Qinglong
+AU  - Ren, Xiangshi
+AU  - Sarcar, Sayan
+AU  - Sun, Xiaoying
+PY  - 2016
+T2  - Proceedings of the 2016 ACM International Conference on Interactive Surfaces and Spaces
+SP  - 57
+EP  - 66
+DO  - 10.1145/2992154.2992161
+KW  - 电振
+KW  - 摩擦
+KW  - 定性
+KW  - 引导
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1145/2992154.2992161
+L1  - https://sayansarcar.github.io/pubs/iss2016.pdf
+ER  - 
+
+TY  - CONF
+TI  - Enhancing Pen-based Interaction using Electrovibration and Vibration Haptic Feedback
+AU  - Wang, Qinglong
+AU  - Ren, Xiangshi
+AU  - Sun, Xiaoying
+PY  - 2017
+T2  - Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems
+SP  - 3746
+EP  - 3750
+DO  - 10.1145/3025453.3025555
+KW  - 电振
+KW  - 机械振动
+KW  - 离散反馈
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1145/3025453.3025555
+L1  - https://dl.acm.org/doi/pdf/10.1145/3025453.3025555
+ER  - 
+
+TY  - CONF
+TI  - Fast-Response Pen-Type Interface for Reproduce a Realism Pen-on-Paper Experience
+AU  - Watanabe, Ryota
+AU  - Yamazaki, Yoichi
+AU  - Imura, Masataka
+PY  - 2022
+T2  - Communications in Computer and Information Science
+SP  - 71
+EP  - 78
+DO  - 10.1007/978-3-031-06388-6_10
+KW  - 触觉延迟
+KW  - 速度
+KW  - 振动渲染
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1007/978-3-031-06388-6_10
+L1  - https://ist.ksc.kwansei.ac.jp/~nagata/data/2022_watanabe_HCII2022.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Multisensory texture exploration at the tip of the pen
+AU  - Rocchesso, D.
+AU  - Delle Monache, S.
+AU  - Papetti, S.
+PY  - 2016
+JO  - International Journal of Human-Computer Studies
+VL  - 85
+SP  - 47
+EP  - 56
+DO  - 10.1016/j.ijhcs.2015.07.005
+KW  - 听触视
+KW  - 虚拟纹理
+KW  - 行为
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1016/j.ijhcs.2015.07.005
+L1  - https://air.unimi.it/retrieve/c68e09e1-b295-4d35-b160-578c23408dc0/1-s2.0-S1071581915001238-main.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Influence of Auditory Feedback on the Efficiency of Simple Writing Tasks
+AU  - Kim, Junghyun
+AU  - Hashida, Tomoko
+AU  - Ohtani, Tomoko
+AU  - Naemura, Takeshi
+PY  - 2012
+JO  - Transactions of the Virtual Reality Society of Japan
+DO  - 10.18974/tvrsj.17.3_289
+KW  - 声音
+KW  - 汉字
+KW  - 纸笔外推
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.18974/tvrsj.17.3_289
+L1  - https://www.jstage.jst.go.jp/article/tvrsj/17/3/17_KJ00008229178/_pdf/-char/en
+ER  - 
+
+TY  - JOUR
+TI  - A Natural Sonification Mapping for Handwriting
+AU  - Gross-Vogt, Katharina
+AU  - Rachdi, Noah
+AU  - Frank, Matthias
+PY  - 2024
+JO  - Journal of the Audio Engineering Society
+VL  - 72
+IS  - 5
+SP  - 290
+EP  - 298
+DO  - 10.17743/jaes.2022.0148
+KW  - 声音
+KW  - 听觉映射
+KW  - 绘画
+KW  - 书写
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.17743/jaes.2022.0148
+L1  - https://s3.amazonaws.com/kajabi-storefronts-production/file-uploads/sites/21391/downloads/de2ca2-cc87-725b-8e18-8fbb675862a_Natural_sonification_handwriting_2024_1_.pdf
+ER  - 
+
+TY  - THES
+TI  - 擬似筆記音フィードバックを利用したタブレット上での筆記体験の向上
+AU  - Chai, Qi
+PY  - 2021
+PB  - Keio University Graduate School of Media Design
+KW  - 声音
+KW  - 定性
+KW  - 平板
+KW  - 负结果
+KW  - 手写笔人因/haptic
+UR  - https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=KO40001001-00002021-0860
+ER  - 
+
+TY  - JOUR
+TI  - “Let Me Hear Your Handwriting!” Evaluating the Movement Fluency from Its Sonification
+AU  - Danna, Jérémy
+AU  - Paz-Villagrán, Vietminh
+AU  - Gondre, Charles
+AU  - Aramaki, Mitsuko
+AU  - Kronland-Martinet, Richard
+AU  - Ystad, Sølvi
+AU  - Velay, Jean-Luc
+PY  - 2015
+JO  - PLOS ONE
+VL  - 10
+IS  - 6
+SP  - e0128388
+DO  - 10.1371/journal.pone.0128388
+KW  - 声音
+KW  - 听觉显示
+KW  - 流畅性
+KW  - 可解释性
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1371/journal.pone.0128388
+L1  - https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0128388&type=printable
+ER  - 
+
+TY  - CONF
+TI  - Modeling and Sonifying Pen Strokes on Surfaces
+AU  - Müller-Tomfelde, Christian
+AU  - Münch, Tobias
+PY  - 2001
+T2  - International Conference on Digital Audio Effects (DAFx-01)
+KW  - 机械声
+KW  - 落笔
+KW  - 摩擦音
+KW  - 声合成
+KW  - 手写笔人因/haptic
+UR  - https://www.dafx.de/paper-archive/details/w03fQ8kxQrFOVQwuKR3OIA
+L1  - https://www.dafx.de/paper-archive/2001/papers/m%C3%BCller-tomfelde_b.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Perception-Aware Modeling and Fabrication of Digital Drawing Tools
+AU  - Piovarči, Michal
+AU  - Levin, David I. W.
+AU  - Kaufman, Danny M.
+AU  - Didyk, Piotr
+PY  - 2018
+JO  - ACM Transactions on Graphics
+VL  - 37
+IS  - 4
+SP  - 1
+EP  - 15
+DO  - 10.1145/3197517.3201322
+KW  - 知觉空间
+KW  - 摩擦
+KW  - 笔尖设计
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1145/3197517.3201322
+L1  - https://dannykaufman.io/projects/Stylus/stylus-paper.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Fabrication-in-the-Loop Co-Optimization of Surfaces and Styli for Drawing Haptics
+AU  - Piovarči, Michal
+AU  - Kaufman, Danny M.
+AU  - Levin, David I. W.
+AU  - Didyk, Piotr
+PY  - 2020
+JO  - ACM Transactions on Graphics
+VL  - 39
+IS  - 4
+DO  - 10.1145/3386569.3392467
+KW  - 笔尖
+KW  - 屏膜
+KW  - 共同优化
+KW  - 建模
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1145/3386569.3392467
+L1  - https://www.pdf.inf.usi.ch/projects/SurfaceStylusCoOpt/SurfaceStylusCoOpt.pdf
+ER  - 
+
+TY  - JOUR
+TI  - HaptiStylus: A Novel Stylus for Conveying Movement and Rotational Torque Effects
+AU  - Arasan, Atakan
+AU  - Basdogan, Cagatay
+AU  - Sezgin, Tevfik Metin
+PY  - 2016
+JO  - IEEE Computer Graphics and Applications
+VL  - 36
+IS  - 1
+SP  - 30
+EP  - 41
+DO  - 10.1109/MCG.2015.48
+KW  - 振动
+KW  - 方向编码
+KW  - 转矩
+KW  - 马达
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1109/MCG.2015.48
+L1  - https://ku-people.s3.eu-west-1.amazonaws.com/cdn/files/Mysite/cbasdogan/HaptiStylus_2016.pdf
+ER  - 
+
+TY  - CONF
+TI  - Haptic Pen: A Tactile Feedback Stylus for Touch Screens
+AU  - Lee, Johnny C.
+AU  - Dietz, Paul H.
+AU  - Leigh, Darren
+AU  - Yerazunis, William S.
+AU  - Hudson, Scott E.
+PY  - 2004
+T2  - Proceedings of the 17th annual ACM symposium on User interface software and technology
+SP  - 291
+EP  - 294
+DO  - 10.1145/1029632.1029682
+KW  - 点击
+KW  - 瞬态振动
+KW  - 动作确认
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1145/1029632.1029682
+L1  - https://merl.com/publications/docs/TR2004-133.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Effect of 2.5D haptic feedback on virtual object perception via a stylus
+AU  - Kim, Gyuwon
+AU  - Hwang, Donghyun
+AU  - Park, Jaeyoung
+PY  - 2021
+JO  - Scientific Reports
+VL  - 11
+IS  - 1
+DO  - 10.1038/s41598-021-98589-2
+KW  - 皮肤拉伸
+KW  - 振动
+KW  - 速度准确权衡
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1038/s41598-021-98589-2
+L1  - https://www.nature.com/articles/s41598-021-98589-2.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Feeling textures through a probe: Effects of probe and surface geometry and exploratory factors
+AU  - Klatzky, Roberta L.
+AU  - Lederman, Susan J.
+AU  - Hamilton, Cheryl
+AU  - Grindley, Molly
+AU  - Swendsen, Robert H.
+PY  - 2003
+JO  - Perception &amp; Psychophysics
+VL  - 65
+IS  - 4
+SP  - 613
+EP  - 631
+DO  - 10.3758/BF03194587
+KW  - 工具中介触觉
+KW  - 感知觉理论
+KW  - 心理物理
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.3758/BF03194587
+L1  - https://link.springer.com/content/pdf/10.3758/BF03194587.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Audiotactile interactions in roughness perception
+AU  - Guest, Steve
+AU  - Catmur, Caroline
+AU  - Lloyd, Donna
+AU  - Spence, Charles
+PY  - 2002
+JO  - Experimental Brain Research
+VL  - 146
+IS  - 2
+SP  - 161
+EP  - 171
+DO  - 10.1007/s00221-002-1164-z
+KW  - 多感官
+KW  - 粗糙度
+KW  - 听触整合
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1007/s00221-002-1164-z
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting on a tablet screen: Role of visual and proprioceptive feedback in the control of movement by children and adults
+AU  - Guilbert, Jessica
+AU  - Alamargot, Denis
+AU  - Morin, Marie-France
+PY  - 2019
+JO  - Human Movement Science
+VL  - 65
+SP  - 30
+EP  - 41
+DO  - 10.1016/j.humov.2018.09.001
+KW  - 视觉反馈
+KW  - 本体感觉
+KW  - 运动控制
+KW  - 学习
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1016/j.humov.2018.09.001
+ER  - 
+
+TY  - JOUR
+TI  - 正円のトレースを対象としたスタイラスとシャープペンシルの筆記性の比較
+AU  - 木村, 美南子
+AU  - 土井, 幸輝
+AU  - 西村, 崇宏
+AU  - 杉山, 拓登
+AU  - 井野, 秀一
+PY  - 2025
+JO  - 人間生活工学
+DO  - 10.32159/ningenseikatsukogaku.26.2_56
+KW  - 笔迹偏差
+KW  - 熟悉度
+KW  - 描摹
+KW  - 真实性
+KW  - 手写笔人因/haptic
+UR  - https://www.jstage.jst.go.jp/article/ningenseikatsukogaku/26/2/26_56/_article/-char/ja
+L1  - https://www.jstage.jst.go.jp/article/ningenseikatsukogaku/26/2/26_56/_pdf/-char/ja
+ER  - 
+
+TY  - CONF
+TI  - Pen-Shaped Interface with Writing-Like Haptic Feedback by Vibration
+AU  - Ohsuga, Seiya
+AU  - Imura, Masataka
+AU  - Itoh, Yuichi
+AU  - Kishino, Fumio
+PY  - 2016
+T2  - 情報処理学会 インタラクション 2016
+KW  - 振动
+KW  - 设备原型
+KW  - 纸笔参照
+KW  - 手写笔人因/haptic
+UR  - https://www.interaction-ipsj.org/proceedings/2016/data/pdf/3A01.pdf
+L1  - https://www.interaction-ipsj.org/proceedings/2016/data/pdf/3A01.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Friction behaviors of elastic materials sliding on textured glass surfaces
+AU  - Fujita, Naoki
+AU  - Yamaguchi, Hajime
+AU  - Kinoshita, Takumi
+AU  - Iwao, Masaru
+AU  - Nakanishi, Yoshitaka
+PY  - 2022
+JO  - Tribology International
+VL  - 171
+SP  - 107539
+DO  - 10.1016/j.triboint.2022.107539
+KW  - 笔尖
+KW  - 材料
+KW  - 纹理玻璃
+KW  - 摩擦
+KW  - 台架
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1016/j.triboint.2022.107539
+ER  - 
+
+TY  - JOUR
+TI  - VNSTYLUS: A Haptic Stylus With Variable Tip Compliance
+AU  - Kara, Ozdemir Can
+AU  - Patoglu, Volkan
+PY  - 2020
+JO  - IEEE Transactions on Haptics
+VL  - 13
+IS  - 4
+SP  - 777
+EP  - 790
+DO  - 10.1109/TOH.2020.2967694
+KW  - 顺应性
+KW  - 力位移
+KW  - 笔尖
+KW  - 材料
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1109/TOH.2020.2967694
+ER  - 
+
+TY  - JOUR
+TI  - Contactless Kinesthetic Feedback to Support Handwriting Using Magnetic Force
+AU  - Korres, Georgios
+AU  - Park, Wanjoo
+AU  - Eid, Mohamad
+PY  - 2021
+JO  - IEEE Transactions on Haptics
+VL  - 14
+IS  - 4
+SP  - 825
+EP  - 834
+DO  - 10.1109/TOH.2021.3083702
+KW  - 动觉
+KW  - 运动控制
+KW  - 辅助书写
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1109/TOH.2021.3083702
+L1  - https://static1.squarespace.com/static/6107a7d096fb9b6abeaed5e8/t/610fd954b6c78c0c2e6ff272/1628428642093/Contactless%2BKinesthetic%2BFeedback%2Bto%2BSupport%2BHandwriting%2BUsing%2BMagnetic%2BForce.pdf
+ER  - 
+
+TY  - CONF
+TI  - Reflective Haptics: Haptic Augmentation of GUIs through Frictional Actuation of Stylus-Based Interactions
+AU  - Hemmert, Fabian
+AU  - Müller, Alexander
+AU  - Jagodzinski, Ron
+AU  - Wintergerst, Götz
+AU  - Joost, Gesche
+PY  - 2010
+T2  - Adjunct proceedings of the 23nd annual ACM symposium on User interface software and technology
+SP  - 383
+EP  - 384
+DO  - 10.1145/1866218.1866231
+KW  - 主动摩擦
+KW  - 笔尖
+KW  - 机理
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1145/1866218.1866231
+L1  - https://www.fabianhemmert.de/download/hemmert2010l_uist10_reflectivehaptics.pdf
+ER  - 
+
+TY  - CONF
+TI  - LibreVibPen: Enhancing Stylus Interaction with Real-Time Haptic Feedback on Large Touch Screens
+AU  - Jiang, Shengsheng
+AU  - He, Jian
+AU  - Cao, Rongqi
+AU  - Zhen, Yifan
+AU  - Pan, Yiheng
+PY  - 2026
+T2  - Communications in Computer and Information Science
+SP  - 210
+EP  - 225
+DO  - 10.1007/978-981-92-3991-7_15
+KW  - 振动
+KW  - 线性谐振致动器
+KW  - 大屏
+KW  - 中国研究
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1007/978-981-92-3991-7_15
+ER  - 
+
+TY  - JOUR
+TI  - FinViPen: enhancing Stylus interaction with fine-grained vibratory haptic feedback on large-format touch screen
+AU  - He, Jian
+AU  - Jiang, Shengsheng
+AU  - Su, Haoru
+AU  - Cao, Rongqi
+AU  - Zhen, Yifan
+AU  - Pan, Yiheng
+PY  - 2026
+JO  - CCF Transactions on Pervasive Computing and Interaction
+VL  - 8
+IS  - 3
+SP  - 436
+EP  - 450
+DO  - 10.1007/s42486-026-00228-0
+KW  - 中国研究
+KW  - 振动
+KW  - 音圈
+KW  - 拟真
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1007/s42486-026-00228-0
+ER  - 
+
+TY  - JOUR
+TI  - MH-Pen: A Pen-Type Multi-Mode Haptic Interface for Touch Screens Interaction
+AU  - Chen, Dapeng
+AU  - Song, Aiguo
+AU  - Tian, Lei
+AU  - Yu, Yuqing
+AU  - Zhu, Lifeng
+PY  - 2018
+JO  - IEEE Transactions on Haptics
+SP  - 1
+EP  - 1
+DO  - 10.1109/TOH.2018.2826551
+KW  - 中国研究
+KW  - 力反馈
+KW  - 磁流变
+KW  - 音圈
+KW  - 手写笔人因/haptic
+UR  - https://doi.org/10.1109/TOH.2018.2826551
+ER  - 
+
+TY  - JOUR
+TI  - Attractive Quality and Must-Be Quality
+AU  - Kano, Noriaki
+AU  - Seraku, Nobuhiko
+AU  - Takahashi, Fumio
+AU  - Tsuji, Shin-ichi
+PY  - 1984
+JO  - Quality (JSQC)
+DO  - 10.20684/quality.14.2_147
+KW  - 需求
+KW  - Kano
+KW  - 手写笔人因/methods
+UR  - https://www.jstage.jst.go.jp/article/quality/14/2/14_KJ00002952366/_article
+ER  - 
+
+TY  - JOUR
+TI  - Kano’s Methods for Understanding Customer-defined Quality
+AU  - Berger, Charles
+AU  - Blauth, Robert
+AU  - Boger, David
+AU  - Bolster, Christopher
+AU  - Burchill, Gary
+AU  - DuMouchel, William
+AU  - Pouliot, Fred
+AU  - Richter, Reinhart
+AU  - Rubinoff, Allan
+AU  - Shen, Diane
+AU  - Timko, Mike
+AU  - Walden, David
+PY  - 1993
+JO  - Center for Quality of Management Journal
+KW  - 需求
+KW  - Kano
+KW  - 手写笔人因/methods
+UR  - https://walden-family.com/public/cqm-journal/2-4-Whole-Issue.pdf
+L1  - https://walden-family.com/public/cqm-journal/2-4-Whole-Issue.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Using thematic analysis in psychology
+AU  - Braun, Virginia
+AU  - Clarke, Victoria
+PY  - 2006
+JO  - Qualitative Research in Psychology
+VL  - 3
+IS  - 2
+SP  - 77
+EP  - 101
+DO  - 10.1191/1478088706qp063oa
+KW  - 访谈
+KW  - 定性
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1191/1478088706qp063oa
+L1  - https://w.pauldowling.me/tmr/readings/Braun%20%26%20Clarke%202006.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Qualitative Research: Introducing focus groups
+AU  - Kitzinger, Jenny
+PY  - 1995
+JO  - BMJ
+VL  - 311
+IS  - 7000
+SP  - 299
+EP  - 302
+DO  - 10.1136/bmj.311.7000.299
+KW  - 焦点小组
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1136/bmj.311.7000.299
+L1  - https://pages.cs.wisc.edu/~bilge/private/Kitzinger1995-IntroducingFocusGroups.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Consolidated criteria for reporting qualitative research (COREQ): a 32-item checklist for interviews and focus groups
+AU  - Tong, A.
+AU  - Sainsbury, P.
+AU  - Craig, J.
+PY  - 2007
+JO  - International Journal for Quality in Health Care
+VL  - 19
+IS  - 6
+SP  - 349
+EP  - 357
+DO  - 10.1093/intqhc/mzm042
+KW  - 定性
+KW  - 报告质量
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1093/intqhc/mzm042
+L1  - https://med.stanford.edu/content/dam/sm/chri2/documents/COREQ%20Reporting%20for%20Qual%20Research.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Kansei Engineering: A new ergonomic consumer-oriented technology for product development
+AU  - Nagamachi, Mitsuo
+PY  - 1995
+JO  - International Journal of Industrial Ergonomics
+VL  - 15
+IS  - 1
+SP  - 3
+EP  - 11
+DO  - 10.1016/0169-8141(94)00052-5
+KW  - 感性工学
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1016/0169-8141(94)00052-5
+ER  - 
+
+TY  - JOUR
+TI  - Best Practices for Developing and Validating Scales for Health, Social, and Behavioral Research: A Primer
+AU  - Boateng, Godfred O.
+AU  - Neilands, Torsten B.
+AU  - Frongillo, Edward A.
+AU  - Melgar-Quiñonez, Hugo R.
+AU  - Young, Sera L.
+PY  - 2018
+JO  - Frontiers in Public Health
+VL  - 6
+DO  - 10.3389/fpubh.2018.00149
+KW  - 量表
+KW  - 建模
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.3389/fpubh.2018.00149
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC6004510.1/PMC6004510.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Transformed Up-Down Methods in Psychoacoustics
+AU  - Levitt, H.
+PY  - 1971
+JO  - The Journal of the Acoustical Society of America
+VL  - 49
+IS  - 2B
+SP  - 467
+EP  - 477
+DO  - 10.1121/1.1912375
+KW  - 心理物理
+KW  - JND
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1121/1.1912375
+L1  - https://moodle2.units.it/pluginfile.php/553227/mod_resource/content/0/Levitt_1971_SCALA.pdf
+ER  - 
+
+TY  - JOUR
+TI  - QUEST: A Bayesian adaptive psychometric method
+AU  - Watson, Andrew B.
+AU  - Pelli, Denis G.
+PY  - 1983
+JO  - Perception &amp; Psychophysics
+VL  - 33
+IS  - 2
+SP  - 113
+EP  - 120
+DO  - 10.3758/BF03202828
+KW  - 心理物理
+KW  - 自适应
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.3758/BF03202828
+L1  - https://denispelli.com/pubs/watson1983quest.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The psychometric function: I. Fitting, sampling, and goodness of fit
+AU  - Wichmann, Felix A.
+AU  - Hill, N. Jeremy
+PY  - 2001
+JO  - Perception &amp; Psychophysics
+VL  - 63
+IS  - 8
+SP  - 1293
+EP  - 1313
+DO  - 10.3758/BF03194544
+KW  - 心理物理
+KW  - 拟合
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.3758/BF03194544
+L1  - https://www.psychophysics.ethz.ch/Downloads/protected/Wichmann1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The psychometric function: II. Bootstrap-based confidence intervals and sampling
+AU  - Wichmann, Felix A.
+AU  - Hill, N. Jeremy
+PY  - 2001
+JO  - Perception &amp; Psychophysics
+VL  - 63
+IS  - 8
+SP  - 1314
+EP  - 1329
+DO  - 10.3758/BF03194545
+KW  - 心理物理
+KW  - 不确定性
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.3758/BF03194545
+L1  - https://www.psychophysics.ethz.ch/Downloads/protected/Wichmann2.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Humans integrate visual and haptic information in a statistically optimal fashion
+AU  - Ernst, Marc O.
+AU  - Banks, Martin S.
+PY  - 2002
+JO  - Nature
+VL  - 415
+IS  - 6870
+SP  - 429
+EP  - 433
+DO  - 10.1038/415429a
+KW  - 多感官
+KW  - 感知觉
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1038/415429a
+L1  - https://www.columbia.edu/cu/cns/resources/ErnstBanks.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Contour integration by the human visual system: Evidence for a local “association field”
+AU  - Field, David J.
+AU  - Hayes, Anthony
+AU  - Hess, Robert F.
+PY  - 1993
+JO  - Vision Research
+VL  - 33
+IS  - 2
+SP  - 173
+EP  - 193
+DO  - 10.1016/0042-6989(93)90156-Q
+KW  - 格式塔
+KW  - 轮廓
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1016/0042-6989(93)90156-Q
+L1  - https://dev.ipol.im/~blusseau/biblio/psychophysics/1993-field-hayes-hess--contour-integration-by-the-human-visual-system.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Multiple Resources and Mental Workload
+AU  - Wickens, Christopher D.
+PY  - 2008
+JO  - Human Factors: The Journal of the Human Factors and Ergonomics Society
+VL  - 50
+IS  - 3
+SP  - 449
+EP  - 455
+DO  - 10.1518/001872008X288394
+KW  - 信息加工
+KW  - 工作负荷
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1518/001872008X288394
+L1  - https://www.interruptions.net/literature/Wickens-HF08.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Optimal feedback control as a theory of motor coordination
+AU  - Todorov, Emanuel
+AU  - Jordan, Michael I.
+PY  - 2002
+JO  - Nature Neuroscience
+VL  - 5
+IS  - 11
+SP  - 1226
+EP  - 1235
+DO  - 10.1038/nn963
+KW  - 动作控制
+KW  - 反馈
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1038/nn963
+L1  - https://people.eecs.berkeley.edu/~jordan/papers/coordination.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The information capacity of the human motor system in controlling the amplitude of movement
+AU  - Fitts, Paul M.
+PY  - 1954
+JO  - Journal of Experimental Psychology
+VL  - 47
+IS  - 6
+SP  - 381
+EP  - 391
+DO  - 10.1037/h0055392
+KW  - 动作控制
+KW  - 指向
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1037/h0055392
+L1  - https://www.cs.princeton.edu/courses/archive/fall08/cos436/FittsJEP1954.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Statistical methods for assessing agreement between two methods of clinical measurement
+AU  - Martin Bland, J.
+AU  - Altman, DouglasG.
+PY  - 1986
+JO  - The Lancet
+VL  - 327
+IS  - 8476
+SP  - 307
+EP  - 310
+DO  - 10.1016/S0140-6736(86)90837-8
+KW  - 一致性
+KW  - 建模
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1016/S0140-6736(86)90837-8
+L1  - https://www-users.york.ac.uk/~mb55/meas/ba.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research
+AU  - Koo, Terry K.
+AU  - Li, Mae Y.
+PY  - 2016
+JO  - Journal of Chiropractic Medicine
+VL  - 15
+IS  - 2
+SP  - 155
+EP  - 163
+DO  - 10.1016/j.jcm.2016.02.012
+KW  - 信度
+KW  - 建模
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1016/j.jcm.2016.02.012
+L1  - https://pmc.ncbi.nlm.nih.gov/articles/PMC4913118/pdf/main.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure
+AU  - Roberts, David R.
+AU  - Bahn, Volker
+AU  - Ciuti, Simone
+AU  - Boyce, Mark S.
+AU  - Elith, Jane
+AU  - Guillera‐Arroita, Gurutzeta
+AU  - Hauenstein, Severin
+AU  - Lahoz‐Monfort, José J.
+AU  - Schröder, Boris
+AU  - Thuiller, Wilfried
+AU  - Warton, David I.
+AU  - Wintle, Brendan A.
+AU  - Hartig, Florian
+AU  - Dormann, Carsten F.
+PY  - 2017
+JO  - Ecography
+VL  - 40
+IS  - 8
+SP  - 913
+EP  - 929
+DO  - 10.1111/ecog.02881
+KW  - 验证
+KW  - 泛化
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1111/ecog.02881
+ER  - 
+
+TY  - ELEC
+TI  - NASA Task Load Index (TLX)
+AU  - NASA Ames Research Center
+PB  - NASA
+KW  - 工作负荷
+KW  - 手写笔人因/methods
+UR  - https://www.nasa.gov/human-systems-integration-division/nasa-task-load-index-tlx/
+ER  - 
+
+TY  - STAND
+TI  - ISO 9241-11:2018 Ergonomics of human-system interaction — Part 11: Usability: Definitions and concepts
+AU  - International Organization for Standardization
+PY  - 2018
+PB  - ISO
+KW  - 标准
+KW  - 可用性
+KW  - 手写笔人因/methods
+UR  - https://www.iso.org/standard/63500.html
+ER  - 
+
+TY  - STAND
+TI  - ISO/TS 9241-411:2012 Ergonomics of human-system interaction — Part 411: Evaluation methods for the design of physical input devices
+AU  - International Organization for Standardization
+PY  - 2012
+PB  - ISO
+KW  - 标准
+KW  - 输入
+KW  - 手写笔人因/methods
+UR  - https://www.iso.org/standard/54106.html
+ER  - 
+
+TY  - STAND
+TI  - ISO 9241-920:2024 Ergonomics of human-system interaction — Part 920: Tactile and haptic interactions
+AU  - International Organization for Standardization
+PY  - 2024
+PB  - ISO
+KW  - 标准
+KW  - 触觉
+KW  - 手写笔人因/methods
+UR  - https://www.iso.org/standard/80751.html
+ER  - 
+
+TY  - THES
+TI  - The Fundamental Issues of Pen-Based Interaction with Tablet Devices
+AU  - Annett, Michelle Kathryn
+PY  - 2014
+PB  - University of Alberta
+KW  - 直接证据
+KW  - 博士论文
+KW  - 手写笔人因/methods
+UR  - https://ualberta.scholaris.ca/bitstreams/8858e021-2898-4fb3-a022-e8a995b5c468/download
+ER  - 
+
+TY  - JOUR
+TI  - Affordances of mobile devices and note-taking apps to support cognitively demanding note-taking
+AU  - van Wyk, Mari
+AU  - van Ryneveld, Linda
+PY  - 2018
+JO  - Education and Information Technologies
+VL  - 23
+IS  - 4
+SP  - 1639
+EP  - 1653
+DO  - 10.1007/s10639-017-9684-0
+KW  - 直接证据
+KW  - 访谈
+KW  - 课堂
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1007/s10639-017-9684-0
+ER  - 
+
+TY  - CONF
+TI  - Don’t Break the Melody: Encouraging Accurate Handwriting Practice with Sound Feedback
+AU  - Hatogai, Reo
+AU  - Matsuda, Sayuri
+AU  - Watanabe, Kento
+AU  - Nakamura, Satoshi
+AU  - Kake, Akiyuki
+PY  - 2025
+T2  - Proceedings of the 7th ACM International Conference on Multimedia in Asia
+SP  - 1
+EP  - 7
+DO  - 10.1145/3743093.3771075
+KW  - 直接证据
+KW  - 声音
+KW  - 训练
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1145/3743093.3771075
+L1  - https://dl.nkmr-lab.org/papers/607/paper.pdf
+ER  - 
+
+TY  - CONF
+TI  - Quiet interfaces that help students think
+AU  - Oviatt, Sharon
+AU  - Arthur, Alex
+AU  - Cohen, Julia
+PY  - 2006
+T2  - Proceedings of the 19th annual ACM symposium on User interface software and technology
+SP  - 191
+EP  - 200
+DO  - 10.1145/1166253.1166284
+KW  - 场景
+KW  - 学习
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1145/1166253.1166284
+L1  - https://dl.acm.org/doi/pdf/10.1145/1166253.1166284
+ER  - 
+
+TY  - JOUR
+TI  - 具有沉浸感的毛笔书写行为实时仿真
+AU  - 黄, 冬
+AU  - 安, 维华
+AU  - 张, 雯婷
+PY  - 2019
+JO  - 北京理工大学学报
+DO  - 10.15918/j.tbit1001-0645.2019.04.007
+KW  - 中文
+KW  - 渲染
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.15918/j.tbit1001-0645.2019.04.007
+ER  - 
+
+TY  - JOUR
+TI  - 基于图像语义分割的真实毛笔笔触实时生成技术
+AU  - 薛, 萍
+AU  - 李, 猛
+AU  - 黄, 卫星
+AU  - 刘, 漫贤
+AU  - 杨, 颐
+AU  - 王, 健
+PY  - 2020
+JO  - 计算机辅助设计与图形学学报
+DO  - 10.3724/SP.J.1089.2020.17781
+KW  - 中文
+KW  - 边缘
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.3724/SP.J.1089.2020.17781
+ER  - 
+
+TY  - JOUR
+TI  - Hand movements: A window into haptic object recognition
+AU  - Lederman, Susan J
+AU  - Klatzky, Roberta L
+PY  - 1987
+JO  - Cognitive Psychology
+VL  - 19
+IS  - 3
+SP  - 342
+EP  - 368
+DO  - 10.1016/0010-0285(87)90008-9
+KW  - 质感
+KW  - 重量
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1016/0010-0285(87)90008-9
+L1  - https://web.eecs.umich.edu/~stellayu/teach/2023action/papers/1987klatzkyHandMovements.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Contribution of thermal cues to material discrimination and localization
+AU  - Ho, Hsin-Ni
+AU  - Jones, Lynette A.
+PY  - 2006
+JO  - Perception &amp; Psychophysics
+VL  - 68
+IS  - 1
+SP  - 118
+EP  - 128
+DO  - 10.3758/BF03193662
+KW  - 材质
+KW  - 温感
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.3758/BF03193662
+L1  - https://link.springer.com/content/pdf/10.3758/BF03193662.pdf
+ER  - 
+
+TY  - CONF
+TI  - Experimental Analysis of Mode Switching Techniques in Pen-based User Interfaces
+AU  - Li, Yang
+AU  - Hinckley, Ken
+AU  - Guan, Zhiwei
+AU  - Landay, James A.
+PY  - 2005
+T2  - Proceedings of the SIGCHI Conference on Human Factors in Computing Systems
+SP  - 461
+EP  - 470
+DO  - 10.1145/1054972.1055036
+KW  - 按键
+KW  - 模式
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.1145/1054972.1055036
+L1  - https://www.cs.ucf.edu/courses/cap6938/fall2008/penui/readings/p226-li.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Basic and supplementary sensory feedback in handwriting
+AU  - Danna, JÃ©rÃ©my
+AU  - Velay, Jean-Luc
+PY  - 2015
+JO  - Frontiers in Psychology
+VL  - 6
+DO  - 10.3389/fpsyg.2015.00169
+KW  - 综述
+KW  - 感知觉
+KW  - 手写笔人因/methods
+UR  - https://doi.org/10.3389/fpsyg.2015.00169
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC4335466.1/PMC4335466.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - TRIZ-based fabrication and preliminary evaluation of a modular 3D-printed tablet stylus for students in inclusive education: a feasibility case study
+AU  - Pan, Chieh-Yu
+AU  - Kuo, Tien-Yu
+AU  - Chen, Po-Yin
+AU  - Kuo, Fen-Ling
+PY  - 2026
+JO  - Disability and Rehabilitation: Assistive Technology
+SP  - 1
+EP  - 14
+DO  - 10.1080/17483107.2026.2717066
+KW  - 无障碍
+KW  - 握持
+KW  - 手写笔人因/access
+UR  - https://pubmed.ncbi.nlm.nih.gov/42615872/
+ER  - 
+
+TY  - JOUR
+TI  - Use of assistive technology to assess distal motor function in subjects with neuromuscular disease
+AU  - Vincent-Genod, Dominique
+AU  - Roche, Sylvain
+AU  - Barrière, Aurélie
+AU  - de Lattre, Capucine
+AU  - Tinat, Marie
+AU  - Venema, Eelke
+AU  - Lagrange, Emmeline
+AU  - Gomes Lisboa de Souza, Adriana
+AU  - Thomann, Guillaume
+AU  - Coton, Justine
+AU  - Gautheron, Vincent
+AU  - Féasson, Léonard
+AU  - Rippert, Pascal
+AU  - Vuillerot, Carole
+PY  - 2025
+JO  - PLOS Digital Health
+VL  - 4
+IS  - 1
+SP  - e0000534
+DO  - 10.1371/journal.pdig.0000534
+KW  - 无障碍
+KW  - 一致性
+KW  - 手写笔人因/access
+UR  - https://doi.org/10.1371/journal.pdig.0000534
+L1  - https://journals.plos.org/digitalhealth/article/file?id=10.1371/journal.pdig.0000534&type=printable
+ER  - 
+
+TY  - JOUR
+TI  - An ergonomic assistive device for digital handwriting and signatures: Design, development, and potential applications
+AU  - Singhal, Darpan
+PY  - 2026
+JO  - Technology and Disability
+VL  - 38
+IS  - 3
+SP  - 235
+EP  - 239
+DO  - 10.1177/10554181261432073
+KW  - 无障碍
+KW  - 支撑
+KW  - 手写笔人因/access
+UR  - https://doi.org/10.1177/10554181261432073
+ER  - 
+
+TY  - JOUR
+TI  - Digital Handwriting with a Finger or a Stylus: A Biomechanical Comparison
+AU  - Prattichizzo, Domenico
+AU  - Meli, Leonardo
+AU  - Malvezzi, Monica
+PY  - 2015
+JO  - IEEE Transactions on Haptics
+VL  - 8
+IS  - 4
+SP  - 356
+EP  - 370
+DO  - 10.1109/TOH.2015.2434812
+KW  - 人体工学
+KW  - 精度
+KW  - 手写笔人因/access
+UR  - https://doi.org/10.1109/TOH.2015.2434812
+ER  - 
+
+TY  - CONF
+TI  - Sensing Techniques for Tablet+Stylus Interaction
+AU  - Hinckley, Ken
+AU  - Pahud, Michel
+AU  - Benko, Hrvoje
+AU  - Irani, Pourang
+AU  - Guimbretière, François
+AU  - Gavriliu, Marcel
+AU  - Chen, Xiang 'Anthony'
+AU  - Matulic, Fabrice
+AU  - Buxton, William
+AU  - Wilson, Andrew
+PY  - 2014
+T2  - Proceedings of the 27th annual ACM symposium on User interface software and technology
+SP  - 605
+EP  - 614
+DO  - 10.1145/2642918.2647379
+KW  - 握持
+KW  - 模式
+KW  - 元器件
+KW  - 手写笔人因/access
+UR  - https://doi.org/10.1145/2642918.2647379
+L1  - https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/paper2557_Sensing20Techniques20for20Stylus20Tablet20Interaction.pdf
+ER  - 
+
+TY  - ELEC
+TI  - Interactive pen display User’s Manual
+AU  - Wacom
+PB  - Wacom
+KW  - 磨耗
+KW  - 维护
+KW  - 可靠性
+KW  - 手写笔人因/access
+UR  - https://cdn.wacom.com/f/manual/0x0336/UM-EN.pdf
+L1  - https://cdn.wacom.com/f/manual/0x0336/UM-EN.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Rank Analysis of Incomplete Block Designs: The Method of Paired Comparisons
+AU  - BRADLEY, RALPH ALLAN
+AU  - TERRY, MILTON E.
+PY  - 1952
+JO  - Biometrika
+VL  - 39
+IS  - 3-4
+SP  - 324
+EP  - 345
+DO  - 10.1093/biomet/39.3-4.324
+KW  - 配对比较
+KW  - 建模
+KW  - 手写笔人因/access
+UR  - https://doi.org/10.1093/biomet/39.3-4.324
+ER  - 
+
+TY  - JOUR
+TI  - Softness Discrimination With a Tool
+AU  - LaMotte, Robert H.
+PY  - 2000
+JO  - Journal of Neurophysiology
+VL  - 83
+IS  - 4
+SP  - 1777
+EP  - 1786
+DO  - 10.1152/jn.2000.83.4.1777
+KW  - 笔尖
+KW  - 主动触觉
+KW  - 本体感觉
+KW  - 顺应性
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1152/jn.2000.83.4.1777
+L1  - https://journals.physiology.org/doi/pdf/10.1152/jn.2000.83.4.1777
+ER  - 
+
+TY  - JOUR
+TI  - Tactual discrimination of softness
+AU  - Srinivasan, M. A.
+AU  - LaMotte, R. H.
+PY  - 1995
+JO  - Journal of Neurophysiology
+VL  - 73
+IS  - 1
+SP  - 88
+EP  - 101
+DO  - 10.1152/jn.1995.73.1.88
+KW  - 皮肤形变
+KW  - 笔尖结构
+KW  - 动觉
+KW  - 顺应性
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1152/jn.1995.73.1.88
+L1  - http://touchlab.mit.edu/publications/1995_005.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Importance of Matching Physical Friction, Hardness, and Texture in Creating Realistic Haptic Virtual Surfaces
+AU  - Culbertson, Heather
+AU  - Kuchenbecker, Katherine J.
+PY  - 2017
+JO  - IEEE Transactions on Haptics
+VL  - 10
+IS  - 1
+SP  - 63
+EP  - 74
+DO  - 10.1109/TOH.2016.2598751
+KW  - 线索消融
+KW  - 摩擦
+KW  - 硬度
+KW  - 纹理
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1109/TOH.2016.2598751
+ER  - 
+
+TY  - JOUR
+TI  - Modeling and Rendering Realistic Textures from Unconstrained Tool-Surface Interactions
+AU  - Culbertson, Heather
+AU  - Unwin, Juliette
+AU  - Kuchenbecker, Katherine J.
+PY  - 2014
+JO  - IEEE Transactions on Haptics
+VL  - 7
+IS  - 3
+SP  - 381
+EP  - 393
+DO  - 10.1109/TOH.2014.2316797
+KW  - 工具加速度
+KW  - 振动合成
+KW  - 速度
+KW  - 压力
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1109/TOH.2014.2316797
+ER  - 
+
+TY  - JOUR
+TI  - Audiotactile temporal order judgments
+AU  - Zampini, Massimiliano
+AU  - Brown, Timothy
+AU  - Shore, David I.
+AU  - Maravita, Angelo
+AU  - Röder, Brigitte
+AU  - Spence, Charles
+PY  - 2005
+JO  - Acta Psychologica
+VL  - 118
+IS  - 3
+SP  - 277
+EP  - 291
+DO  - 10.1016/j.actpsy.2004.10.017
+KW  - 触听整合
+KW  - 时间顺序
+KW  - JND
+KW  - 声振同步
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1016/j.actpsy.2004.10.017
+ER  - 
+
+TY  - JOUR
+TI  - Four channels mediate the mechanical aspects of touch
+AU  - Bolanowski, S. J.
+AU  - Gescheider, G. A.
+AU  - Verrillo, R. T.
+AU  - Checkosky, C. M.
+PY  - 1988
+JO  - The Journal of the Acoustical Society of America
+VL  - 84
+IS  - 5
+SP  - 1680
+EP  - 1694
+DO  - 10.1121/1.397184
+KW  - 触觉通道
+KW  - 频率
+KW  - 掩蔽
+KW  - 皮肤
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1121/1.397184
+ER  - 
+
+TY  - JOUR
+TI  - On the Experimental Attainment of Optimum Conditions
+AU  - Box, G. E. P.
+AU  - Wilson, K. B.
+PY  - 1951
+JO  - Journal of the Royal Statistical Society Series B: Statistical Methodology
+VL  - 13
+IS  - 1
+SP  - 1
+EP  - 38
+DO  - 10.1111/j.2517-6161.1951.tb00067.x
+KW  - 响应面
+KW  - 优化
+KW  - 交互作用
+KW  - 偏好
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1111/j.2517-6161.1951.tb00067.x
+ER  - 
+
+TY  - JOUR
+TI  - Cues for Haptic Perception of Compliance
+AU  - Bergmann Tiest, W.M.
+AU  - Kappers, A.
+PY  - 2009
+JO  - IEEE Transactions on Haptics
+VL  - 2
+IS  - 4
+SP  - 189
+EP  - 199
+DO  - 10.1109/TOH.2009.16
+KW  - 软硬辨别
+KW  - 韦伯分数
+KW  - 线索组合
+KW  - 材料
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1109/TOH.2009.16
+ER  - 
+
+TY  - CONF
+TI  - Haptic-Auditory Rendering and Perception of Contact Stiffness
+AU  - Avanzini, Federico
+AU  - Crosato, Paolo
+PY  - 2006
+T2  - Lecture Notes in Computer Science
+SP  - 24
+EP  - 35
+DO  - 10.1007/11821731_3
+KW  - 声音
+KW  - 硬度
+KW  - 声触整合
+KW  - 撞击
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1007/11821731_3
+L1  - https://avanzini.di.unimi.it/downloads/publications/avanzini_lncs06.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Vibrotactile intensity discrimination measured by three methods
+AU  - Gescheider, George A.
+AU  - Bolanowski, Stanley J.
+AU  - Verrillo, Ronald T.
+AU  - Arpajian, Dean J.
+AU  - Ryan, Timothy F.
+PY  - 1990
+JO  - The Journal of the Acoustical Society of America
+VL  - 87
+IS  - 1
+SP  - 330
+EP  - 338
+DO  - 10.1121/1.399300
+KW  - 振幅
+KW  - 差别阈
+KW  - 皮肤接触
+KW  - 时程
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1121/1.399300
+L1  - https://pubs.aip.org/asa/jasa/article-pdf/87/1/330/12012963/330_1_online.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Sequential Line Search for Efficient Visual Design Optimization by Crowds
+AU  - Koyama, Yuki
+AU  - Sato, Issei
+AU  - Sakamoto, Daisuke
+AU  - Igarashi, Takeo
+PY  - 2017
+JO  - ACM Transactions on Graphics
+VL  - 36
+IS  - 4
+SP  - 1
+EP  - 11
+DO  - 10.1145/3072959.3073598
+KW  - 偏好搜索
+KW  - 响应优化
+KW  - 个体差异
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1145/3072959.3073598
+L1  - https://koyama.xyz/project/sequential_line_search/download/preprint.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Comparison of auditory filter shapes obtained with notched-noise and noise-tone maskers
+AU  - Moore, Brian C. J.
+AU  - Glasberg, Brian R.
+AU  - van der Heijden, Marcel
+AU  - Houtsma, Adrian J. M.
+AU  - Kohlrausch, Armin
+PY  - 1995
+JO  - The Journal of the Acoustical Society of America
+VL  - 97
+IS  - 2
+SP  - 1175
+EP  - 1182
+DO  - 10.1121/1.412229
+KW  - 听觉掩蔽
+KW  - 背景噪声
+KW  - 频谱
+KW  - 听觉
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1121/1.412229
+L1  - https://pure.tue.nl/ws/portalfiles/portal/1521822/622392.pdf
+ER  - 
+
+TY  - STAND
+TI  - Acoustics — Methods for calculating loudness — Part 1: Zwicker method
+AU  - International Organization for Standardization
+PY  - 2017
+PB  - ISO 532-1:2017, corrected version 2017-11
+KW  - 响度
+KW  - 声级
+KW  - 标准
+KW  - 落笔声
+KW  - 手写笔人因/extended
+UR  - https://www.iso.org/standard/63077.html
+ER  - 
+
+TY  - JOUR
+TI  - Auditory correlates of perceived mallet hardness for a set of recorded percussive sound events
+AU  - Freed, Daniel J.
+PY  - 1990
+JO  - The Journal of the Acoustical Society of America
+VL  - 87
+IS  - 1
+SP  - 311
+EP  - 322
+DO  - 10.1121/1.399298
+KW  - 音色
+KW  - 硬度
+KW  - 瞬态
+KW  - 谱质心
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1121/1.399298
+L1  - https://pubs.aip.org/asa/jasa/article-pdf/87/1/311/12013162/311_1_online.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Role of friction and tangential force variation in the subjective scaling of tactile roughness
+AU  - Smith, Allan M.
+AU  - Chapman, C. Elaine
+AU  - Deslandes, Mélanie
+AU  - Langlais, Jean-Sébastien
+AU  - Thibodeau, Marie-Pierre
+PY  - 2002
+JO  - Experimental Brain Research
+VL  - 144
+IS  - 2
+SP  - 211
+EP  - 223
+DO  - 10.1007/s00221-002-1015-y
+KW  - 摩擦系数
+KW  - 切向力
+KW  - 粗糙感
+KW  - 纹理
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1007/s00221-002-1015-y
+L1  - https://www.ati-ia.com/library/documents/Smith_et_al_EBR1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Improving Contact Realism Through Event-Based Haptic Feedback
+AU  - Kuchenbecker, K.J.
+AU  - Fiene, J.
+AU  - Niemeyer, G.
+PY  - 2006
+JO  - IEEE Transactions on Visualization and Computer Graphics
+VL  - 12
+IS  - 2
+SP  - 219
+EP  - 230
+DO  - 10.1109/TVCG.2006.32
+KW  - 撞击瞬态
+KW  - 加速度匹配
+KW  - 真实感
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1109/TVCG.2006.32
+ER  - 
+
+TY  - CONF
+TI  - In the Tactile Discrimination of Compliance, Perceptual Cues in Addition to Contact Area Are Required
+AU  - Xu, Chang
+AU  - Wang, Yuxiang
+AU  - Hauser, Steven C.
+AU  - Gerling, Gregory J.
+PY  - 2018
+T2  - Proceedings of the Human Factors and Ergonomics Society Annual Meeting
+VL  - 62
+IS  - 1
+SP  - 1535
+EP  - 1539
+DO  - 10.1177/1541931218621347
+KW  - 曲率
+KW  - 顺应性
+KW  - 接触面积
+KW  - 主动触摸
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1177/1541931218621347
+ER  - 
+
+TY  - JOUR
+TI  - Tactile perception of pleasantness in relation to perceived softness
+AU  - Pasqualotto, Achille
+AU  - Ng, Megan
+AU  - Tan, Zheng Yee
+AU  - Kitada, Ryo
+PY  - 2020
+JO  - Scientific Reports
+VL  - 10
+IS  - 1
+DO  - 10.1038/s41598-020-68034-x
+KW  - 偏好
+KW  - 愉悦
+KW  - 软硬
+KW  - 个体差异
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1038/s41598-020-68034-x
+L1  - https://www.nature.com/articles/s41598-020-68034-x.pdf
+ER  - 
+
+TY  - CONF
+TI  - One Hundred Data-Driven Haptic Texture Models and Open-Source Methods for Rendering on 3D Objects
+AU  - Culbertson, Heather
+AU  - Lopez Delgado, Juan Jose
+AU  - Kuchenbecker, Katherine J.
+PY  - 2014
+T2  - 2014 IEEE Haptics Symposium (HAPTICS)
+SP  - 319
+EP  - 325
+DO  - 10.1109/HAPTICS.2014.6775475
+KW  - 开放数据
+KW  - 真实纹理
+KW  - 基准
+KW  - 加速度
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1109/HAPTICS.2014.6775475
+ER  - 
+
+TY  - JOUR
+TI  - Cluster Haptic Texture Dataset: Haptic Texture Dataset with Varied Velocity-Direction Sliding Contacts
+AU  - Eguchi, Michikuni
+AU  - Hayase, Tomohiro
+AU  - Hiroi, Yuichi
+AU  - Hiraki, Takefumi
+PY  - 2026
+JO  - Scientific Data
+VL  - 13
+IS  - 1
+DO  - 10.1038/s41597-026-06760-z
+KW  - 多模态数据
+KW  - 方向性
+KW  - 摩擦声
+KW  - 台架
+KW  - 手写笔人因/extended
+UR  - https://doi.org/10.1038/s41597-026-06760-z
+L1  - https://www.nature.com/articles/s41597-026-06760-z.pdf
+ER  - 
+
+TY  - JOUR
+TI  - 纸笔可以被替代吗？——基于屏幕书写与纸笔手写的对比实验分析
+AU  - 张, 晓梅
+AU  - 项, 怡帆
+AU  - 邱, 琲
+AU  - 田, 雪松
+AU  - 钟, 志贤
+PY  - 2025
+JO  - 现代教育技术 35(7), 73–80
+DO  - 10.3969/j.issn.1009-8097.2025.07.008
+KW  - 高校
+KW  - 中文
+KW  - 课堂笔记
+KW  - 生态效标
+KW  - 手写笔人因/supplement
+UR  - https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250702666144
+ER  - 
+
+TY  - JOUR
+TI  - Stylus Use in E-Assessment: A Longitudinal Study of Usability and Cognitive Load
+AU  - Blagojevic, Rachel
+AU  - Imtiaz, Md Athar
+AU  - Pendleton, Mathew
+AU  - Greatorex, Carla
+AU  - Eijgenraam, Shannon
+AU  - Hu, Guangyu
+PY  - 2026
+JO  - Advances in Human-Computer Interaction
+VL  - 2026
+IS  - 1
+DO  - 10.1155/ahci/5016082
+KW  - 熟悉化
+KW  - 纵向
+KW  - 认知负荷
+KW  - 学生
+KW  - 手写笔人因/supplement
+UR  - https://doi.org/10.1155/ahci/5016082
+L1  - https://onlinelibrary.wiley.com/doi/pdf/10.1155/ahci/5016082
+ER  - 
+
+TY  - JOUR
+TI  - The Hybrid Stylus: A Multi-Surface Active Stylus for Interacting with and Handwriting on Paper, Tabletop Display or Both
+AU  - Campos, Cuauhtli
+AU  - Sandak, Jakub
+AU  - Kljun, Matjaž
+AU  - Čopič Pucihar, Klen
+PY  - 2022
+JO  - Sensors
+VL  - 22
+IS  - 18
+SP  - 7058
+DO  - 10.3390/s22187058
+KW  - 真值
+KW  - 笔尖
+KW  - 漏笔
+KW  - 客观质量
+KW  - 手写笔人因/supplement
+UR  - https://doi.org/10.3390/s22187058
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC9500929.1/PMC9500929.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Technologies and Requirements for Digital Pens
+AU  - Haran, On
+PY  - 2014
+JO  - Information Display
+VL  - 30
+IS  - 4
+SP  - 6
+EP  - 11
+DO  - 10.1002/j.2637-496X.2014.tb00729.x
+KW  - 组件
+KW  - 控制器
+KW  - 抖动
+KW  - 充电
+KW  - 台架
+KW  - 手写笔人因/supplement
+UR  - https://doi.org/10.1002/j.2637-496X.2014.tb00729.x
+L1  - http://archive.informationdisplay.org/Portals/InformationDisplay/IssuePDF/04_14.pdf
+ER  - 
+
+TY  - STAND
+TI  - IEC TR 62908-1-3:2026 Touch and interactive displays – Part 1-3: Generic – Overview of pen touch technology
+AU  - International Electrotechnical Commission
+PY  - 2026
+PB  - IEC TC 110，第二版
+KW  - 最新技术报告
+KW  - 摩擦
+KW  - 课堂
+KW  - 标准
+KW  - 手写笔人因/supplement
+UR  - https://webstore.iec.ch/en/publication/92615
+ER  - 
+
+TY  - JOUR
+TI  - A Pen-Pressure-Sensitive Capacitive Touch System Using Electrically Coupled Resonance Pen
+AU  - Park, Changbyung
+AU  - Park, Sungsoo
+AU  - Kim, Ki-Duk
+AU  - Park, Sanghui
+AU  - Park, Juwan
+AU  - Huh, Yunhee
+AU  - Kang, Byunghoon
+AU  - Cho, Gyu-Hyeong
+PY  - 2016
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 51
+IS  - 1
+SP  - 168
+EP  - 176
+DO  - 10.1109/JSSC.2015.2453943
+KW  - 传感电路
+KW  - 压感
+KW  - 压力分辨率
+KW  - 手写笔人因/supplement
+UR  - https://doi.org/10.1109/JSSC.2015.2453943
+ER  - 
+
+TY  - JOUR
+TI  - Review of Capacitive Touchscreen Technologies: Overview, Research Trends, and Machine Learning Approaches
+AU  - Nam, Hyoungsik
+AU  - Seol, Ki-Hyuk
+AU  - Lee, Junhee
+AU  - Cho, Hyeonseong
+AU  - Jung, Sang Won
+PY  - 2021
+JO  - Sensors
+VL  - 21
+IS  - 14
+SP  - 4776
+DO  - 10.3390/s21144776
+KW  - 电容感应
+KW  - 供电
+KW  - 抗干扰
+KW  - 工程综述
+KW  - 手写笔人因/supplement
+UR  - https://doi.org/10.3390/s21144776
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC8309784.1/PMC8309784.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A Multidimensional, User-Centered Framework for Evaluating Digital Stylus Stroke Rendering Aesthetics
+AU  - Zhang, Yuerui
+AU  - Huang, Xinjie
+AU  - Jiang, Zhixuan
+AU  - Wan, Huagen
+AU  - Li, Shuling
+AU  - Liu, Yanfang
+PY  - 2026
+JO  - International Journal of Human–Computer Interaction
+SP  - 1
+EP  - 26
+DO  - 10.1080/10447318.2026.2736919
+KW  - 行业学术合作
+KW  - 笔迹美感
+KW  - 评估模型
+KW  - 粗细
+KW  - 断笔
+KW  - 手写笔人因/supplement
+UR  - https://doi.org/10.1080/10447318.2026.2736919
+ER  - 
+
+TY  - CONF
+TI  - A Comprehensive Stylus Evaluation Methodology and Design Guidelines
+AU  - Jahagirdar, Kanchan
+AU  - Raleigh, Edward
+AU  - Alnizami, Hanan
+AU  - Kao, Keith
+AU  - Corriveau, Philip J.
+PY  - 2016
+T2  - Lecture Notes in Computer Science
+SP  - 424
+EP  - 433
+DO  - 10.1007/978-3-319-40409-7_40
+KW  - 综合框架
+KW  - 工程测试
+KW  - 舒适
+KW  - 评价模型
+KW  - 手写笔人因/supplement
+UR  - https://doi.org/10.1007/978-3-319-40409-7_40
+L1  - https://link.springer.com/content/pdf/10.1007/978-3-319-40409-7_40.pdf
+ER  - 
+
+TY  - CONF
+TI  - Does Removing Pen Pressure in Cost-Cutting Pen Designs Matter for Handwritten Learning in Education? A Case Study of Geometry Problem Solving
+AU  - Miyazaki, Yuki
+AU  - Kobayashi, Sari
+AU  - Nakamura, Satoshi
+AU  - Kake, Akiyuki
+PY  - 2026
+T2  - Proceedings of the 2026 International Conference on Advanced Visual Interfaces
+SP  - 1
+EP  - 9
+DO  - 10.1145/3811427.3811454
+KW  - 压力与灰度
+KW  - 课堂
+KW  - 几何
+KW  - 信息组织
+KW  - 手写笔人因/supplement
+UR  - https://doi.org/10.1145/3811427.3811454
+L1  - https://dl.nkmr-lab.org/papers/668/paper.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A Comprehensive Objective Evaluation Method for Handwriting Assistive Devices Using a Tablet and Digital Pen for Individuals with Upper Limb Dysfunction
+AU  - Li, Qian
+AU  - Gong, Rui
+AU  - Hase, Kazunori
+PY  - 2024
+JO  - Applied Sciences
+VL  - 14
+IS  - 23
+SP  - 11190
+DO  - 10.3390/app142311190
+KW  - 综合评分
+KW  - 熵权
+KW  - 残障适用边界
+KW  - 独立验证
+KW  - 手写笔人因/supplement
+UR  - https://doi.org/10.3390/app142311190
+L1  - https://mdpi-res.com/d_attachment/applsci/applsci-14-11190/article_deploy/applsci-14-11190-v2.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Pen-based vibrotactile feedback rendering of surface textures under unconstrained acquisition conditions
+AU  - Zhang, Miao
+AU  - Nie, Dongyan
+AU  - Nai, Weizhi
+AU  - Sun, Xiaoying
+PY  - 2024
+JO  - Displays
+VL  - 85
+SP  - 102844
+DO  - 10.1016/j.displa.2024.102844
+KW  - 振动渲染
+KW  - 速度
+KW  - 法向力
+KW  - 纹理
+KW  - 手写笔人因/supplement
+UR  - https://doi.org/10.1016/j.displa.2024.102844
+ER  - 
+
+TY  - CONF
+TI  - Capturing Tactile Properties of Real Surfaces for Haptic Reproduction
+AU  - Degraen, Donald
+AU  - Piovarči, Michal
+AU  - Bickel, Bernd
+AU  - Krüger, Antonio
+PY  - 2021
+T2  - The 34th Annual ACM Symposium on User Interface Software and Technology
+SP  - 954
+EP  - 971
+DO  - 10.1145/3472749.3474798
+KW  - 笔杆质感
+KW  - 遮挡视觉
+KW  - 表面纹理
+KW  - 相邻证据
+KW  - 手写笔人因/supplement
+UR  - https://doi.org/10.1145/3472749.3474798
+L1  - https://research-explorer.ista.ac.at/download/10148/10149/degraen-UIST2021_Texture_Appropriation_CR_preprint.pdf
+ER  - 
+
+TY  - THES
+TI  - Design of a Stylus with Variable Tip Compliance
+AU  - Kara, Özdemir Can
+PY  - 2018
+PB  - Sabancı University
+KW  - 软硬
+KW  - 笔尖
+KW  - 原型
+KW  - 手写笔人因/supplement
+UR  - https://research.sabanciuniv.edu/id/eprint/36988/1/10209779_OzdemirCanKara.pdf
+L1  - https://research.sabanciuniv.edu/id/eprint/36988/1/10209779_OzdemirCanKara.pdf
+ER  - 
+
+TY  - CONF
+TI  - Investigation of physical and emotional attributes influencing user satisfaction of pens
+AU  - Ahn, Jinho
+AU  - Kim, Kyungdoh
+PY  - 2016
+T2  - Ergonomics Society of Korea, 2016 Spring Conference
+KW  - 感性词
+KW  - 握持
+KW  - 会议摘要
+KW  - 手写笔人因/supplement
+UR  - https://www.esk.or.kr/conference/2016_spring/file/S05/S5.1.pdf
+L1  - https://www.esk.or.kr/conference/2016_spring/file/S05/S5.1.pdf
+ER  - 
+
+TY  - THES
+TI  - Interaction Techniques Utilizing Pen Device Characteristics and Various Input Modalities for Pen Computing
+AU  - Yin, Jibin
+PY  - 2007
+PB  - Kochi University of Technology
+KW  - 笔压
+KW  - 运动控制
+KW  - 轨迹
+KW  - 手写笔人因/supplement
+UR  - https://kutarr.kochi-tech.ac.jp/record/422/files/1088402367.pdf
+L1  - https://kutarr.kochi-tech.ac.jp/record/422/files/1088402367.pdf
+ER  - 
+
+TY  - CONF
+TI  - Measuring Stylus and Tablet Performance for Usability in Sketching
+AU  - Helps, Richard
+AU  - Helps, Clarissa
+PY  - 2016
+T2  - Proceedings of the 5th Annual Conference on Research in Information Technology
+SP  - 19
+EP  - 24
+DO  - 10.1145/2978178.2978186
+KW  - 速写
+KW  - 时延
+KW  - 定位精度
+KW  - 应用差异
+KW  - 手写笔人因/modelstudies
+UR  - https://doi.org/10.1145/2978178.2978186
+L1  - https://dl.acm.org/doi/pdf/10.1145/2978178.2978186
+ER  - 
+
+TY  - CONF
+TI  - Aesthetic Visual Quality Evaluation of Chinese Handwritings
+AU  - Sun, Rongju
+AU  - Lian, Zhouhui
+AU  - Tang, Yingmin
+AU  - Xiao, Jianguo
+PY  - 2015
+T2  - Proceedings of the Twenty-Fourth International Joint Conference on Artificial Intelligence (IJCAI 2015)
+KW  - 汉字
+KW  - 笔迹审美
+KW  - 视觉评价
+KW  - 直接引文
+KW  - 手写笔人因/modelstudies
+UR  - https://ijcai.org/proceedings/2015/356
+L1  - https://www.wict.pku.edu.cn/zlian/docs/20181024150650426754.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Assessing penmanship of Chinese handwriting: a deep learning-based approach
+AU  - Xu, Zebo
+AU  - Mittal, Prerit S.
+AU  - Ahmed, Mohd. Mohsin
+AU  - Adak, Chandranath
+AU  - Cai, Zhenguang G.
+PY  - 2025
+JO  - Reading and Writing
+VL  - 38
+IS  - 3
+SP  - 723
+EP  - 743
+DO  - 10.1007/s11145-024-10531-w
+KW  - 汉字
+KW  - 美观与可辨认
+KW  - 评分一致性
+KW  - 验证
+KW  - 手写笔人因/modelstudies
+UR  - https://doi.org/10.1007/s11145-024-10531-w
+L1  - https://opus.lib.uts.edu.au/bitstream/10453/181234/2/Assessing%20penmanship%20of%20Chinese%20Handwriting.pdf
+ER  - 
+
+TY  - JOUR
+TI  - 不同书法知识经验者在书法字审美过程中的眼动特点研究
+AU  - 沈, 德立
+AU  - 白, 学军
+AU  - 阎, 国利
+PY  - 2000
+JO  - 心理学报
+KW  - 中文原著
+KW  - 书法审美
+KW  - 专家差异
+KW  - 眼动
+KW  - 成对判断
+KW  - 手写笔人因/modelstudies
+UR  - https://journal.psych.ac.cn/xlxb/CN/abstract/abstract5008.shtml
+ER  - 
+
+TY  - CONF
+TI  - Influence of Annotation Media on Proof-Reading Tasks
+AU  - Schmid, Andreas
+AU  - Sautmann, Marie
+AU  - Wittmann, Vera
+AU  - Kaindl, Florian
+AU  - Schauhuber, Philipp
+AU  - Gottschalk, Philipp
+AU  - Wimmer, Raphael
+PY  - 2023
+T2  - Mensch und Computer 2023
+SP  - 277
+EP  - 288
+DO  - 10.1145/3603555.3603572
+KW  - 认知负荷
+KW  - 校对批注
+KW  - 任务时间
+KW  - 课堂
+KW  - NASA-TLX
+KW  - 手写笔人因/modelstudies
+UR  - https://doi.org/10.1145/3603555.3603572
+L1  - https://epub.uni-regensburg.de/54701/1/3603555.3603572.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Modifying Sensory Afferences on Tablet Changes Originality in Drawings
+AU  - Bitu, Fabien
+AU  - Galinon-Mélénec, Béatrice
+AU  - Molina, Michèle
+PY  - 2022
+JO  - Frontiers in Psychology
+VL  - 13
+DO  - 10.3389/fpsyg.2022.806093
+KW  - 认知负荷
+KW  - 反证
+KW  - 绘画
+KW  - 年龄
+KW  - 具身认知
+KW  - 手写笔人因/modelstudies
+UR  - https://doi.org/10.3389/fpsyg.2022.806093
+L1  - https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.806093/pdf
+ER  - 
+
+TY  - JOUR
+TI  - Reliability, validity, and measurement invariance of a Chinese handwriting legibility scale among primary students in central China
+AU  - Lu, Hong
+AU  - Chen, Xin
+AU  - Leung, Frederick K. S.
+AU  - Zuo, Haode
+PY  - 2023
+JO  - Frontiers in Psychology
+VL  - 14
+DO  - 10.3389/fpsyg.2023.1050894
+KW  - 汉字可辨认
+KW  - 量表验证
+KW  - 跨组测量不变性
+KW  - 独立评分
+KW  - 手写笔人因/modelstudies
+UR  - https://doi.org/10.3389/fpsyg.2023.1050894
+L1  - https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1050894/pdf
+ER  - 
+
+TY  - JOUR
+TI  - Off-The-Shelf Stylus: Using XR Devices for Handwriting and Sketching on Physically Aligned Virtual Surfaces
+AU  - Kern, Florian
+AU  - Kullmann, Peter
+AU  - Ganal, Elisabeth
+AU  - Korwisi, Kristof
+AU  - Stingl, René
+AU  - Niebling, Florian
+AU  - Latoschik, Marc Erich
+PY  - 2021
+JO  - Frontiers in Virtual Reality
+VL  - 2
+DO  - 10.3389/frvir.2021.684498
+KW  - 顺向引文追踪
+KW  - 绘图
+KW  - 时延
+KW  - 标定
+KW  - 负荷
+KW  - 外推
+KW  - 手写笔人因/modelstudies
+UR  - https://doi.org/10.3389/frvir.2021.684498
+L1  - https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2021.684498/pdf
+ER  - 
+
+TY  - THES
+TI  - 笔式交互中压力输入的人因分析及应用
+AU  - 张, 向良
+PY  - 2017
+PB  - 昆明理工大学，软件工程专业硕士学位论文
+KW  - 压力
+KW  - 校准
+KW  - 视觉反馈
+KW  - 轨迹控制
+KW  - 手写笔人因/cnki
+UR  - https://kns.cnki.net/kns8s/defaultresult/index?kw=%E7%AC%94%E5%BC%8F%E4%BA%A4%E4%BA%92%E4%B8%AD%E5%8E%8B%E5%8A%9B%E8%BE%93%E5%85%A5%E7%9A%84%E4%BA%BA%E5%9B%A0%E5%88%86%E6%9E%90%E5%8F%8A%E5%BA%94%E7%94%A8
+ER  - 
+
+TY  - JOUR
+TI  - 屏幕区域对笔通道输入性能的影响
+AU  - 辛, 义忠
+AU  - 褚, 智洁
+AU  - 李, 岩
+PY  - 2020
+JO  - 计算机辅助设计与图形学学报，32(9)，1509–1518
+DO  - 10.3724/SP.J.1089.2020.18089
+KW  - 屏幕分区
+KW  - 汉字
+KW  - 位置效应
+KW  - 倾角
+KW  - 方位角
+KW  - 手写笔人因/cnki
+UR  - https://www.jcad.cn/article/doi/10.3724/SP.J.1089.2020.18089
+ER  - 
+
+TY  - JOUR
+TI  - 多通道笔式界面中的模式切换
+AU  - Xin, Yizhong
+AU  - Li, Liming
+AU  - Zhang, Yue
+AU  - Wang, Jiuming
+AU  - Li, Yan
+PY  - 2022
+JO  - Journal of Computer-Aided Design &amp; Computer Graphics
+VL  - 34
+IS  - 08
+SP  - 1172
+EP  - 1178
+DO  - 10.3724/SP.J.1089.2022.19116
+KW  - 模式切换
+KW  - 误触
+KW  - 笔压
+KW  - 倾角
+KW  - 精绘
+KW  - 手写笔人因/cnki
+UR  - https://www.jcad.cn/article/doi/10.3724/SP.J.1089.2022.19116
+ER  - 
+
+TY  - JOUR
+TI  - 基于数位笔压感的三维手绘笔触表达与深度转换
+AU  - 宣, 翠仙
+AU  - 李, 强
+AU  - 龚, 永坚
+AU  - 楼, 建忠
+PY  - 2016
+JO  - 农业机械学报，47(5)，366–371
+DO  - 10.6041/j.issn.1000-1298.2016.05.050
+KW  - 压力映射
+KW  - 笔触
+KW  - 深度
+KW  - 算法原型
+KW  - 手写笔人因/cnki
+UR  - https://www.j-csam.org/jcsam/article/abstract/20160550
+ER  - 
+
+TY  - JOUR
+TI  - 指向和轨迹任务下的笔倾斜输入
+AU  - 李, 岩
+AU  - 吴, 晓然
+AU  - 辛, 义忠
+PY  - 2020
+JO  - 计算机辅助设计与图形学学报，32(11)，1753–1764
+DO  - 10.3724/SP.J.1089.2020.18075
+KW  - 倾角
+KW  - 控制精度
+KW  - 轨道
+KW  - Steering Law
+KW  - 手写笔人因/cnki
+UR  - https://www.jcad.cn/article/doi/10.3724/SP.J.1089.2020.18075
+ER  - 
+
+TY  - JOUR
+TI  - 基于纹理图像和用户动作信息的纹理触觉再现方法研究
+AU  - 陈, 大鹏
+AU  - 陈, 庚
+AU  - 刘, 佳
+AU  - 方, 映平
+AU  - 张, 运杰
+PY  - 2024
+JO  - 仪器仪表学报，45(4)，145–154
+DO  - 10.19650/j.cnki.cjsi.J2311948
+KW  - 振动
+KW  - 笔式触觉
+KW  - 压电
+KW  - 真实参照
+KW  - 感知相似度
+KW  - 手写笔人因/cnki
+UR  - https://www.sciengine.com/doi/10.19650/j.cnki.cjsi.J2311948
+ER  - 
+
+TY  - THES
+TI  - 基于笔交互的多维输入模式研究与应用
+AU  - 袁, 佳欢
+PY  - 2025
+PB  - 北京邮电大学，设计学硕士学位论文
+KW  - 定性观察
+KW  - 手势
+KW  - 绘画
+KW  - 操作效率
+KW  - 混合方法
+KW  - 手写笔人因/cnki
+UR  - https://kns.cnki.net/kns8s/defaultresult/index?kw=%E5%9F%BA%E4%BA%8E%E7%AC%94%E4%BA%A4%E4%BA%92%E7%9A%84%E5%A4%9A%E7%BB%B4%E8%BE%93%E5%85%A5%E6%A8%A1%E5%BC%8F%E7%A0%94%E7%A9%B6%E4%B8%8E%E5%BA%94%E7%94%A8
+ER  - 
+
+TY  - THES
+TI  - 基于行为分析的数字钢笔汉字笔刷算法研究
+AU  - 蒋, 芷漩
+PY  - 2023
+PB  - 浙江大学，计算机科学与技术学院，电子信息专业硕士学位论文
+KW  - 汉字
+KW  - 笔刷美感
+KW  - 访谈
+KW  - 评价指标
+KW  - 粗细
+KW  - 边缘锐度
+KW  - 断笔
+KW  - 手写笔人因/cnki
+UR  - https://kns.cnki.net/kns8s/defaultresult/index?kw=%E5%9F%BA%E4%BA%8E%E8%A1%8C%E4%B8%BA%E5%88%86%E6%9E%90%E7%9A%84%E6%95%B0%E5%AD%97%E9%92%A2%E7%AC%94%E6%B1%89%E5%AD%97%E7%AC%94%E5%88%B7%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6
+ER  - 
+
+TY  - THES
+TI  - 两种典型汉字输入装置的输入绩效及认知负荷研究
+AU  - 王, 丽
+PY  - 2010
+PB  - 浙江大学，应用心理学硕士学位论文
+KW  - 汉字
+KW  - 认知负荷
+KW  - 双任务
+KW  - 听觉
+KW  - 课堂快记
+KW  - 手写笔人因/cnki
+UR  - https://kns.cnki.net/kns8s/defaultresult/index?kw=%E4%B8%A4%E7%A7%8D%E5%85%B8%E5%9E%8B%E6%B1%89%E5%AD%97%E8%BE%93%E5%85%A5%E8%A3%85%E7%BD%AE%E7%9A%84%E8%BE%93%E5%85%A5%E7%BB%A9%E6%95%88%E5%8F%8A%E8%AE%A4%E7%9F%A5%E8%B4%9F%E8%8D%B7%E7%A0%94%E7%A9%B6
+ER  - 
+
+TY  - THES
+TI  - 基于力矢量的笔式交互方法与应用研究
+AU  - 罗, 健飞
+PY  - 2012
+PB  - 中国科学技术大学，模式识别与智能系统博士学位论文
+KW  - 传感器
+KW  - 接触力
+KW  - 数字墨水
+KW  - 笔迹方向
+KW  - 毛笔书法
+KW  - 手写笔人因/cnki
+UR  - https://kns.cnki.net/kns8s/defaultresult/index?kw=%E5%9F%BA%E4%BA%8E%E5%8A%9B%E7%9F%A2%E9%87%8F%E7%9A%84%E7%AC%94%E5%BC%8F%E4%BA%A4%E4%BA%92%E6%96%B9%E6%B3%95%E4%B8%8E%E5%BA%94%E7%94%A8%E7%A0%94%E7%A9%B6
+ER  - 
+
+TY  - JOUR
+TI  - Effect of Pressing Force on Perceived Vibrotactile Intensity in Stylus-Mediated Interaction
+AU  - Sun, Chongyang
+AU  - Yan, Xuezhi
+AU  - Nai, Weizhi
+AU  - Sun, Xiaoying
+AU  - Wang, Qinglong
+PY  - 2025
+JO  - IEEE Transactions on Haptics
+VL  - 18
+IS  - 4
+SP  - 923
+EP  - 935
+DO  - 10.1109/TOH.2025.3615661
+KW  - 振动强度
+KW  - 笔尖力
+KW  - 执行器方向
+KW  - 静止与划动
+KW  - 感知觉
+KW  - 手写笔人因/late
+UR  - https://doi.org/10.1109/TOH.2025.3615661
+ER  - 
+
+TY  - JOUR
+TI  - Quantitative analysis of handwriting kinematics in primary and lower secondary school children through a sensorized ink pen: A cross-sectional population-based study
+AU  - Toffoli, Simone
+AU  - Dui, Linda Greta
+AU  - Fontolan, Stefania
+AU  - Lunardini, Francesca
+AU  - Malavolti, Milad
+AU  - Piazzalunga, Chiara
+AU  - Donati, Alice
+AU  - Cornoldi, Cesare
+AU  - Termine, Cristiano
+AU  - Ferrante, Simona
+PY  - 2026
+JO  - PLOS Digital Health
+VL  - 5
+IS  - 7
+SP  - e0001503
+DO  - 10.1371/journal.pdig.0001503
+KW  - 运动学
+KW  - 真实纸笔参照
+KW  - 抬笔
+KW  - 压力变异
+KW  - 倾角
+KW  - 开放数据
+KW  - 手写笔人因/late
+UR  - https://doi.org/10.1371/journal.pdig.0001503
+L1  - https://journals.plos.org/digitalhealth/article/file?id=10.1371%2Fjournal.pdig.0001503&type=printable
+ER  - 
+
+TY  - JOUR
+TI  - Workload estimation of handwriting tasks using time series of pen pressure
+AU  - KURAMOTO, Akisue
+AU  - HIRANAI, Kazuki
+AU  - SEO, Akihiko
+PY  - 2020
+JO  - Transactions of the JSME (in Japanese)
+VL  - 86
+IS  - 887
+SP  - 19
+EP  - 00416-19-00416
+DO  - 10.1299/transjsme.19-00416
+KW  - 书写负担
+KW  - 笔尖力
+KW  - 六轴力传感器
+KW  - 四字熟语
+KW  - 抬落笔
+KW  - 手写笔人因/late
+UR  - https://doi.org/10.1299/transjsme.19-00416
+L1  - https://www.jstage.jst.go.jp/article/transjsme/86/887/86_19-00416/_pdf
+ER  - 
+
+TY  - JOUR
+TI  - 画面保護フィルムの摩擦特性がスタイラスによるトレースの操作性に及ぼす影響
+AU  - 木村, 美南子
+AU  - 西村, 崇宏
+AU  - 土井, 幸輝
+PY  - 2024
+JO  - 人間生活工学，25(2)，50–58（2024 年 9 月刊，2026 年 7 月于 J-STAGE 公开）
+DO  - 10.32159/ningenseikatsukogaku.25.2_50
+KW  - 贴膜
+KW  - 笔尖摩擦
+KW  - 动摩擦系数
+KW  - 轨迹误差
+KW  - 主观易写度
+KW  - 卡滞
+KW  - Surface Pen
+KW  - 手写笔人因/late
+UR  - https://www.jstage.jst.go.jp/article/ningenseikatsukogaku/25/2/25_50/_article/-char/ja
+L1  - https://www.jstage.jst.go.jp/article/ningenseikatsukogaku/25/2/25_50/_pdf/-char/en
+ER  - 
+
+TY  - JOUR
+TI  - Are the shapes and sizes of pen barrel the factors to influence handwriting kinetics?
+AU  - Kuo, Li-Chieh
+AU  - Tsai, Chung-Hung
+AU  - Hsu, Chieh-Hsiang
+AU  - Lin, Cheng-Feng
+AU  - Hsu, Hsiu-Yun
+AU  - Liu, Chin-Wei
+AU  - Lin, Yu-Chen
+PY  - 2025
+JO  - Applied Ergonomics
+VL  - 129
+SP  - 104595
+DO  - 10.1016/j.apergo.2025.104595
+KW  - 笔杆截面
+KW  - 握径
+KW  - 三指握力
+KW  - 笔尖力
+KW  - 年龄差异
+KW  - 手写笔人因/late
+UR  - https://doi.org/10.1016/j.apergo.2025.104595
+L1  - https://s3.amazonaws.com/kajabi-storefronts-production/file-uploads/sites/21391/downloads/3c4420-4c81-24b-efa7-cd747f84aa8_Aretheshapesandsizesofpenbarrel_2_.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The Research on the Handwriting Stability in Different Devices and Conditions
+AU  - Lai, Hsiang-Ju
+AU  - Tsai, Long-Huang
+AU  - Hsu, Kung-Yang
+AU  - Yang, Wen-Chao
+PY  - 2026
+JO  - Sensors
+VL  - 26
+IS  - 2
+SP  - 538
+DO  - 10.3390/s26020538
+KW  - 重复性
+KW  - 中文书写
+KW  - 跨设备
+KW  - 轨迹稳定性
+KW  - 手指与笔
+KW  - 手写笔人因/late
+UR  - https://doi.org/10.3390/s26020538
+L1  - https://mdpi-res.com/d_attachment/sensors/sensors-26-00538/article_deploy/sensors-26-00538.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Proactive neural preparation across individual handwriting strokes: links to tool properties and cognitive performance
+AU  - Ihara, Aya S.
+AU  - Nakajima, Kae
+AU  - Watanabe, Hiroki
+AU  - Miyamoto, Akihiro
+AU  - Kake, Akiyuki
+AU  - Kaneda, Takenori
+AU  - Hasegawa, Yuya
+AU  - Naruse, Yasushi
+PY  - 2026
+JO  - Research Square
+DO  - 10.21203/rs.3.rs-9047602/v1
+KW  - 主动控制
+KW  - 摩擦
+KW  - 起笔
+KW  - EEG
+KW  - 笔尖材料
+KW  - 预印本
+KW  - 手写笔人因/late
+UR  - https://doi.org/10.21203/rs.3.rs-9047602/v1
+L1  - https://www.researchsquare.com/article/rs-9047602/v1.pdf
+ER  - 
+
+TY  - CONF
+TI  - Comparison of Handwriting Performance of Paper / Tablet / e-Paper in Various Conditions including Standing Position
+AU  - Fujisaki, Kanako
+AU  - Omodani, Makoto
+PY  - 2019
+T2  - Proceedings of the International Display Workshops
+SP  - 1397
+DO  - 10.36463/idw.2019.1397
+KW  - 站姿
+KW  - 屏幕与纸
+KW  - 真实任务
+KW  - 持板负担
+KW  - 电子纸
+KW  - 手写笔人因/late
+UR  - https://doi.org/10.36463/idw.2019.1397
+L1  - https://pub-files.atlas.jp/fs/public/idw2019/ver_1/abstract/en/EP1-4L.pdf
+ER  - 
+
+TY  - CONF
+TI  - Comparison of Note-Taking Efficiencies when using Standard- and Paperlike-Films Installed on Tablet-PC with Stylus Pen
+AU  - Rehman, Anis Ur
+AU  - Hara, Takashi
+AU  - Kuniya, Toru
+AU  - Fukuzoe, Takaaki
+AU  - Soyama, Kana
+AU  - Ohtsuka, Sakuichi
+PY  - 2022
+T2  - Proceedings of the International Display Workshops
+SP  - 694
+DO  - 10.36463/idw.2022.0694
+KW  - 类纸膜
+KW  - 保护膜
+KW  - 描摹
+KW  - 笔记速度
+KW  - 偏好
+KW  - 手写笔人因/late
+UR  - https://doi.org/10.36463/idw.2022.0694
+L1  - https://pub-files.atlas.jp/fs/public/idw2022/ver_1/abstract/en/VHFp1-02.pdf
+ER  - 
+
+TY  - CONF
+TI  - Transtiff: A Stylus-shaped Interface for Rendering Perceived Stiffness of Virtual Objects via Stylus Stiffness Control
+AU  - Komatsu, Ryoya
+AU  - Ogura, Ayumu
+AU  - Yoshida, Shigeo
+AU  - Tanaka, Kazutoshi
+AU  - Itoh, Yuichi
+PY  - 2025
+T2  - 2025 IEEE Conference Virtual Reality and 3D User Interfaces (VR)
+SP  - 645
+EP  - 655
+DO  - 10.1109/VR59515.2025.00087
+KW  - 笔身刚度
+KW  - 主动触觉
+KW  - 视触整合
+KW  - 二选一
+KW  - 研究原型
+KW  - 手写笔人因/late
+UR  - https://doi.org/10.1109/VR59515.2025.00087
+L1  - https://arxiv.org/pdf/2502.09899
+ER  - 
+
+TY  - CONF
+TI  - Evaluating Tactile Feedback and Direct vs. Indirect Stylus Input in Pointing and Crossing Selection Tasks
+AU  - Forlines, Clifton
+AU  - Balakrishnan, Ravin
+PY  - 2008
+T2  - Proceedings of the SIGCHI Conference on Human Factors in Computing Systems
+SP  - 1563
+EP  - 1572
+DO  - 10.1145/1357054.1357299
+KW  - 手笔遮挡
+KW  - 触觉确认
+KW  - 直接输入
+KW  - 点击与穿越
+KW  - 笔内执行器
+KW  - 速度与准确性
+KW  - 手写笔人因/late
+UR  - https://doi.org/10.1145/1357054.1357299
+L1  - https://www.cliftonforlines.com/papers/2008_forlines_evaluating_tactile_feedback.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Evaluations of Efficiency and Comfort in Paper and Electronic Mediums in Handwriting Tasks
+AU  - Fujisaki, Kanako
+AU  - Omodani, Makoto
+PY  - 2021
+JO  - Journal of the Imaging Society of Japan, 60(3), 232–236
+DO  - 10.11370/isj.60.232
+KW  - 课堂速记
+KW  - 投影抄录
+KW  - 纸屏比较
+KW  - 电子纸
+KW  - 眼疲劳
+KW  - 舒适度
+KW  - 手写笔人因/late
+UR  - https://doi.org/10.11370/isj.60.232
+L1  - https://www.jstage.jst.go.jp/article/isj/60/3/60_232/_pdf
+ER  - 
+
+TY  - ELEC
+TI  - OPPO Pencil 笔触随心，流畅精致
+AU  - OPPO
+PB  - OPPO
+KW  - OPPO
+KW  - 压感
+KW  - 延迟
+KW  - 握持
+KW  - 手写笔人因/benchmark
+UR  - https://www.oppo.com/cn/accessories/oppo-pencil/
+ER  - 
+
+TY  - ELEC
+TI  - OPPO 平板电脑：平板配件
+AU  - OPPO
+PB  - OPPO
+KW  - OPPO
+KW  - 代际
+KW  - 振动
+KW  - 手写笔人因/benchmark
+UR  - https://www.oppo.com/cn/tablets/
+ER  - 
+
+TY  - ELEC
+TI  - OPPO Pad 3 Pro
+AU  - OPPO
+PB  - OPPO
+KW  - OPPO
+KW  - 压感
+KW  - 兼容
+KW  - 手写笔人因/benchmark
+UR  - https://www.oppo.com/en/accessories/oppo-pad-3-pro/
+ER  - 
+
+TY  - ELEC
+TI  - Apple Pencil
+AU  - Apple
+PB  - Apple
+KW  - Apple
+KW  - 手势
+KW  - 振动
+KW  - 手写笔人因/benchmark
+UR  - https://www.apple.com/uk/apple-pencil/
+ER  - 
+
+TY  - ELEC
+TI  - Apple Pencil Pro – Tech Specs
+AU  - Apple
+PB  - Apple
+KW  - Apple
+KW  - 重量
+KW  - 直径
+KW  - 手写笔人因/benchmark
+UR  - https://support.apple.com/en-ie/120123
+ER  - 
+
+TY  - ELEC
+TI  - HUAWEI M-Pencil Pro
+AU  - 华为
+PB  - 华为
+KW  - 华为
+KW  - 笔尖
+KW  - 事件振动
+KW  - 涂层
+KW  - 手写笔人因/benchmark
+UR  - https://consumer.huawei.com/cn/accessories/m-pencil-pro/
+ER  - 
+
+TY  - ELEC
+TI  - HUAWEI M-Pencil Pro手写笔双击与轻捏功能使用说明
+AU  - 华为
+PB  - 华为
+KW  - 华为
+KW  - 手势
+KW  - 事件振动
+KW  - 手写笔人因/benchmark
+UR  - https://consumer.huawei.com/cn/support/content/zh-cn16058712/
+ER  - 
+
+TY  - ELEC
+TI  - HUAWEI M-Pencil (3rd generation)
+AU  - Huawei
+PB  - Huawei
+KW  - 华为
+KW  - 协议
+KW  - 压感
+KW  - 手写笔人因/benchmark
+UR  - https://consumer.huawei.com/en/accessories/m-pencil-3rd-generation/
+ER  - 
+
+TY  - ELEC
+TI  - Differences between stylus tips of HUAWEI M-Pencil series
+AU  - Huawei
+PB  - Huawei
+KW  - 华为
+KW  - 笔尖
+KW  - 摩擦
+KW  - 手写笔人因/benchmark
+UR  - https://consumer.huawei.com/ph/support/content/en-us16058711/
+ER  - 
+
+TY  - ELEC
+TI  - S Pen for Galaxy Tab S11 Series
+AU  - Samsung
+PB  - Samsung
+KW  - 三星
+KW  - 握持
+KW  - 笔尖
+KW  - 手写笔人因/benchmark
+UR  - https://www.samsung.com/us/business/mobile-accessories/s-pen-galaxy-tab-s11-s11-ultra-sku-ej-px730bweguj/
+ER  - 
+
+TY  - ELEC
+TI  - Learn about the different Samsung S Pens
+AU  - Samsung
+PB  - Samsung
+KW  - 三星
+KW  - 供电
+KW  - 兼容
+KW  - 手写笔人因/benchmark
+UR  - https://www.samsung.com/us/support/answer/ANS10003226/
+ER  - 
+
+TY  - ELEC
+TI  - Use the S Pen with your Galaxy tablet
+AU  - Samsung Canada
+PY  - 2026
+PB  - Samsung Canada
+KW  - 三星
+KW  - 声音
+KW  - 软件反馈
+KW  - 手写笔人因/benchmark
+UR  - https://www.samsung.com/ca/support/mobile-devices/galaxy-tablet-use-the-s-pen/
+ER  - 
+
+TY  - ELEC
+TI  - Use Surface Slim Pen
+AU  - Microsoft
+PB  - Microsoft
+KW  - 微软
+KW  - 振动
+KW  - 可维修性
+KW  - 手写笔人因/benchmark
+UR  - https://support.microsoft.com/en-us/surface/accessories/pen/use-surface-slim-pen
+ER  - 
+
+TY  - ELEC
+TI  - Pen haptic (tactile) feedback
+AU  - Microsoft
+PB  - Microsoft
+KW  - 微软
+KW  - 连续纹理
+KW  - 事件振动
+KW  - 手写笔人因/benchmark
+UR  - https://learn.microsoft.com/en-us/windows/apps/develop/input/pen-haptics
+ER  - 
+
+TY  - ELEC
+TI  - Haptic Pen Validation Guide
+AU  - Microsoft
+PY  - 2021
+PB  - Microsoft
+KW  - 微软
+KW  - 振动
+KW  - 验证
+KW  - 手写笔人因/benchmark
+UR  - https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/haptic-pen-validation-guide
+ER  - 
+
+TY  - ELEC
+TI  - Set up your Pro Pen 3
+AU  - Wacom
+PB  - Wacom
+KW  - Wacom
+KW  - 质心
+KW  - 配重
+KW  - 握套
+KW  - 手写笔人因/benchmark
+UR  - https://101.wacom.com/userhelp/en/SetupProPen3.htm
+ER  - 
+
+TY  - ELEC
+TI  - Overview – Lenovo Tab Pen Pro (AP600U)
+AU  - Lenovo
+PY  - 2025
+PB  - Lenovo
+KW  - 联想
+KW  - 笔尖
+KW  - 姿态
+KW  - 振动
+KW  - 手写笔人因/benchmark
+UR  - https://pcsupport.lenovo.com/ax/en/accessories/acc500381
+ER  - 
+
+TY  - ELEC
+TI  - Xiaomi Focus Pen Pro
+AU  - Xiaomi
+PB  - Xiaomi
+KW  - 小米
+KW  - 手势
+KW  - 笔尖
+KW  - 振动
+KW  - 手写笔人因/benchmark
+UR  - https://www.mi.com/uk/product/xiaomi-focus-pen-pro/
+ER  - 
+
+TY  - ELEC
+TI  - Accessories for reMarkable paper tablets
+AU  - reMarkable
+PB  - reMarkable
+KW  - 电子纸
+KW  - 质感
+KW  - 笔尖
+KW  - 重量
+KW  - 手写笔人因/benchmark
+UR  - https://support.remarkable.com/articles/Knowledge/Accessories-for-reMarkable-paper-tablets
+ER  - 
+
+TY  - ELEC
+TI  - Wacom Company Introduction for IR
+AU  - Wacom
+PY  - 2024
+PB  - Wacom
+KW  - Wacom
+KW  - EMR
+KW  - AES
+KW  - 结构
+KW  - 手写笔人因/benchmark
+UR  - https://investors.wacom.com/wp/wp-content/uploads/2024/07/Wacom-Intro_E_202407_print.pdf
+ER  - 
+
+TY  - ELEC
+TI  - Universal Stylus Initiative
+AU  - Universal Stylus Initiative
+PB  - Universal Stylus Initiative
+KW  - USI
+KW  - 标准
+KW  - 兼容
+KW  - 手写笔人因/benchmark
+UR  - https://universalstylus.org/
+ER  - 
+
+TY  - ELEC
+TI  - Apple Pencil Teardown
+AU  - Walter Galan
+PY  - 2015
+PB  - iFixit
+KW  - Apple
+KW  - 拆解
+KW  - 笔尖
+KW  - 电池
+KW  - 手写笔人因/benchmark
+UR  - https://documents.cdn.ifixit.com/pdf/ifixit/guide_52955_en.pdf
+ER  - 
+
+TY  - ELEC
+TI  - Introducing PencilKit
+AU  - Apple
+PY  - 2019
+PB  - Apple
+KW  - Apple
+KW  - 传感
+KW  - 压力
+KW  - 延迟
+KW  - 手写笔人因/benchmark
+UR  - https://developer.apple.com/videos/play/wwdc2019/221/
+ER  - 
+
+TY  - ELEC
+TI  - Advanced stylus features
+AU  - Google Android Developers
+PB  - Google Android Developers
+KW  - Android
+KW  - 防误触
+KW  - 渲染
+KW  - 延迟
+KW  - 手写笔人因/benchmark
+UR  - https://developer.android.com/develop/ui/views/touch-and-input/stylus-input/advanced-stylus-features
+ER  - 
+
+TY  - ELEC
+TI  - Active Pen Tests
+AU  - Microsoft
+PB  - Microsoft
+KW  - 微软
+KW  - 工程度量
+KW  - 轨迹
+KW  - 手写笔人因/benchmark
+UR  - https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/active-pen-tests
+ER  - 
+
+TY  - ELEC
+TI  - Pressure Levels
+AU  - Microsoft
+PB  - Microsoft
+KW  - 微软
+KW  - 压感
+KW  - 校准
+KW  - 手写笔人因/benchmark
+UR  - https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/pressure-levels
+ER  - 
+
+TY  - ELEC
+TI  - Stationary Jitter (stationary-jitter)
+AU  - Microsoft
+PY  - 2021
+PB  - Microsoft
+KW  - 微软
+KW  - 抖动
+KW  - 判据
+KW  - 手写笔人因/benchmark
+UR  - https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/stationary-jitter
+ER  - 
+
+TY  - ELEC
+TI  - Haptic Energy Consumption (Rev. A)
+AU  - Texas Instruments
+PB  - Texas Instruments
+KW  - ERM
+KW  - LRA
+KW  - 压电
+KW  - 能耗
+KW  - 手写笔人因/benchmark
+UR  - https://www.ti.com/lit/an/sloa194a/sloa194a.pdf
+ER  - 
+
+TY  - ELEC
+TI  - PowerHap 0704 – Piezo Haptic Actuators (0704H013V060)
+AU  - TDK Electronics
+PY  - 2023
+PB  - TDK Electronics
+KW  - 压电
+KW  - 笔尖
+KW  - 结构
+KW  - 手写笔人因/benchmark
+UR  - https://www.tdk-electronics.tdk.cn/inf/20/10/ds/0704H013V060.pdf
+ER  - 
+
+TY  - ELEC
+TI  - Life Made Smooth: OnePlus Unveils Next-Gen Flagship Tablet, the OnePlus Pad 2
+AU  - OnePlus
+PY  - 2024
+PB  - OnePlus
+KW  - 一加
+KW  - 线性马达
+KW  - 质感
+KW  - 手写笔人因/benchmark
+UR  - https://www.oneplus.com/ro/press/press-release/life-made-smooth-oneplus-unveils-next-gen-flagship-tablet-the-oneplus-pad-2
+ER  - 
+
+TY  - ELEC
+TI  - HUAWEI MatePad 11.5 S
+AU  - 华为
+PB  - 华为
+KW  - 华为
+KW  - 屏面
+KW  - 光学
+KW  - 手写笔人因/benchmark
+UR  - https://consumer.huawei.com/cn/tablets/matepad-11-5-s-2025/
+ER  - 
+
+TY  - ELEC
+TI  - Paperlike 3 – iPad screen protector
+AU  - Paperlike
+PB  - Paperlike
+KW  - 贴膜
+KW  - 磨耗
+KW  - 光学
+KW  - 手写笔人因/benchmark
+UR  - https://paperlike.com/collections/ipad-accessories/products/paperlike-for-ipad
+ER  - 
+
+TY  - ELEC
+TI  - 华为手写笔支持哪些华为平板/电脑
+AU  - 华为
+PB  - 华为
+KW  - 华为
+KW  - 兼容
+KW  - 代际
+KW  - 手写笔人因/benchmark
+UR  - https://consumer.huawei.com/cn/support/content/zh-cn00737675/
+ER  - 
+
+TY  - JOUR
+TI  - Haptic Experience and the Design of Drawing Interfaces
+AU  - Sulaiman, Suziah
+AU  - Blandford, Ann
+AU  - Cairns, Paul
+PY  - 2010
+JO  - Interacting with Computers
+VL  - 22
+IS  - 3
+SP  - 193
+EP  - 205
+DO  - 10.1016/j.intcom.2009.11.009
+LA  - en
+KW  - 艺术家访谈
+KW  - 绘图体验
+KW  - 触觉词汇
+KW  - 个体偏好
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1016/j.intcom.2009.11.009
+L1  - https://discovery.ucl.ac.uk/98395/1/98395_Sulaiman-preprint.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Design and evaluation approach for increasing stability and performance of touch pens in screen handwriting tasks
+AU  - Wu, Fong-Gong
+AU  - Luo, Shuyi
+PY  - 2006
+JO  - Applied Ergonomics 37(3), 319–327
+DO  - 10.1016/j.apergo.2005.06.010
+LA  - en
+KW  - 握持支撑
+KW  - 三任务比较
+KW  - 工作姿势
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1016/j.apergo.2005.06.010
+ER  - 
+
+TY  - THES
+TI  - Get a grip: Analysis of muscle activity and perceived comfort in using stylus grips
+AU  - Henry, Evanda Vanease
+PY  - 2017
+PB  - New Jersey Institute of Technology, M.S. in Occupational Safety and Health Engineering
+LA  - en
+KW  - 笔套
+KW  - 表面肌电
+KW  - 舒适与负荷
+KW  - 反例
+KW  - 手写笔人因/follow
+UR  - https://digitalcommons.njit.edu/theses/2/
+L1  - https://stacks.cdc.gov/view/cdc/248681/cdc_248681_DS1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Variability of Grip Kinetics during Adult Signature Writing
+AU  - Ghali, Bassma
+AU  - Thalanki Anantha, Nayanashri
+AU  - Chan, Jennifer
+AU  - Chau, Tom
+PY  - 2013
+JO  - PLoS ONE
+VL  - 8
+IS  - 5
+SP  - e63216
+DO  - 10.1371/journal.pone.0063216
+LA  - en
+KW  - 成人签名
+KW  - 握力分布
+KW  - 重复测量
+KW  - 个体差异
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1371/journal.pone.0063216
+L1  - https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0063216&type=printable
+ER  - 
+
+TY  - JOUR
+TI  - Writing Forces Associated With Four Pencil Grasp Patterns in Grade 4 Children
+AU  - Schwellnus, Heidi
+AU  - Carnahan, Heather
+AU  - Kushki, Azadeh
+AU  - Polatajko, Helene
+AU  - Missiuna, Cheryl
+AU  - Chau, Tom
+PY  - 2013
+JO  - American Journal of Occupational Therapy 67(2), 218–227
+DO  - 10.5014/ajot.2013.005538
+LA  - en
+KW  - 儿童书写
+KW  - 握力与轴压
+KW  - 可读性
+KW  - 动作代偿
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.5014/ajot.2013.005538
+ER  - 
+
+TY  - CONF
+TI  - The Effect of Auditory Cues on the Audiotactile Roughness Perception: Modulation Frequency and Sound Pressure Level
+AU  - Altinsoy, M. Ercan
+PY  - 2008
+T2  - Lecture Notes in Computer Science
+SP  - 120
+EP  - 129
+DO  - 10.1007/978-3-540-87883-4_13
+LA  - en
+KW  - 听触觉整合
+KW  - 书写声
+KW  - 粗糙度
+KW  - 心理物理
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1007/978-3-540-87883-4_13
+ER  - 
+
+TY  - JOUR
+TI  - An Analysis of User Preference toward Handwriting Instruments
+AU  - Kao, Henry S. R.
+PY  - 1976
+JO  - Perceptual and Motor Skills
+VL  - 43
+IS  - 2
+SP  - 522
+EP  - 522
+DO  - 10.2466/pms.1976.43.2.522
+LA  - en
+KW  - 纸笔偏好
+KW  - 语义维度
+KW  - 实体参照
+KW  - 因人因任务
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.2466/pms.1976.43.2.522
+ER  - 
+
+TY  - JOUR
+TI  - Role of proprioception and vision in handwriting
+AU  - Hepp-Reymond, Marie-Claude
+AU  - Chakarov, Vihren
+AU  - Schulte-Mönting, Jürgen
+AU  - Huethe, Frank
+AU  - Kristeva, Rumyana
+PY  - 2009
+JO  - Brain Research Bulletin
+VL  - 79
+IS  - 6
+SP  - 365
+EP  - 370
+DO  - 10.1016/j.brainresbull.2009.05.013
+LA  - en
+KW  - 本体觉
+KW  - 触觉
+KW  - 视觉反馈
+KW  - 运动流畅性
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1016/j.brainresbull.2009.05.013
+ER  - 
+
+TY  - JOUR
+TI  - Children’s first handwriting productions show a rhythmic structure
+AU  - Pagliarini, Elena
+AU  - Scocchia, Lisa
+AU  - Vernice, Mirta
+AU  - Zoppello, Marina
+AU  - Balottin, Umberto
+AU  - Bouamama, Sana
+AU  - Guasti, Maria Teresa
+AU  - Stucchi, Natale
+PY  - 2017
+JO  - Scientific Reports 7, 5516
+DO  - 10.1038/s41598-017-05105-6
+LA  - en
+KW  - 儿童
+KW  - 运动程序
+KW  - 字内节奏
+KW  - 字幅与速度
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1038/s41598-017-05105-6
+L1  - https://www.nature.com/articles/s41598-017-05105-6.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Evaluating the special role of time in the control of handwriting
+AU  - Wright, Charles E.
+PY  - 1993
+JO  - Acta Psychologica 82, 5–52
+DO  - 10.1016/0001-6918(93)90003-A
+LA  - en
+KW  - 运动控制
+KW  - 运动等效
+KW  - 节奏
+KW  - 快写代价
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1016/0001-6918(93)90003-A
+L1  - https://bpb-us-e2.wpmucdn.com/sites.uci.edu/dist/0/367/files/2011/01/ActaPsych93.pdf
+ER  - 
+
+TY  - JOUR
+TI  - From sound to shape: Auditory perception of drawing movements
+AU  - Thoret, Etienne
+AU  - Aramaki, Mitsuko
+AU  - Kronland-Martinet, Richard
+AU  - Velay, Jean-Luc
+AU  - Ystad, Sølvi
+PY  - 2014
+JO  - Journal of Experimental Psychology: Human Perception and Performance
+VL  - 40
+IS  - 3
+SP  - 983
+EP  - 994
+DO  - 10.1037/a0035441
+LA  - en
+KW  - 笔划声
+KW  - 运动知觉
+KW  - 合成反馈
+KW  - 绘图
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1037/a0035441
+L1  - https://kronland.fr/wp-content/uploads/2015/05/2014_JEP_Thoret_et_al.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Sonification of Surface Tapping Changes Behavior, Surface Perception, and Emotion
+AU  - Tajadura-Jiménez, Ana
+AU  - Bianchi-Berthouze, Nadia
+AU  - Furfaro, Enrico
+AU  - Bevilacqua, Frédéric
+PY  - 2015
+JO  - IEEE MultiMedia
+VL  - 22
+IS  - 1
+SP  - 48
+EP  - 57
+DO  - 10.1109/MMUL.2015.14
+LA  - en
+KW  - 敲击声音
+KW  - 声学反馈
+KW  - 施力补偿
+KW  - 交互行为
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1109/MMUL.2015.14
+L1  - https://discovery.ucl.ac.uk/1464806/1/Furfaro_etal_IEEE_Multimedia_revision_FINAL.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Perceived Hardness through Actual and Virtual Damped Natural Vibrations
+AU  - Higashi, Kosuke
+AU  - Okamoto, Shogo
+AU  - Yamada, Yoji
+PY  - 2018
+JO  - IEEE Transactions on Haptics
+VL  - 11
+IS  - 4
+SP  - 646
+EP  - 651
+DO  - 10.1109/TOH.2018.2841820
+LA  - en
+KW  - 敲击硬感
+KW  - 衰减振动
+KW  - 振动参数
+KW  - 个体差异
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1109/TOH.2018.2841820
+L1  - https://hci.fpark.tmu.ac.jp/shogo_okamoto/papers/higashiToH2018.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Texture perception through direct and indirect touch: An analysis of perceptual space for tactile textures in two modes of exploration
+AU  - Yoshioka, T.
+AU  - Bensmaïa, S. J.
+AU  - Craig, J. C.
+AU  - Hsiao, S. S.
+PY  - 2007
+JO  - Somatosensory &amp; Motor Research
+VL  - 24
+IS  - 1-2
+SP  - 53
+EP  - 70
+DO  - 10.1080/08990220701318163
+LA  - en
+KW  - 笔状工具
+KW  - 笔尖材料
+KW  - 纹理感知
+KW  - 感觉量表
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1080/08990220701318163
+ER  - 
+
+TY  - JOUR
+TI  - Metal Sounds Stiffer than Drums for Ears, but Not Always for Hands: Low-Level Auditory Features Affect Multisensory Stiffness Perception More than High-Level Categorical Information
+AU  - Liu, Juan
+AU  - Ando, Hiroshi
+PY  - 2016
+JO  - PLOS ONE
+VL  - 11
+IS  - 11
+SP  - e0167023
+DO  - 10.1371/journal.pone.0167023
+LA  - en
+KW  - 声触整合
+KW  - 虚拟笔尖
+KW  - 硬度错觉
+KW  - 阻尼音色
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1371/journal.pone.0167023
+L1  - https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0167023&type=printable
+ER  - 
+
+TY  - JOUR
+TI  - 机械振动对平面触觉感知特性的影响
+AU  - 宋, 瑞
+AU  - 孙, 晓颖
+AU  - 刘, 国红
+PY  - 2020
+JO  - 北京航空航天大学学报
+VL  - 46
+IS  - 2
+SP  - 379
+EP  - 387
+DO  - 10.13700/j.bh.1001-5965.2019.0193
+LA  - zh-CN
+KW  - 机械振动
+KW  - 感觉阈值
+KW  - 手写笔人因/follow
+UR  - https://bhxb.buaa.edu.cn/bhzk/cn/article/doi/10.13700/j.bh.1001-5965.2019.0193
+ER  - 
+
+TY  - JOUR
+TI  - 手写多维力信息的测量与特征分析
+AU  - 罗, 健飞
+AU  - 林, 秋诗
+AU  - 吴, 宝元
+AU  - 申, 飞
+AU  - 吴, 仲城
+PY  - 2012
+JO  - 传感技术学报
+VL  - 25
+IS  - 9
+SP  - 1274
+EP  - 1279
+DO  - 10.3969/j.issn.1004-1699.2012.09.019
+LA  - zh-CN
+KW  - 笔压
+KW  - 握力
+KW  - 手写笔人因/follow
+UR  - https://chinatransducers.seu.edu.cn/ch/reader/view_abstract.aspx?file_no=cg12000404&flag=1
+ER  - 
+
+TY  - JOUR
+TI  - 基于统计分析的虚拟毛笔模型及其应用
+AU  - 朱, 墨子
+AU  - 申, 飞
+AU  - 吴, 仲成
+AU  - 包, 鑫
+PY  - 2009
+JO  - 计算机工程
+VL  - 35
+IS  - 16
+SP  - 283
+EP  - 284，封三
+DO  - 10.3969/j.issn.1000-3428.2009.16.102
+LA  - zh-CN
+KW  - 笔压
+KW  - 线宽
+KW  - 手写笔人因/follow
+UR  - https://www.ecice06.com/CN/10.3969/j.issn.1000-3428.2009.16.102
+ER  - 
+
+TY  - JOUR
+TI  - 基于笔纸墨物理属性的毛笔书法仿真
+AU  - 陈, 海强
+AU  - 罗, 健飞
+AU  - 温, 国华
+AU  - 吴, 仲城
+PY  - 2012
+JO  - 计算机辅助设计与图形学学报
+VL  - 24
+IS  - 9
+SP  - 1134
+EP  - 1138
+LA  - zh-CN
+KW  - 纸笔墨
+KW  - 渲染
+KW  - 手写笔人因/follow
+UR  - https://www.jcad.cn/article/id/afb409e4-ecac-44b5-96b4-6a558eb769d4
+ER  - 
+
+TY  - JOUR
+TI  - 不锈钢基笔头球座体表面润滑膜及其对书写性能的影响
+AU  - 苏, 娟
+AU  - 杜, 慧玲
+AU  - 郭, 亨长
+PY  - 2019
+JO  - 润滑与密封
+VL  - 44
+IS  - 5
+SP  - 83
+EP  - 89
+DO  - 10.3969/j.issn.0254-0150.2019.05.014
+LA  - zh-CN
+KW  - 笔尖
+KW  - 润滑
+KW  - 材料
+KW  - 手写笔人因/follow
+UR  - https://qikan.cmes.org/rhymf/CN/10.3969/j.issn.0254-0150.2019.05.014
+ER  - 
+
+TY  - JOUR
+TI  - 一种新的笔式交互范式的可用性评估
+AU  - 吴, 刚
+AU  - 田, 丰
+AU  - 李, 杰
+AU  - 牟, 书
+AU  - 戴, 国忠
+PY  - 2005
+JO  - 计算机工程与设计
+VL  - 26
+IS  - 3
+SP  - 570
+EP  - 572，610
+DO  - 10.16208/j.issn1000-7024.2005.03.003
+LA  - zh-CN
+KW  - 笔式交互
+KW  - 可用性
+KW  - 手写笔人因/follow
+UR  - https://ir.iscas.ac.cn/handle/311060/634
+ER  - 
+
+TY  - JOUR
+TI  - 上海地区学龄前儿童早期握笔及前书写能力评估的横断面研究
+AU  - 董, 传菲
+AU  - 刘, 钟泠
+AU  - 彭, 绍通
+AU  - 霍, 言言
+AU  - 洪, 霞
+AU  - 宋, 娇娇
+AU  - 张, 媛媛
+AU  - 郭, 遥
+AU  - 章, 金梦
+AU  - 仲, 炜
+AU  - 陈, 津津
+PY  - 2025
+JO  - 教育生物学杂志
+VL  - 13
+IS  - 5
+SP  - 325
+EP  - 330，335
+DO  - 10.3969/j.issn.2095-4301.2025.05.001
+LA  - zh-CN
+KW  - 握姿
+KW  - 儿童
+KW  - 手写笔人因/follow
+UR  - https://jyswx.cbpt.cnki.net/portal/journal/portal/client/paper/9215c470521e0ce00e9dc1687a550c8c
+ER  - 
+
+TY  - JOUR
+TI  - 儿童汉字书写习得年龄效应：来自抄写和听写的证据
+AU  - 于, 棋
+AU  - 巫, 金根
+AU  - 吴, 俊杰
+AU  - 闫, 国利
+PY  - 2025
+JO  - 心理与行为研究
+VL  - 23
+IS  - 2
+SP  - 145
+EP  - 152
+DO  - 10.12139/j.1672-0628.2025.02.001
+LA  - zh-CN
+KW  - 汉字
+KW  - 抄写
+KW  - 听写
+KW  - 手写笔人因/follow
+UR  - https://psybeh.tjnu.edu.cn/CN/10.12139/j.1672-0628.2025.02.001
+ER  - 
+
+TY  - JOUR
+TI  - 圆珠笔书写润滑度研究（一）
+AU  - 姚, 鹤忠
+AU  - 王, 通虎
+AU  - 李, 安
+PY  - 2014
+JO  - 文体用品与科技
+IS  - 7
+SP  - 18
+EP  - 22
+LA  - zh-CN
+KW  - 润滑
+KW  - 圆珠笔
+KW  - 偏好
+KW  - 手写笔人因/follow
+UR  - https://kns.cnki.net/kns8s/defaultresult/index?kw=%E5%9C%86%E7%8F%A0%E7%AC%94%E4%B9%A6%E5%86%99%E6%B6%A6%E6%BB%91%E5%BA%A6%E7%A0%94%E7%A9%B6%EF%BC%88%E4%B8%80%EF%BC%89
+ER  - 
+
+TY  - JOUR
+TI  - 智能书写分析与识别平台用于6～12岁儿童书写能力评估的研究报告
+AU  - 韩, 平
+AU  - 杨, 文艺
+AU  - 谢, 溢洋
+AU  - 谢, 秋蓉
+AU  - 王, 佳伟
+AU  - 杨, 彩虹
+AU  - 詹, 诗琪
+AU  - 严, 朝珊
+AU  - 张, 玉
+PY  - 2024
+JO  - 康复学报
+VL  - 34
+IS  - 3
+SP  - 251
+EP  - 261
+DO  - 10.3724/SP.J.1329.2024.03009
+LA  - zh-CN
+KW  - 汉字书写
+KW  - 儿童
+KW  - 手写笔人因/follow
+UR  - https://cjournal.hep.com.cn/2096-0328/CN/1217460199284872169
+ER  - 
+
+TY  - JOUR
+TI  - 儿童汉字练习：纸笔手写与键盘拼音输入的效果比较
+AU  - 陈, 京军
+AU  - 许, 磊
+AU  - 程, 晓荣
+AU  - 刘, 华山
+PY  - 2016
+JO  - 心理学报
+VL  - 48
+IS  - 10
+SP  - 1258
+EP  - 1269
+DO  - 10.3724/SP.J.1041.2016.01258
+LA  - zh-CN
+KW  - 汉字学习
+KW  - 键盘
+KW  - 手写笔人因/follow
+UR  - https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2016.01258
+ER  - 
+
+TY  - JOUR
+TI  - 笔式交互和触摸交互的融合策略
+AU  - 李, 岩
+AU  - 杨, 慧敏
+AU  - 辛, 义忠
+PY  - 2019
+JO  - 计算机辅助设计与图形学学报
+VL  - 31
+IS  - 12
+SP  - 2186
+EP  - 2196
+DO  - 10.3724/SP.J.1089.2019.17782
+LA  - zh-CN
+KW  - 触摸
+KW  - 笔式交互
+KW  - 手写笔人因/follow
+UR  - https://www.jcad.cn/article/doi/10.3724/SP.J.1089.2019.17782
+ER  - 
+
+TY  - JOUR
+TI  - 在线双向适应的笔手势界面框架研究
+AU  - 徐, 礼爽
+AU  - 田, 丰
+AU  - 吕, 菲
+AU  - 戴, 国忠
+AU  - 王, 宏安
+PY  - 2010
+JO  - 计算机学报
+VL  - 33
+IS  - 6
+SP  - 1100
+EP  - 1109
+DO  - 10.3724/SP.J.1016.2010.01100
+LA  - zh-CN
+KW  - 笔势
+KW  - 运动适应
+KW  - 手写笔人因/follow
+UR  - https://ir.iscas.ac.cn/handle/311060/10096
+ER  - 
+
+TY  - JOUR
+TI  - 点阵识别技术支持的纸笔书法智能教学系统
+AU  - 田, 雪松
+AU  - 张, 晓梅
+PY  - 2019
+JO  - 人工智能
+IS  - 3
+SP  - 64
+EP  - 70
+DO  - 10.16453/j.cnki.issn2096-5036.2019.03.009
+LA  - zh-CN
+KW  - 纸笔
+KW  - 书法
+KW  - 手写笔人因/follow
+UR  - https://aic-fe.bnu.edu.cn/docs/20200709140017726720.pdf
+L1  - https://aic-fe.bnu.edu.cn/docs/20200709140017726720.pdf
+ER  - 
+
+TY  - JOUR
+TI  - 计算机时代的书写心理学
+AU  - 李, 慧敏
+AU  - 王, 若萌
+AU  - 王, 权红
+AU  - 邱, 江
+PY  - 2015
+JO  - 心理科学进展
+VL  - 23
+IS  - 10
+SP  - 1843
+EP  - 1851
+DO  - 10.3724/SP.J.1042.2015.01843
+LA  - zh-CN
+KW  - 书写心理
+KW  - 综述
+KW  - 手写笔人因/follow
+UR  - https://journal.psych.ac.cn/xlkxjz/CN/10.3724/SP.J.1042.2015.01843
+ER  - 
+
+TY  - JOUR
+TI  - 中性笔笔痕特征的实证分析
+AU  - 周, 青
+AU  - 梁, 静
+PY  - 2015
+JO  - 四川警察学院学报
+VL  - 27
+IS  - 2
+SP  - 58
+EP  - 63
+DO  - 10.16022/j.cnki.cn51-1716/d.2015.02.011
+LA  - zh-CN
+KW  - 中性笔
+KW  - 笔痕
+KW  - 笔压
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.16022/j.cnki.cn51-1716/d.2015.02.011
+ER  - 
+
+TY  - CONF
+TI  - Bridging Analog and Digital: Exploring the Present and Future of Digital Pens in Supporting Planning at Work
+AU  - Ahmetoglu, Yoana
+AU  - Mella, Jon
+AU  - Dowthwaite, Anna
+AU  - Chun, Rosalyn
+AU  - Gao, Gloria
+AU  - Goswami, Pradakshina
+AU  - Li, Sijia
+AU  - Liu, Maggie
+AU  - Tao, Tianchen
+AU  - Tian, Suizi
+AU  - Wu, Anto
+AU  - Cox, Anna L.
+PY  - 2025
+T2  - Proceedings of the 4th Annual Symposium on Human-Computer Interaction for Work (CHIWORK ’25), 15 pages
+DO  - 10.1145/3729176.3729187
+LA  - en
+KW  - 工作规划
+KW  - 纸数迁移
+KW  - 开放问卷
+KW  - 主题分析
+KW  - 情景概念评价
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1145/3729176.3729187
+L1  - https://discovery.ucl.ac.uk/id/eprint/10209355/1/chiwork25-11.pdf
+ER  - 
+
+TY  - CONF
+TI  - Crafting a Personal Journaling Practice: Negotiating Ecosystems of Materials, Personal Context, and Community in Analog Journaling
+AU  - Lin, Katherine
+AU  - Kawai-Yue, Juna
+AU  - Sklar, Adira
+AU  - Hecht, Lucy
+AU  - Sterman, Sarah
+AU  - Tseng, Tiffany
+PY  - 2025
+T2  - Proceedings of the 2025 ACM Conference on Creativity and Cognition (C&C ’25), 294–309
+DO  - 10.1145/3698061.3726923
+LA  - en
+KW  - 手帐
+KW  - 实体文具
+KW  - 顺滑感
+KW  - 材料访谈
+KW  - 创作与反思
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1145/3698061.3726923
+L1  - https://www.ssterman.web.illinois.edu/shared/pdfs/journaling.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A review of factors that influence adult handwriting performance
+AU  - Drempt, Nadege van
+AU  - McCluskey, Annie
+AU  - Lannin, Natasha A.
+PY  - 2011
+JO  - Australian Occupational Therapy Journal 58(5), 321–328
+DO  - 10.1111/j.1440-1630.2011.00960.x
+LA  - en
+KW  - 成人书写
+KW  - 综述
+KW  - 多种握姿
+KW  - 笔压
+KW  - 可读性
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1111/j.1440-1630.2011.00960.x
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting kinematics during learning to write with the dominant left hand in converted left-handers
+AU  - Stetter, Laura
+AU  - Sattler, Johanna Barbara
+AU  - Marquardt, Christian
+AU  - Hermsdörfer, Joachim
+PY  - 2023
+JO  - Scientific Reports
+DO  - 10.1038/s41598-023-28911-7
+LA  - en
+KW  - 左利手
+KW  - 运动学习
+KW  - 纵向
+KW  - 运动自动化
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1038/s41598-023-28911-7
+L1  - https://www.nature.com/articles/s41598-023-28911-7.pdf
+ER  - 
+
+TY  - JOUR
+TI  - SpARklingPaper: Enhancing Common Pen- And Paper-Based Handwriting Training for Children by Digitally Augmenting Papers Using a Tablet Screen
+AU  - Drey, Tobias
+AU  - Janek, Jessica
+AU  - Lang, Josef
+AU  - Puschmann, Dietmar
+AU  - Rietzler, Michael
+AU  - Rukzio, Enrico
+PY  - 2022
+JO  - Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies
+DO  - 10.1145/3550337
+LA  - en
+KW  - 熟悉工具
+KW  - 覆纸
+KW  - 课堂
+KW  - 访谈
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1145/3550337
+L1  - https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.100/1-hci/hci-paper/2022/IMWUT032022_Augmented_Writing.pdf
+ER  - 
+
+TY  - CONF
+TI  - LightWrite: Teach Handwriting to The Visually Impaired with A Smartphone
+AU  - Wu, Zihan
+AU  - Yu, Chun
+AU  - Xu, Xuhai
+AU  - Wei, Tong
+AU  - Zou, Tianyuan
+AU  - Wang, Ruolin
+AU  - Shi, Yuanchun
+PY  - 2021
+T2  - Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems
+DO  - 10.1145/3411764.3445322
+LA  - en
+KW  - 视障
+KW  - 语音反馈
+KW  - 可辨认度
+KW  - 学习
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1145/3411764.3445322
+L1  - https://pi.cs.tsinghua.edu.cn/lab/papers/LightWrite.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting legibility in primary school: comparing screen-based and validated paper-based assessments
+AU  - Sparaci, Laura
+AU  - Bonsignori, Chiara
+AU  - Provenzale, Cecilia
+AU  - Formica, Domenico
+AU  - Taffoni, Fabrizio
+PY  - 2026
+JO  - Reading and Writing
+DO  - 10.1007/s11145-026-10777-6
+LA  - en
+KW  - 跨介质效度
+KW  - 字形可辨认度
+KW  - 盲评
+KW  - 快慢任务
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1007/s11145-026-10777-6
+L1  - https://link.springer.com/content/pdf/10.1007/s11145-026-10777-6.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Biomechanical analyses of prolonged handwriting in subjects with and without perceived discomfort
+AU  - Chang, Shao-Hsia
+AU  - Chen, Chien-Liang
+AU  - Yu, Nan-Ying
+PY  - 2015
+JO  - Human Movement Science, 43, 1–8
+DO  - 10.1016/j.humov.2015.06.008
+LA  - en
+KW  - 成人
+KW  - 中文竖写
+KW  - 30分钟
+KW  - 纸笔
+KW  - 酸痛
+KW  - 腕角
+KW  - 运动控制
+KW  - 过程与产出
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1016/j.humov.2015.06.008
+ER  - 
+
+TY  - JOUR
+TI  - Changes in kinetics and kinematics of handwriting during a prolonged writing task in children with and without dysgraphia
+AU  - Kushki, Azadeh
+AU  - Schwellnus, Heidi
+AU  - Ilyas, Faizah
+AU  - Chau, Tom
+PY  - 2011
+JO  - Research in Developmental Disabilities, 32(3), 1058–1064
+DO  - 10.1016/j.ridd.2011.01.026
+LA  - en
+KW  - 儿童
+KW  - 10分钟
+KW  - 屏上抄写
+KW  - 握力
+KW  - 法向力
+KW  - 笔速
+KW  - 分段测量
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.1016/j.ridd.2011.01.026
+ER  - 
+
+TY  - JOUR
+TI  - Time Series Evaluation of Students’ Note-Taking and Their Teacher’s Behavior in a University Class: Using a New Device for Measuring Handwriting
+AU  - Yoshioka, Masako
+AU  - Fuji, Ken’ichi
+AU  - Sato, Keiko
+PY  - 2020
+JO  - Japanese Journal of Behavior Analysis, 35(1), 30–41
+DO  - 10.24456/jjba.35.1_30
+LA  - ja
+KW  - 大学生
+KW  - 模拟课堂
+KW  - 长时笔记
+KW  - 纸笔
+KW  - 时间序列
+KW  - 视觉呈现
+KW  - 讲课节奏
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.24456/jjba.35.1_30
+ER  - 
+
+TY  - JOUR
+TI  - Paper or Tablet? A Retrospective Study of Preference and Performance
+AU  - Galloway, Ross K.
+AU  - Forrest, Alexander
+AU  - Mackay, Leah
+PY  - 2026
+JO  - Education Sciences, 16(10), 1759, 1–15
+DO  - 10.3390/educsci16101759
+LA  - en
+KW  - 大学生
+KW  - 真实课程
+KW  - 物理笔记
+KW  - 纸笔和平板
+KW  - 偏好
+KW  - 焦点小组
+KW  - 回顾性研究
+KW  - 手写笔人因/follow
+UR  - https://doi.org/10.3390/educsci16101759
+ER  - 
+
+TY  - CONF
+TI  - Haptic stylus with inertial and vibro-tactile feedback
+AU  - Arasan, A.
+AU  - Basdogan, C.
+AU  - Sezgin, T. M.
+PY  - 2013
+T2  - 2013 World Haptics Conference (WHC)
+DO  - 10.1109/whc.2013.6548446
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/whc.2013.6548446
+ER  - 
+
+TY  - CONF
+TI  - Haptic-enabled virtual handwriting: Multimodal handwriting instructions for young students
+AU  - Fisackerly, Scott
+AU  - Zadeh, Mehrdad Hosseini
+PY  - 2010
+T2  - 2010 IEEE International Symposium on Haptic Audio Visual Environments and Games
+DO  - 10.1109/have.2010.5623963
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/have.2010.5623963
+ER  - 
+
+TY  - JOUR
+TI  - Haptic Feedback Relative Fidelity Measure for Stylus Writing Based on Triplet-CNN
+AU  - Liu, Ning
+AU  - Wang, Qinglong
+AU  - Nai, Weizhi
+AU  - Sun, Xiaoying
+PY  - 2024
+JO  - IEEE Transactions on Instrumentation and Measurement
+DO  - 10.1109/tim.2024.3470014
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/tim.2024.3470014
+ER  - 
+
+TY  - CHAP
+TI  - Can Haptic Feedback Improve Gesture Recognition in 3D Handwriting Systems?
+AU  - Babu, Dennis
+AU  - Kim, Seonghwan
+AU  - Nagano, Hikaru
+AU  - Konyo, Masashi
+AU  - Tadokoro, Satoshi
+PY  - 2016
+JO  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-319-43506-0_41
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/978-3-319-43506-0_41
+L1  - https://link.springer.com/content/pdf/10.1007/978-3-319-43506-0_41.pdf
+ER  - 
+
+TY  - CONF
+TI  - Combining Haptic Augmented Reality with a Stylus-Based Encountered-Type Display to Modify Perceived Hardness
+AU  - Zamani, Naghmeh
+AU  - Culbertson, Heather
+PY  - 2022
+T2  - 2022 IEEE Haptics Symposium (HAPTICS)
+DO  - 10.1109/haptics52432.2022.9765601
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/haptics52432.2022.9765601
+ER  - 
+
+TY  - CONF
+TI  - MagicPen: Enabling Dynamic Physical Scaffolding through Haptic Feedback for 3D Content Creation in VR with a Variable-length Stylus
+AU  - Wang, Zhicheng
+AU  - Xie, Tianze
+AU  - Lin, Yilong
+AU  - Zhang, Xuesong
+AU  - Giunchi, Daniele
+AU  - Ofek, Eyal
+AU  - Je, Seungwoo
+PY  - 2026
+T2  - Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology
+DO  - 10.1145/3830398.3830535
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/3830398.3830535
+ER  - 
+
+TY  - CONF
+TI  - Detection of Real and Virtual Fine Surface Features With a Haptic Interface and Stylus
+AU  - West, Aaron M.
+AU  - Cutkosky, Mark R.
+PY  - 1997
+T2  - Dynamic Systems and Control
+DO  - 10.1115/imece1997-0391
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1115/imece1997-0391
+L1  - https://bdml.stanford.edu/oldweb/touch/publications/west_asme97.pdf
+ER  - 
+
+TY  - CONF
+TI  - Inkfinity: Augmenting Stylus-Based Handwriting with Contextual Awareness in AR
+AU  - Yan, Qingxuan
+AU  - Haraldsson, Harald
+PY  - 2026
+T2  - 2026 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)
+DO  - 10.1109/vrw70859.2026.00328
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/vrw70859.2026.00328
+ER  - 
+
+TY  - CONF
+TI  - Ubi-Pen: Development of a Compact Tactile Display Module and Its Application to a Haptic Stylus
+AU  - Kyung, Ki-Uk
+AU  - Park, Jun-Seok
+PY  - 2007
+T2  - Second Joint EuroHaptics Conference and Symposium on Haptic Interfaces for Virtual Environment and Teleoperator Systems (WHC'07)
+DO  - 10.1109/whc.2007.121
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/whc.2007.121
+ER  - 
+
+TY  - CONF
+TI  - Elastylus: Flexible Haptic Painting Stylus
+AU  - Lyu, Ruimin
+AU  - Hao, Haojie
+AU  - Chen, Wei
+AU  - Liu, Yuan
+AU  - Wang, Feng
+AU  - Wu, Allen C. H.
+PY  - 2015
+T2  - SIGGRAPH Asia 2015 Emerging Technologies
+DO  - 10.1145/2818466.2818475
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/2818466.2818475
+ER  - 
+
+TY  - JOUR
+TI  - Comparing Haptic and Visual Training Method of Learning Chinese Handwriting with a Haptic Guidance
+AU  - Xiong, Min
+AU  - Milleville-pennel, Isabelle
+AU  - Dumas, Cédric
+AU  - Palluel-Germain, Richard
+PY  - 2013
+JO  - Journal of Computers
+DO  - 10.4304/jcp.8.7.1815-1820
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.4304/jcp.8.7.1815-1820
+L1  - https://www.jcomputers.us/vol8/jcp0807-25.pdf
+ER  - 
+
+TY  - JOUR
+TI  - On Handwriting Pressure Normalization for Interoperability of Different Acquisition Stylus
+AU  - Faundez-Zanuy, Marcos
+AU  - Brotons-Rufes, Olga
+AU  - Paul-Recarens, Carles
+AU  - Plamondon, Rejean
+PY  - 2021
+JO  - IEEE Access
+DO  - 10.1109/access.2021.3053499
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/access.2021.3053499
+L1  - https://arxiv.org/pdf/2203.16337
+ER  - 
+
+TY  - JOUR
+TI  - A Sonic Pen: A Digital Stylus System
+AU  - Brenner, A.E.
+AU  - de Bruyne, P.
+PY  - 1970
+JO  - IEEE Transactions on Computers
+DO  - 10.1109/t-c.1970.222973
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/t-c.1970.222973
+ER  - 
+
+TY  - CONF
+TI  - Multilayer Haptic Feedback for Pen-Based Tablet Interaction
+AU  - Kruijff, Ernst
+AU  - Biswas, Saugata
+AU  - Trepkowski, Christina
+AU  - Maiero, Jens
+AU  - Ghinea, George
+AU  - Stuerzlinger, Wolfgang
+PY  - 2019
+T2  - Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems
+DO  - 10.1145/3290605.3300373
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/3290605.3300373
+L1  - https://www2.inf.h-brs.de/~ekruij2m/Kruijff_CHI2019.pdf
+ER  - 
+
+TY  - CONF
+TI  - Pen-tablet Support for Better Learning Conversations
+AU  - Boyd, Gary M.
+PY  - 2007
+T2  - First International Workshop on Pen-Based Learning Technologies (PLT 2007)
+DO  - 10.1109/plt.2007.19
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/plt.2007.19
+ER  - 
+
+TY  - CHAP
+TI  - A Pen-Based Music Editor
+AU  - Leroy, Annick
+PY  - 1994
+JO  - Fundamentals in Handwriting Recognition
+DO  - 10.1007/978-3-642-78646-4_29
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/978-3-642-78646-4_29
+ER  - 
+
+TY  - CONF
+TI  - D-Pen: A Digital Pen System for Public and Business Enterprises
+AU  - Furukawa, N.
+AU  - Ikeda, H.
+AU  - Kato, Y.
+AU  - Sako, H.
+T2  - Ninth International Workshop on Frontiers in Handwriting Recognition
+DO  - 10.1109/iwfhr.2004.32
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/iwfhr.2004.32
+ER  - 
+
+TY  - JOUR
+TI  - A Study to Determine the Variation in Handwriting between Natural Pen Hold and Unaccustomed Pen Hold
+AU  - Supriya, R
+PY  - 2018
+JO  - Journal of Forensic Sciences & Criminal Investigation
+DO  - 10.19080/jfsci.2018.09.555772
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.19080/jfsci.2018.09.555772
+L1  - https://juniperpublishers.com/jfsci/pdf/JFSCI.MS.ID.555772.pdf
+ER  - 
+
+TY  - CHAP
+TI  - THE RELATIONSHIP BETWEEN PEN-POINT AND JOINT KINEMATICS IN HANDWRITING AND DRAWING
+AU  - VAN EMMERIK, R. E. A.
+AU  - NEWELL, K. M.
+PY  - 1989
+JO  - Computer Recognition and Human Production of Handwriting
+DO  - 10.1142/9789814434195_0016
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1142/9789814434195_0016
+ER  - 
+
+TY  - CONF
+TI  - A Handwriting Assessment Algorithm for a Tablet-Based Handwriting Tool
+AU  - Calimpon, Zharlaw
+AU  - Logroño, Jan Francesca
+AU  - Petralba, Josephine E.
+AU  - Divinagracia, Eva
+PY  - 2026
+T2  - 2026 IEEE 2nd International Conference on Consumer Technology (ICCT-Pacific)
+DO  - 10.1109/icct-pacific69083.2026.11518851
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/icct-pacific69083.2026.11518851
+ER  - 
+
+TY  - CONF
+TI  - Handwriting Reconstruction for a Camera Pen Using Random Dot Patterns
+AU  - Sperber, Matthias
+AU  - Klinkigt, Martin
+AU  - Kise, Koichi
+AU  - Iwamura, Masakazu
+AU  - Adrian, Benjamin
+AU  - Dengel, Andreas
+PY  - 2010
+T2  - 2010 12th International Conference on Frontiers in Handwriting Recognition
+DO  - 10.1109/icfhr.2010.32
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/icfhr.2010.32
+ER  - 
+
+TY  - CONF
+TI  - Tracking and Retrieval of Pen Tip Positions for an Intelligent Camera Pen
+AU  - Iwata, Kazumasa
+AU  - Kise, Koichi
+AU  - Iwamura, Masakazu
+AU  - Uchida, Seiichi
+AU  - Omachi, Shinichiro
+PY  - 2010
+T2  - 2010 12th International Conference on Frontiers in Handwriting Recognition
+DO  - 10.1109/icfhr.2010.50
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/icfhr.2010.50
+ER  - 
+
+TY  - CONF
+TI  - Treadmill ink - enabling continuous pen input on small devices
+AU  - Seni, G.
+T2  - Proceedings Eighth International Workshop on Frontiers in Handwriting Recognition
+DO  - 10.1109/iwfhr.2002.1030912
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/iwfhr.2002.1030912
+ER  - 
+
+TY  - JOUR
+TI  - 笔方位及与笔倾斜的混合输入
+PY  - 2019
+DO  - 10.3724/sp.j.1089.2019.17566
+KW  - 手写笔人因/延伸阅读
+AU  - 李, 岩
+AU  - 李, 洋
+AU  - 辛, 义忠
+JO  - 计算机辅助设计与图形学学报
+VL  - 31
+IS  - 8
+SP  - 1442
+EP  - 1449
+LA  - zh-CN
+TT  - Pen Azimuth and Hybrid Input with Pen Tilt
+UR  - https://doi.org/10.3724/sp.j.1089.2019.17566
+ER  - 
+
+TY  - CONF
+TI  - Comparative Study on Cursor Position Controlled by Pen Pressure and Pen Tilt
+AU  - Xiaolei, Zhou
+PY  - 2014
+T2  - 2014 Seventh International Symposium on Computational Intelligence and Design
+DO  - 10.1109/iscid.2014.151
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/iscid.2014.151
+ER  - 
+
+TY  - CONF
+TI  - An Empirical Comparison of Pen Pressure and Pen Tilt Input Techniques
+AU  - Zhou, Xiaolei
+AU  - Ren, Xiangshi
+AU  - Hui, Yue
+PY  - 2008
+T2  - 2008 IEEE International Symposium on Parallel and Distributed Processing with Applications
+DO  - 10.1109/ispa.2008.114
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/ispa.2008.114
+ER  - 
+
+TY  - CHAP
+TI  - A Novel Digitizing Pen for the Analysis of Pen Pressure and Inclination in Handwriting Biometrics
+AU  - Hook, Christian
+AU  - Kempf, Juergen
+AU  - Scharfenberg, Georg
+PY  - 2004
+JO  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-540-25976-3_26
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/978-3-540-25976-3_26
+L1  - https://link.springer.com/content/pdf/10.1007/978-3-540-25976-3_26.pdf
+ER  - 
+
+TY  - CHAP
+TI  - Digital Pen Technology’s Suitability to Support Handwriting Learning
+AU  - Mann, Anne-Marie
+AU  - Hinrichs, Uta
+AU  - Quigley, Aaron
+PY  - 2015
+JO  - Human–Computer Interaction Series
+DO  - 10.1007/978-3-319-15594-4_2
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/978-3-319-15594-4_2
+L1  - https://link.springer.com/content/pdf/10.1007/978-3-319-15594-4_2.pdf
+ER  - 
+
+TY  - CONF
+TI  - Modeling of Writing and Thinking Process in Handwriting by Digital Pen Analysis
+AU  - Ikegami, Kenshin
+AU  - Ohsawa, Yukio
+PY  - 2014
+T2  - 2014 IEEE International Conference on Data Mining Workshop
+DO  - 10.1109/icdmw.2014.85
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/icdmw.2014.85
+ER  - 
+
+TY  - JOUR
+TI  - Pen Pressure in Chinese Handwriting
+AU  - Kao, Henry S. R.
+AU  - Cheuk-Ming, Wong
+PY  - 1988
+JO  - Perceptual and Motor Skills
+DO  - 10.2466/pms.1988.67.3.778
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.2466/pms.1988.67.3.778
+ER  - 
+
+TY  - JOUR
+TI  - Sketch-Based Interface for Wrinkle Representation With Pen Pressure, Tilt, and Skin-Muscle Deformation
+AU  - Kim, Jong-Hyun
+PY  - 2025
+JO  - IEEE Access
+DO  - 10.1109/access.2025.3617420
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/access.2025.3617420
+ER  - 
+
+TY  - JOUR
+TI  - The control of pen pressure in handwriting: A subtle point
+AU  - Wann, John
+AU  - Nimmo-Smith, Ian
+PY  - 1991
+JO  - Human Movement Science
+DO  - 10.1016/0167-9457(91)90005-i
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/0167-9457(91)90005-i
+ER  - 
+
+TY  - CONF
+TI  - A Comparison of Pen Pressure and Tilt in Precision Parameter Manipulation
+AU  - Xin, Yizhong
+AU  - Ren, Xiangshi
+AU  - Li, Dawei
+PY  - 2008
+T2  - 2008 International Conference on Computer Science and Software Engineering
+DO  - 10.1109/csse.2008.1109
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/csse.2008.1109
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting Command Recognition and Digital Operation Using Digitalized Pen
+AU  - Naoya Toyozumi
+AU  - Junji Takahashi
+AU  - Guillaume Lopez
+PY  - 2016
+JO  - Journal of Communication and Computer
+DO  - 10.17265/1548-7709/2016.04.003
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.17265/1548-7709/2016.04.003
+L1  - https://www.davidpublisher.com/Public/uploads/Contribute/57a1b48677a3e.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Evaluating the Grip Strength and Pen Pressure in Handwriting Performance among Children with Developmental Coordination Disorder in India
+AU  - Sankar, U. Ganapathy
+AU  - Monisha, R.
+PY  - 2022
+JO  - Journal of Pharmaceutical Research International
+DO  - 10.9734/jpri/2022/v34i44b36343
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.9734/jpri/2022/v34i44b36343
+L1  - https://sdiopr.s3.ap-south-1.amazonaws.com/doc/Revised-ms_JPRI_72688_v1.pdf
+ER  - 
+
+TY  - CONF
+TI  - Applying Pen Pressure, Tilt and Touch Interactions to Data Visualizations
+AU  - Cabral, Diogo
+AU  - Ramos, Marcelo
+AU  - Campos, Pedro F.
+PY  - 2020
+T2  - Companion Proceedings of the 2020 Conference on Interactive Surfaces and Spaces
+DO  - 10.1145/3380867.3426198
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/3380867.3426198
+L1  - https://web.archive.org/web/20240708012511id_/https://digituma.uma.pt/bitstream/10400.13/4641/1/Applying%20Pen%20Pressure%2c%20Tilt%20and%20Touch%20Interactions%20to%20Data%20Visualizations.pdf
+ER  - 
+
+TY  - CONF
+TI  - GIFTS: Introduction to Technical Graphics and Hand Sketching Using a Tablet and Stylus
+AU  - Cohen, William
+T2  - 2019 FYEE Conference Proceedings
+DO  - 10.18260/1-2--33703
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.18260/1-2--33703
+L1  - https://peer.asee.org/33703.pdf
+ER  - 
+
+TY  - CONF
+TI  - Implicit Palm Rejection Using Real-Time Hand Model Filters on Tablet Devices
+AU  - Tanyag, Riyeth P.
+AU  - Atienza, Rowel O.
+PY  - 2015
+T2  - 2015 9th International Conference on Next Generation Mobile Applications, Services and Technologies
+DO  - 10.1109/ngmast.2015.45
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/ngmast.2015.45
+ER  - 
+
+TY  - CONF
+TI  - An 87×49 mutual capacitance touch sensing IC enabling 0.5 mm-diameter stylus signal detection at 240 Hz-reporting-rate with palm rejection
+AU  - Yoshida, Shin-ichi
+AU  - Hamaguchi, Mutsumi
+AU  - Morishita, Takahiro
+AU  - Shinjo, Shinji
+AU  - Nagao, Akira
+AU  - Miyamoto, Masayuki
+PY  - 2014
+T2  - 2014 IEEE Asian Solid-State Circuits Conference (A-SSCC)
+DO  - 10.1109/asscc.2014.7008899
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/asscc.2014.7008899
+ER  - 
+
+TY  - CONF
+TI  - Multi-way interactive capacitive touch system with palm rejection of active stylus for 86” touch screen panels
+AU  - An, Jae-Sung
+AU  - Han, Sang-Hyun
+AU  - Park, Kyeong-Bin
+AU  - Kim, Ju Eon
+AU  - Ye, Jae-Hun
+AU  - Lee, Seung-Hwan
+AU  - Jeong, Ji-Yong
+AU  - Kim, Jung Soo
+AU  - Baek, Kwang-Hyun
+AU  - Chung, Ki-Seok
+AU  - Hong, Seong-Kwan
+AU  - Kwon, Oh-Kyong
+PY  - 2018
+T2  - 2018 IEEE International Solid - State Circuits Conference - (ISSCC)
+DO  - 10.1109/isscc.2018.8310244
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/isscc.2018.8310244
+ER  - 
+
+TY  - JOUR
+TI  - Stylus/tablet user input device for MRI heart wall segmentation: efficiency and ease of use
+AU  - Taslakian, Bedros
+AU  - Pires, Antonio
+AU  - Halpern, Dan
+AU  - Babb, James S.
+AU  - Axel, Leon
+PY  - 2018
+JO  - European Radiology
+DO  - 10.1007/s00330-018-5435-x
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/s00330-018-5435-x
+L1  - https://link.springer.com/content/pdf/10.1007/s00330-018-5435-x.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The tablet for second language vocabulary learning: Keyboard, stylus or multiple choice
+AU  - Van-Hove, Stephanie
+AU  - Vanderhoven, Ellen
+AU  - Cornillie, Frederik
+PY  - 2017
+JO  - Comunicar
+DO  - 10.3916/c50-2017-05
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3916/c50-2017-05
+ER  - 
+
+TY  - JOUR
+TI  - Quantification of handwriting performance: Development of a force acquisition pen for measuring hand-grip and pen tip forces
+AU  - Hsu, Hsiao-Man
+AU  - Lin, Yu-Chen
+AU  - Lin, Wei-Jr
+AU  - Lin, Chien-Ju
+AU  - Chao, Yen-Li
+AU  - Kuo, Li-Chieh
+PY  - 2013
+JO  - Measurement
+DO  - 10.1016/j.measurement.2012.08.008
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.measurement.2012.08.008
+ER  - 
+
+TY  - JOUR
+TI  - Comprehension of handwriting development: Pen‐grip kinetics in handwriting tasks and its relation to fine motor skills among school‐age children
+AU  - Lin, Yu‐Chen
+AU  - Chao, Yen‐Li
+AU  - Wu, Shyi‐Kuen
+AU  - Lin, Ho‐Hsio
+AU  - Hsu, Chieh‐Hsiang
+AU  - Hsu, Hsiao‐Man
+AU  - Kuo, Li‐Chieh
+PY  - 2017
+JO  - Australian Occupational Therapy Journal
+DO  - 10.1111/1440-1630.12393
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1111/1440-1630.12393
+ER  - 
+
+TY  - CONF
+TI  - A Low-Cost Grip Pen Sensing Tool to Detect Handwriting Disorders
+AU  - Phelippeau, Ana
+AU  - Poignon, Wim
+AU  - Husson, Adrien
+AU  - Duhart, Clément
+AU  - Teyssier, Marc
+AU  - Chevrier, Joel
+PY  - 2023
+T2  - Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems
+DO  - 10.1145/3544549.3585599
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/3544549.3585599
+ER  - 
+
+TY  - JOUR
+TI  - Effects of Modified Pen Grip and Handwriting Training on Writer's Cramp
+AU  - Baur, Barbara
+AU  - Fürholzer, Waltraud
+AU  - Jasper, Isabelle
+AU  - Marquardt, Christian
+AU  - Hermsdörfer, Joachim
+PY  - 2009
+JO  - Archives of Physical Medicine and Rehabilitation
+DO  - 10.1016/j.apmr.2008.10.015
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.apmr.2008.10.015
+ER  - 
+
+TY  - JOUR
+TI  - Pen-grip kinetics in children with and without handwriting difficulties
+AU  - Lin, Yu-Chen
+AU  - Hsu, Chieh-Hsiang
+AU  - Lin, Cheng-Feng
+AU  - Hsu, Hsiu-Yun
+AU  - Liu, Jin-Wei
+AU  - Yeh, Chien-Hsien
+AU  - Kuo, Li-Chieh
+PY  - 2022
+JO  - PLOS ONE
+DO  - 10.1371/journal.pone.0270466
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1371/journal.pone.0270466
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC9231762.1/PMC9231762.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Grip strength and pen pressure are not key contributors to handwriting difficulties in children with developmental coordination disorder
+AU  - Prunty, Mellissa M
+AU  - Pratt, Anna
+AU  - Raman, Evren
+AU  - Simmons, Laura
+AU  - Steele-Bobat, Fahyma
+PY  - 2020
+JO  - British Journal of Occupational Therapy
+DO  - 10.1177/0308022619885046
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1177/0308022619885046
+L1  - https://web.archive.org/web/20231202141103id_/https://bura.brunel.ac.uk/bitstream/2438/19271/5/FullText.pdf
+ER  - 
+
+TY  - CONF
+TI  - A new stylus for touchscreen devices
+AU  - Park, Su-Min
+AU  - Lee, Kwangyong
+AU  - Kyung, Ki-Uk
+PY  - 2011
+T2  - 2011 IEEE International Conference on Consumer Electronics (ICCE)
+DO  - 10.1109/icce.2011.5722700
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/icce.2011.5722700
+ER  - 
+
+TY  - CONF
+TI  - Developing a stick-slip based kinesthetic touchscreen system for realtime stylus manipulation
+AU  - Farooq, A
+AU  - Weitz, P
+AU  - Evreinov, G
+AU  - Raisamo, R
+AU  - Takahata, D
+PY  - 2016
+T2  - 2016 IEEE SENSORS
+DO  - 10.1109/icsens.2016.7808545
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/icsens.2016.7808545
+ER  - 
+
+TY  - JOUR
+TI  - Fractal dimensions of pacing and grip force in drawing and handwriting production
+AU  - Fernandes, David N.
+AU  - Chau, Tom
+PY  - 2008
+JO  - Journal of Biomechanics
+DO  - 10.1016/j.jbiomech.2007.07.017
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.jbiomech.2007.07.017
+ER  - 
+
+TY  - CHAP
+TI  - Pen-Based User Interface Based on Handwriting Force Information
+AU  - Wu, ZhongCheng
+AU  - Zhang, LiPing
+AU  - Shen, Fei
+JO  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-540-73107-8_56
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/978-3-540-73107-8_56
+L1  - https://link.springer.com/content/pdf/10.1007/978-3-540-73107-8_56.pdf
+ER  - 
+
+TY  - ABST
+TI  - Analysis of pen grip force in writer's cramp
+AU  - Schneider, A
+AU  - Baur, B
+AU  - Fürholzer, W
+AU  - Marquardt, C
+AU  - Hermsdörfer, J
+PY  - 2008
+JO  - Klinische Neurophysiologie
+DO  - 10.1055/s-2008-1072950
+KW  - 手写笔人因/延伸阅读
+M3  - Congress Abstract
+VL  - 39
+SP  - A148
+UR  - https://doi.org/10.1055/s-2008-1072950
+ER  - 
+
+TY  - JOUR
+TI  - Grip Force Variability and Its Effects on Children’s Handwriting Legibility, Form, and Strokes
+AU  - Falk, Tiago H.
+AU  - Tam, Cynthia
+AU  - Schwellnus, Heidi
+AU  - Chau, Tom
+PY  - 2010
+JO  - Journal of Biomechanical Engineering
+DO  - 10.1115/1.4002611
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1115/1.4002611
+L1  - https://musaelab.ca/pdfs/J20.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Evaluating handwriting in children with developmental coordination disorder (DCD): Temporal, spatial, pressure and grip-force measures
+AU  - Bartov, Rachel
+AU  - Wagner, Michael
+AU  - Shvalb, Nir
+AU  - Hochhauser, Michal
+PY  - 2024
+JO  - Research in Developmental Disabilities
+DO  - 10.1016/j.ridd.2024.104765
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.ridd.2024.104765
+ER  - 
+
+TY  - JOUR
+TI  - Axial pen force increases with processing demands in handwriting
+AU  - Van Den Heuvel, C.Elisa
+AU  - van Galen, Gerard P.
+AU  - Teulings, Hans-Leo
+AU  - van Gemmert, Arend W.A.
+PY  - 1998
+JO  - Acta Psychologica
+DO  - 10.1016/s0001-6918(98)00031-6
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/s0001-6918(98)00031-6
+ER  - 
+
+TY  - CONF
+TI  - OVR Stylus: Designing Pen-Based 3D Input Devices for Virtual Reality
+AU  - Jackson, Bret
+PY  - 2020
+T2  - 2020 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)
+DO  - 10.1109/vrw50115.2020.00287
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/vrw50115.2020.00287
+ER  - 
+
+TY  - JOUR
+TI  - Adaptive Kalman Filter: Noise Reduction in Diagonal Drawings on Stylus/Pen Touchscreens for Enhanced Precision
+AU  - Parveen, Summiya
+PY  - 2024
+JO  - Scientific Journal of King Faisal University: Basic and Applied Sciences
+DO  - 10.37575/b/sci/230068
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.37575/b/sci/230068
+L1  - https://link.springer.com/content/pdf/10.37575/b/sci/230068.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Respon Terhadap Penggunaan Stylus Pen dan Fitur Record dalam Pembelajaran Matematika Online
+AU  - Suci Wulandari
+AU  - Widdya Rahmalina
+AU  - Sri Novia Martin
+AU  - Lisa Yuniarti
+PY  - 2021
+JO  - GAUSS: Jurnal Pendidikan Matematika
+DO  - 10.30656/gauss.v4i2.3164
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.30656/gauss.v4i2.3164
+ER  - 
+
+TY  - JOUR
+TI  - An investigation of the usability of the stylus pen for various age groups on personal digital assistants
+AU  - Ren, Xiangshi
+AU  - Zhou, Xiaolei
+PY  - 2011
+JO  - Behaviour & Information Technology
+DO  - 10.1080/01449290903205437
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1080/01449290903205437
+ER  - 
+
+TY  - JOUR
+TI  - wUbi-Pen: Sensory Feedback Stylus Interacting with Graphical User Interface
+AU  - Kyung, Ki-Uk
+AU  - Lee, Jun-Young
+AU  - Park, Junseok
+AU  - Srinivasan, Mandayam A.
+PY  - 2012
+JO  - Presence: Teleoperators and Virtual Environments
+DO  - 10.1162/pres_a_00088
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1162/pres_a_00088
+L1  - https://web.archive.org/web/20210303061921id_/https://www.mitpressjournals.org/doi/pdf/10.1162/pres_a_00088
+ER  - 
+
+TY  - JOUR
+TI  - A preliminary investigation of human factors problems in semi-automatic arc welding II. The effect of stylus weight and time of support of stylus on tracking ability
+AU  - CORLETT, E.N.
+AU  - GOODHAND, J.W.
+PY  - 1965
+JO  - International Journal of Production Research
+DO  - 10.1080/00207546508919975
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1080/00207546508919975
+ER  - 
+
+TY  - JOUR
+TI  - The Effects of Length of Stylus Pen on User Satisfaction and Task Completion Time
+AU  - Park, Eunil
+AU  - Kim, Ki Joon
+AU  - del Pobil, Angel Pascual
+PY  - 2011
+JO  - Journal of Communications and Information Sciences
+DO  - 10.4156/jcis.vol1.issue2.6
+KW  - 手写笔人因/延伸阅读
+SP  - 54
+EP  - 60
+UR  - https://doi.org/10.4156/jcis.vol1.issue2.6
+ER  - 
+
+TY  - CONF
+TI  - Shorthand writing on stylus keyboard
+AU  - Zhai, Shumin
+AU  - Kristensson, Per-Ola
+PY  - 2003
+T2  - Proceedings of the SIGCHI Conference on Human Factors in Computing Systems
+DO  - 10.1145/642611.642630
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/642611.642630
+ER  - 
+
+TY  - CONF
+TI  - Line-Storm Ludic System: An Interactive Augmented Stylus and Writing Pad for Creative Soundscape
+AU  - Cox, Hans
+AU  - Semwal, Sudhanshu Kumar
+PY  - 2020
+T2  - Computer Science Research Notes
+DO  - 10.24132/csrn.2020.3001.8
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.24132/csrn.2020.3001.8
+ER  - 
+
+TY  - CONF
+TI  - An adaptive haptic guidance software module for I-TOUCH: example through a handwriting teaching simulation and a 3D maze.
+AU  - Bayart, B.
+AU  - Pocheville, A.
+AU  - Kheddar, A.
+T2  - IREE International Worksho on Haptic Audio Visual Environments and their Applications, 2005.
+DO  - 10.1109/have.2005.1545651
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/have.2005.1545651
+ER  - 
+
+TY  - CONF
+TI  - GIGA: a pen-based constraint drawing system
+AU  - Kawachiya, S.
+AU  - Igarashi, T.
+AU  - Matsuoka, S.
+T2  - Proceedings Sixth Australian Conference on Computer-Human Interaction
+DO  - 10.1109/ozchi.1996.560147
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/ozchi.1996.560147
+ER  - 
+
+TY  - CONF
+TI  - Digital Ink Representation of Handwriting Scripts by F_Tablet Based on InkML
+AU  - Li, Ailong
+AU  - Wu, Zhongcheng
+AU  - Shen, Fei
+PY  - 2006
+T2  - 2006 IEEE International Conference on Information Acquisition
+DO  - 10.1109/icia.2006.305905
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/icia.2006.305905
+ER  - 
+
+TY  - CONF
+TI  - Thai Handwriting Beautification using Golden Ratio
+AU  - Tasanaprasert, Supawan
+AU  - Tonmaithong, Karun
+PY  - 2019
+T2  - 2019 16th International Joint Conference on Computer Science and Software Engineering (JCSSE)
+DO  - 10.1109/jcsse.2019.8864187
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/jcsse.2019.8864187
+ER  - 
+
+TY  - CONF
+TI  - On-Line Handwritten flowchart Recognition, Beautification and Editing System
+AU  - Miyao, Hidetoshi
+AU  - Maruyama, Rei
+PY  - 2012
+T2  - 2012 International Conference on Frontiers in Handwriting Recognition
+DO  - 10.1109/icfhr.2012.250
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/icfhr.2012.250
+ER  - 
+
+TY  - CONF
+TI  - A Kai Style Calligraphic Beautification Method for Handwriting Chinese Character
+AU  - Xia, Weiping
+AU  - Jin, Lianwen
+PY  - 2009
+T2  - 2009 10th International Conference on Document Analysis and Recognition
+DO  - 10.1109/icdar.2009.59
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/icdar.2009.59
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting Beautification Using Token Means
+AU  - Zitnick, C. Lawrence
+PY  - 2013
+JO  - ACM Transactions on Graphics
+DO  - 10.1145/2461912.2461985
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/2461912.2461985
+ER  - 
+
+TY  - CONF
+TI  - A Kai style contour beautification method for Chinese handwriting characters
+AU  - Lijuan Liu
+AU  - Weiping Xia
+AU  - Lianwen Jin
+AU  - Huiyun Mao
+AU  - Feng Tian
+PY  - 2010
+T2  - 2010 IEEE International Conference on Systems, Man and Cybernetics
+DO  - 10.1109/icsmc.2010.5641880
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/icsmc.2010.5641880
+ER  - 
+
+TY  - CONF
+TI  - The Design of Digital Handwriting Forces Vector Ink and its Application in Online Signature Verification
+AU  - Wu, Zhongcheng
+AU  - Shen, Fei
+AU  - Yu, Yong
+PY  - 2006
+T2  - 2006 IEEE/RSJ International Conference on Intelligent Robots and Systems
+DO  - 10.1109/iros.2006.281951
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/iros.2006.281951
+ER  - 
+
+TY  - CONF
+TI  - Nonlinear and non-Gaussian Bayesian based handwriting beautification
+AU  - Shi, Cao
+AU  - Xiao, Jianguo
+AU  - Xu, Canhui
+AU  - Jia, Wenhua
+PY  - 2014
+T2  - SPIE Proceedings
+DO  - 10.1117/12.2040160
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1117/12.2040160
+ER  - 
+
+TY  - JOUR
+TI  - An e‐mail environment with handwriting using the HandsDraw digital ink format
+AU  - Kato, Naoki
+AU  - Tanaka, Hiroshi
+AU  - Nakagawa, Masaki
+PY  - 2002
+JO  - Systems and Computers in Japan
+DO  - 10.1002/scj.1180
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1002/scj.1180
+ER  - 
+
+TY  - CHAP
+TI  - THE EFFECT OF CONTEXT ON STROKE DIRECTION AND STROKE ORDER IN HANDWRITING
+AU  - THOMASSEN, ARNOLD J. W. M.
+AU  - TIBOSCH, HEIN J. C. M.
+AU  - MAARSE, FRANS J.
+PY  - 1989
+JO  - Computer Recognition and Human Production of Handwriting
+DO  - 10.1142/9789814434195_0015
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1142/9789814434195_0015
+ER  - 
+
+TY  - CONF
+TI  - The Techniques and Evaluation Method for Beautification of Handwriting Chinese Characters Based on Cubic Bézier Curve and Convolutional Neural Network
+AU  - DU, Pengli
+AU  - LIU, Yingbin
+AU  - XUN, Endong
+PY  - 2019
+T2  - 2019 14th International Conference on Computer Science & Education (ICCSE)
+DO  - 10.1109/iccse.2019.8845418
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/iccse.2019.8845418
+ER  - 
+
+TY  - CHAP
+TI  - A MODEL OF HANDWRITING PROCESS AND STROKE-STRUCTURE OF CHARACTER-FIGURES
+AU  - KONDO, SHOZO
+PY  - 1989
+JO  - Computer Recognition and Human Production of Handwriting
+DO  - 10.1142/9789814434195_0008
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1142/9789814434195_0008
+ER  - 
+
+TY  - CONF
+TI  - A Tablet-based Application to Study the Speed-Accuracy Tradeoff in Handwriting throughout Lifespan
+AU  - Dui, Linda Greta
+AU  - Lunardini, Francesca
+AU  - Ferrante, Simona
+PY  - 2019
+T2  - 2019 E-Health and Bioengineering Conference (EHB)
+DO  - 10.1109/ehb47216.2019.8969869
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/ehb47216.2019.8969869
+ER  - 
+
+TY  - JOUR
+TI  - Australian norms for handwriting speed in healthy adults aged 60-99 years
+AU  - Burger, Donné Kelly
+AU  - McCluskey, Annie
+PY  - 2011
+JO  - Australian Occupational Therapy Journal
+DO  - 10.1111/j.1440-1630.2011.00955.x
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1111/j.1440-1630.2011.00955.x
+ER  - 
+
+TY  - CHAP
+TI  - Development and standardization of a new handwriting speed test: The Detailed Assessment of Speed of Handwriting
+AU  - Barnett, Anna L.
+AU  - Henderson, Sheila E.
+AU  - Scheib, Beverly
+AU  - Schulz, Joerg
+PY  - 2009
+JO  - BJEP Monograph Series II: Part 6 Teaching and Learning Writing
+DO  - 10.1348/000709909x421937
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1348/000709909x421937
+ER  - 
+
+TY  - CONF
+TI  - Handwriting-Based Learning Materials on a Tablet PC: A Prototype and Its Practical Studies in an Elementary School
+AU  - Iwayama, N.
+AU  - Akiyama, K.
+AU  - Tanaka, H.
+AU  - Tamura, H.
+AU  - Ishigaki, K.
+T2  - Ninth International Workshop on Frontiers in Handwriting Recognition
+DO  - 10.1109/iwfhr.2004.51
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/iwfhr.2004.51
+ER  - 
+
+TY  - THES
+TI  - Standard speed and quality of handwriting in the public schools of Iowa
+AU  - Newcomb, Rollo Edward
+DO  - 10.17077/etd.mlaa7xim
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.17077/etd.mlaa7xim
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting multi-tablet application supporting ad hoc collaborative work
+AU  - Inoue, Taisuke
+AU  - Oya, Makoto
+AU  - Watanabe, Shigeyoshi
+PY  - 2015
+JO  - Contemporary Engineering Sciences
+DO  - 10.12988/ces.2015.4323
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.12988/ces.2015.4323
+L1  - https://www.m-hikari.com/ces/ces2015/ces5-8-2015/watanabeCES5-8-2015.pdf
+ER  - 
+
+TY  - CONF
+TI  - Tablet Typed Teaching Materials Sharing System with Supporting Handwriting
+AU  - Ide, Katsuya
+AU  - Ochi, Youji
+PY  - 2013
+T2  - 2013 Second IIAI International Conference on Advanced Applied Informatics
+DO  - 10.1109/iiai-aai.2013.42
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/iiai-aai.2013.42
+ER  - 
+
+TY  - CONF
+TI  - An improved F-tablet for handwriting signal capture
+AU  - Ping Fang
+AU  - ZhongCheng Wu
+AU  - Ming Meng
+AU  - YunJian Ge
+T2  - International Conference on Information Acquisition, 2004. Proceedings.
+DO  - 10.1109/icia.2004.1373361
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/icia.2004.1373361
+ER  - 
+
+TY  - JOUR
+TI  - Influence of Eye Movements on Writing Pressure During Handwriting: A CrossSectional Study
+PY  - 2024
+JO  - Engineering: Open Access
+DO  - 10.33140/eoa.02.01.09
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.33140/eoa.02.01.09
+ER  - 
+
+TY  - JOUR
+TI  - Can non-linear muscle dynamics explain the smoothness of handwriting movements?
+AU  - Sanguineti, V.
+AU  - Frisone, F.
+AU  - Bruni, S.
+AU  - Morasso, P.
+PY  - 1998
+JO  - Acta Psychologica
+DO  - 10.1016/s0001-6918(98)00035-3
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/s0001-6918(98)00035-3
+ER  - 
+
+TY  - JOUR
+TI  - Use of Modern Cursive Handwriting and Handwriting Speed for Children Ages 7 to 14 Years
+AU  - Ziviani, Jenny
+PY  - 1996
+JO  - Perceptual and Motor Skills
+DO  - 10.2466/pms.1996.82.1.282
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.2466/pms.1996.82.1.282
+ER  - 
+
+TY  - JOUR
+TI  - Comparison of the Properties of the Handwriting Speed Test (HST) and Detailed Assessment of Speed of Handwriting (DASH): An Exploratory Study
+AU  - Francis, Anna
+AU  - Wallen, Margaret
+AU  - Bundy, Anita
+PY  - 2016
+JO  - Physical & Occupational Therapy In Pediatrics
+DO  - 10.1080/01942638.2016.1185499
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1080/01942638.2016.1185499
+ER  - 
+
+TY  - JOUR
+TI  - Teaching Note-Taking to Beginners Using a Digital Pen
+AU  - Romano, Eleonora
+PY  - 2018
+JO  - Między Oryginałem a Przekładem
+DO  - 10.12797/moap.24.2018.42.01
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.12797/moap.24.2018.42.01
+ER  - 
+
+TY  - THES
+TI  - Effects of digital pen with tablet and standard mouse on EMG, discomfort, and RULA in prolonged computer-based tasks
+AU  - Yaemsanguansak, Nion
+DO  - 10.58837/chula.the.2023.1176
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.58837/chula.the.2023.1176
+ER  - 
+
+TY  - CHAP
+TI  - Note-Taking Support for Nurses Using Digital Pen Character Recognition System
+AU  - Hayashi, Yujiro
+AU  - Tamura, Satoshi
+AU  - Hayamizu, Satoru
+AU  - Nishimoto, Yutaka
+PY  - 2006
+JO  - Lecture Notes in Computer Science
+DO  - 10.1007/11890881_47
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/11890881_47
+L1  - https://link.springer.com/content/pdf/10.1007/11890881_47.pdf
+ER  - 
+
+TY  - CONF
+TI  - A Tablet-Type Acoustic Digital Pen that Presents Pen Strokes with Music Tones
+AU  - Nakada, Kazuki
+AU  - Kobayashi, Makoto
+AU  - Murai, Yasuyuki
+AU  - Sekita, Iwao
+AU  - Tatsumi, Hisayuki
+PY  - 2018
+T2  - Proceedings of the 10th International Conference on Education Technology and Computers
+DO  - 10.1145/3290511.3290573
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/3290511.3290573
+ER  - 
+
+TY  - CONF
+TI  - Augmenting Wiki System for Collaborative EFL Reading by Digital Pen Annotations
+AU  - Chang, Chih-Kai
+PY  - 2009
+T2  - 2009 International Symposium on Ubiquitous Virtual Reality
+DO  - 10.1109/isuvr.2009.10
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/isuvr.2009.10
+ER  - 
+
+TY  - CHAP
+TI  - Pen-Based Video Annotations: A Proposal and a Prototype for Tablet PCs
+AU  - Cabral, Diogo
+AU  - Correia, Nuno
+PY  - 2009
+JO  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-642-03658-3_5
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/978-3-642-03658-3_5
+L1  - https://link.springer.com/content/pdf/10.1007%2F978-3-642-03658-3_5.pdf
+ER  - 
+
+TY  - CONF
+TI  - Pen-based Smart Tablet with Finger-tracing Reading for People with Visual Disabilities
+AU  - Kiyota, Kimiyasu
+AU  - Ishibashi, Takaaki
+AU  - Shimakawa, Manabu
+AU  - Kuribayasi, Hiroshi
+AU  - Itou, Kazuyuki
+AU  - Fujisawa, Kazuko
+PY  - 2019
+T2  - Proceedings of the 7th ACIS International Conference on Applied Computing and Information Technology
+DO  - 10.1145/3325291.3325371
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/3325291.3325371
+ER  - 
+
+TY  - JOUR
+TI  - Comparison of Soft Keyboard Types for Stylus Pen and Finger-based Interaction on Tablet PCs
+AU  - Ahn, Jinho
+AU  - Ahn, Junyoung
+AU  - Lee, Jai Ill
+AU  - Kim, Kyungdoh
+PY  - 2016
+JO  - Journal of Korean Institute of Industrial Engineers
+DO  - 10.7232/jkiie.2016.42.1.057
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.7232/jkiie.2016.42.1.057
+L1  - https://web.archive.org/web/20250415030243id_/http://koreascience.or.kr/article/JAKO201607639684692.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Literacy Training of Kindergarten Children With Pencil, Keyboard or Tablet Stylus: The Influence of the Writing Tool on Reading and Writing Performance at the Letter and Word Level
+AU  - Mayer, Carmen
+AU  - Wallner, Stefanie
+AU  - Budde-Spengler, Nora
+AU  - Braunert, Sabrina
+AU  - Arndt, Petra A.
+AU  - Kiefer, Markus
+PY  - 2020
+JO  - Frontiers in Psychology
+DO  - 10.3389/fpsyg.2019.03054
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3389/fpsyg.2019.03054
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC6987467.1/PMC6987467.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Exploring user experience of digital pen and tablet technology for learning chemistry: applying an activity theory lens
+AU  - Lee, Chwee Beng
+AU  - Hanham, Jose
+AU  - Kannangara, Kamali
+AU  - Qi, Jing
+PY  - 2021
+JO  - Heliyon
+DO  - 10.1016/j.heliyon.2021.e06020
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.heliyon.2021.e06020
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC7840858.1/PMC7840858.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The Relationship of Handwriting Speed, Working Memory, Language Comprehension and Outlines to Lecture Note‐taking and Test‐taking among College Students
+AU  - Peverly, Stephen T.
+AU  - Vekaria, Pooja C.
+AU  - Reddington, Lindsay A.
+AU  - Sumowski, James F.
+AU  - Johnson, Kamauru R.
+AU  - Ramsay, Crystal M.
+PY  - 2013
+JO  - Applied Cognitive Psychology
+DO  - 10.1002/acp.2881
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1002/acp.2881
+L1  - https://web.archive.org/web/20240205054212id_/https://www.andrew.cmu.edu/user/yuchingw/Applied%20Cognitive%20Psychology%20-%202012%20-%20Peverly%20-%20The%20Relationship%20of%20Handwriting%20Speed%20Working%20Memory%20Language.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Evaluating Note-Taking Modes in Second Language Listening Assessment: Measurement Invariance Between Handwriting and Typing
+AU  - Kim, Jieun
+AU  - Im, Seongah
+PY  - 2026
+JO  - Language Assessment Quarterly
+DO  - 10.1080/15434303.2026.2765925
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1080/15434303.2026.2765925
+ER  - 
+
+TY  - JOUR
+TI  - Does handwriting on a tablet screen affect students’ graphomotor execution? A comparison between Grades Two and Nine
+AU  - Alamargot, Denis
+AU  - Morin, Marie-France
+PY  - 2015
+JO  - Human Movement Science
+DO  - 10.1016/j.humov.2015.08.011
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.humov.2015.08.011
+ER  - 
+
+TY  - CONF
+TI  - A COMPARATIVE STUDY ON EFFECTIVENESS OF USING TABLET COMPUTER AND TRADITIONAL PENCIL-PAPER TO ENHANCE CHILDREN'S WRITING SKILL
+AU  - Sitdhisanguan, Karanya
+AU  - Amornchewin, Ratchadaporn
+PY  - 2016
+T2  - INTED proceedings
+DO  - 10.21125/inted.2016.1378
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.21125/inted.2016.1378
+ER  - 
+
+TY  - JOUR
+TI  - The effect of pen and paper or tablet computer on early writing – A pilot study
+AU  - Wollscheid, Sabine
+AU  - Sjaastad, Jørgen
+AU  - Tømte, Cathrine
+AU  - Løver, Nalini
+PY  - 2016
+JO  - Computers & Education
+DO  - 10.1016/j.compedu.2016.03.008
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.compedu.2016.03.008
+ER  - 
+
+TY  - CONF
+TI  - Effects of Pen Holding Posture on Handwriting Motion
+AU  - MURATA, Atsuo
+AU  - GOTOH, Kousuke
+PY  - 2020
+T2  - AHFE International
+DO  - 10.54941/ahfe100359
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.54941/ahfe100359
+ER  - 
+
+TY  - JOUR
+TI  - Machine Learning Assisted Tilt/Azimuth Estimation for Passive Stylus Pens Using Position-Based Model Selection
+AU  - Jo, Junseo
+AU  - Shin, Hyungcheol
+AU  - Lee, Youngjoo
+PY  - 2026
+JO  - IEEE Access
+DO  - 10.1109/access.2026.3690177
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/access.2026.3690177
+ER  - 
+
+TY  - JOUR
+TI  - Haptic Stylus and Empirical Studies on Braille, Button, and Texture Display
+AU  - Kyung, Ki-Uk
+AU  - Lee, Jun-Young
+AU  - Park, Junseok
+PY  - 2008
+JO  - BioMed Research International
+DO  - 10.1155/2008/369651
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1155/2008/369651
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC2246069.1/PMC2246069.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A Study on Capacitance Properties of Stylus Pen Applied to Capacitive Touch Panel
+AU  - Lee, Seong Eui
+AU  - Lee, Jae Yun
+AU  - Ryu, Si Hong
+AU  - Sung, Min Ho
+PY  - 2012
+JO  - Journal of Korean Institute of Electrical and Electronic Materials Engineers
+DO  - 10.4313/jkem.2012.25.8.651
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.4313/jkem.2012.25.8.651
+L1  - https://koreascience.or.kr/article/JAKO201225067514827.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Multimodal magnetoactive elastomers for magnetic and touch sensing with stylus functionality
+AU  - Sekertekin, Yeter
+PY  - 2026
+JO  - AIP Advances
+DO  - 10.1063/9.0001025
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1063/9.0001025
+ER  - 
+
+TY  - CHAP
+TI  - Sub-Saharan Teacher STEM Professional Development with Digital Ink: Follow-Up (Sub-Saharan Pen-Based Computing Follow-Up)
+AU  - Hamilton, Eric
+AU  - Kapenda, Loide
+AU  - Miranda, Helena
+AU  - Ngololo, Elizabeth
+PY  - 2019
+JO  - Human–Computer Interaction Series
+DO  - 10.1007/978-3-030-17398-2_4
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/978-3-030-17398-2_4
+L1  - https://repository.unam.edu.na/bitstream/11070/3050/2/Hamilton_sub-saharan.pdf
+ER  - 
+
+TY  - CHAP
+TI  - Personalizing Student Learning and Enhancing Peer-to-Peer Networks Through the Pen-Based MyEduDecks Application
+AU  - Shrivastava, Parv
+AU  - Jukalkar, Prateek
+AU  - Owens, Aileen
+PY  - 2019
+JO  - Human–Computer Interaction Series
+DO  - 10.1007/978-3-030-17398-2_10
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/978-3-030-17398-2_10
+L1  - https://link.springer.com/content/pdf/10.1007/978-3-030-17398-2_10.pdf
+ER  - 
+
+TY  - CONF
+TI  - Touch-typing with a stylus
+AU  - Goldberg, David
+AU  - Richardson, Cate
+PY  - 1993
+T2  - Proceedings of the SIGCHI conference on Human factors in computing systems - CHI '93
+DO  - 10.1145/169059.169093
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/169059.169093
+ER  - 
+
+TY  - JOUR
+TI  - Character Reading via Stylus Reproducing Normal Handwriting Motion
+AU  - Hasegawa, Keisuke
+AU  - Sakurai, Tatsuma
+AU  - Makino, Yasutoshi
+AU  - Shinoda, Hiroyuki
+PY  - 2016
+JO  - IEEE Transactions on Haptics
+DO  - 10.1109/toh.2016.2517625
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/toh.2016.2517625
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting posture and manual motor asymmetry in sinistrals
+AU  - Parlow, S.E.
+AU  - Kinsbourne, M.
+PY  - 1981
+JO  - Neuropsychologia
+DO  - 10.1016/0028-3932(81)90006-3
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/0028-3932(81)90006-3
+ER  - 
+
+TY  - CHAP
+TI  - Sketching with Digital Pen and Paper
+AU  - Koutamanis, Alexander
+JO  - Computer Aided Architectural Design Futures 2005
+DO  - 10.1007/1-4020-3698-1_30
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/1-4020-3698-1_30
+L1  - https://link.springer.com/content/pdf/10.1007/1-4020-3698-1_30.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Comparative Forensic Examination of Signatures Executed on Paper and Stylus-Based Digital Devices
+AU  - Beniwal, Sanyiam
+AU  - Sharma, Boopesh Kumar
+PY  - 2026
+JO  - Journal of Forensic Medicine and Toxicology
+DO  - 10.48165/jfmt.2025.42.04.26
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.48165/jfmt.2025.42.04.26
+ER  - 
+
+TY  - JOUR
+TI  - Importance of force feedback for following uneven virtual paths with a stylus
+AU  - Fontana, Federico
+AU  - Muzzolini, Francesco
+AU  - Rocchesso, Davide
+PY  - 2022
+JO  - Journal on Multimodal User Interfaces
+DO  - 10.1007/s12193-021-00384-w
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/s12193-021-00384-w
+L1  - https://link.springer.com/content/pdf/10.1007/s12193-021-00384-w.pdf
+ER  - 
+
+TY  - THES
+TI  - The Influence of Flexural Stiffness on the Performance and Preference of Bendable Stylus Interfaces
+AU  - Guerrero, Alfrancis
+DO  - 10.22215/etd/2020-14179
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.22215/etd/2020-14179
+ER  - 
+
+TY  - CONF
+TI  - Stylus user interfaces for manipulating text
+AU  - Goldberg, David
+AU  - Goodisman, Aaron
+PY  - 1991
+T2  - Proceedings of the 4th annual ACM symposium on User interface software and technology - UIST '91
+DO  - 10.1145/120782.120796
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/120782.120796
+ER  - 
+
+TY  - JOUR
+TI  - Development of Haptic Stylus for Manipulating Virtual Objects in Mobile Devices
+AU  - Choi, Dong-Soo
+AU  - Yun, In-Ho
+AU  - Kim, Tae-Hoon
+AU  - Byeon, SangKyu
+AU  - Kim, Sang-Youn
+PY  - 2020
+JO  - Actuators
+DO  - 10.3390/act9020030
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3390/act9020030
+L1  - https://mdpi-res.com/d_attachment/actuators/actuators-09-00030/article_deploy/actuators-09-00030.pdf
+ER  - 
+
+TY  - CONF
+TI  - Perceptual Study of Vibro-Thermal Stimulations Interactions Across the Hand Using a Modular Haptic Stylus
+AU  - Bachini, Lisa
+AU  - Gicquel, Guillaume
+AU  - Marchal, Maud
+PY  - 2026
+T2  - Proceedings of the 2026 ACM Symposium on Applied Perception
+DO  - 10.1145/3821409.3821466
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1145/3821409.3821466
+ER  - 
+
+TY  - JOUR
+TI  - Finger tracing or stylus tracing? Investigating the tracing effect on a computer screen
+AU  - Lin, Lijia
+PY  - 2026
+JO  - Educational technology research and development
+DO  - 10.1007/s11423-026-10714-y
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/s11423-026-10714-y
+L1  - https://link.springer.com/content/pdf/10.1007/s11423-026-10714-y.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Pen tip force and movement based estimation of physical workload in handwriting tasks
+AU  - KURAMOTO, Akisue
+AU  - HIRANAI, Kazuki
+AU  - SEO, Akihiko
+PY  - 2020
+JO  - The Japanese Journal of Ergonomics
+DO  - 10.5100/jje.56.2g1-04
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.5100/jje.56.2g1-04
+L1  - https://www.jstage.jst.go.jp/article/jje/56/Supplement/56_2G1-04/_pdf
+ER  - 
+
+TY  - JOUR
+TI  - The Impact of Digital Interfaces on Graphic Maturity: A Comparative Analysis of Stylus-based vs. Analog Handwriting
+AU  - Naveen, Dr.
+AU  - Vaishali, Dr.
+PY  - 2026
+JO  - International Journal for Research in Applied Science and Engineering Technology
+DO  - 10.22214/ijraset.2026.77543
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.22214/ijraset.2026.77543
+ER  - 
+
+TY  - JOUR
+TI  - Does Primary Students’ Writing Ergonomics Affect Their Handwriting Legibility?
+AU  - AKTAŞ, Nurhan
+PY  - 2023
+JO  - Language Teaching and Educational Research
+DO  - 10.35207/later.1286665
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.35207/later.1286665
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting Optimization System Using Pressure Sensor Array for Touch-type Digital Painting
+AU  - Zhu, Yu
+AU  - Hu, Jiabin
+PY  - 2026
+JO  - Sensors and Materials
+DO  - 10.18494/sam6237
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.18494/sam6237
+L1  - https://sensors.myu-group.co.jp/sm_pdf/SM4400.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Kinematic analysis of handwriting movements and pencil grip patterns in children with low vision
+AU  - Guven, Zeynep
+AU  - Atasavun Uysal, Songul
+PY  - 2022
+JO  - Human Movement Science
+DO  - 10.1016/j.humov.2021.102907
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.humov.2021.102907
+ER  - 
+
+TY  - JOUR
+TI  - Finger Dexterity and Pencil Grasp Patterns as Correlates of Handwriting Proficiency: A School-Based Cross-Sectional Analytical Study
+AU  - Chandrasekaran, Aravind
+AU  - Gajendran, Rajkumar
+PY  - 2026
+JO  - Indian Pediatrics
+DO  - 10.1007/s13312-026-00383-8
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/s13312-026-00383-8
+L1  - https://link.springer.com/content/pdf/10.1007/s13312-026-00383-8.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Analyzing handwriting legibility through hand kinematics.
+AU  - Babushkin, Vahan
+AU  - Alsuradi, Haneen
+AU  - Al-Khalil, Muhamed Osman
+AU  - Eid, Mohamad
+PY  - 2025
+JO  - Front Artif Intell
+DO  - 10.3389/frai.2025.1426455
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3389/frai.2025.1426455
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC11979204.1/PMC11979204.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Analyzing Arabic Handwriting Style through Hand Kinematics.
+AU  - Babushkin, Vahan
+AU  - Alsuradi, Haneen
+AU  - Al-Khalil, Muhamed Osman
+AU  - Eid, Mohamad
+PY  - 2024
+JO  - Sensors (Basel)
+DO  - 10.3390/s24196357
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3390/s24196357
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC11478569.1/PMC11478569.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Benchmarking desktop and mobile handwriting across COTS devices: The e-BioSign biometric database.
+AU  - Tolosana, Ruben
+AU  - Vera-Rodriguez, Ruben
+AU  - Fierrez, Julian
+AU  - Morales, Aythami
+AU  - Ortega-Garcia, Javier
+PY  - 2017
+JO  - PLoS One
+DO  - 10.1371/journal.pone.0176792
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1371/journal.pone.0176792
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC5419513.1/PMC5419513.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - PureMD: a Computerized Patient Record software for direct data entry by physicians using a keyboard-free pen-based portable computer.
+AU  - Lussier, YA
+AU  - Maksud, M
+AU  - Desruisseaux, B
+AU  - Yale, PP
+AU  - St-Arneault, R
+PY  - 1992
+JO  - Proc Annu Symp Comput Appl Med Care
+KW  - 手写笔人因/延伸阅读
+UR  - https://pubmed.ncbi.nlm.nih.gov/1482879/
+ER  - 
+
+TY  - JOUR
+TI  - Functional MRI of Handwriting Tasks: A Study of Healthy Young Adults Interacting with a Novel Touch-Sensitive Tablet.
+AU  - Karimpoor, Mahta
+AU  - Churchill, Nathan W.
+AU  - Tam, Fred
+AU  - Fischer, Corinne E.
+AU  - Schweizer, Tom A.
+AU  - Graham, Simon J.
+PY  - 2018
+JO  - Front Hum Neurosci
+DO  - 10.3389/fnhum.2018.00030
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3389/fnhum.2018.00030
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC5816817.1/PMC5816817.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Discrimination of real and virtual surfaces with sinusoidal and triangular gratings using the fingertip and stylus.
+AU  - Kocsis, Matthew B.
+AU  - Cholewiak, Steven A.
+AU  - Traylor, Ryan M.
+AU  - Adelstein, Bernard D.
+AU  - Daniel Hirleman, E.
+AU  - Tan, Hong Z.
+PY  - 2013
+JO  - IEEE Trans Haptics
+DO  - 10.1109/toh.2012.31
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/toh.2012.31
+L1  - https://engineering.purdue.edu/~hongtan/pubs/PDFfiles/J55_Kocsis_etal_ToH2013.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Tip-of-the-pen: Error profiles and kinematic signatures of orthographic retrieval difficulty in Chinese handwriting
+AU  - Tian, Lili
+AU  - Taleshi, Mansour
+AU  - Saarinen, Timo
+AU  - Vujaklija, Ivan
+AU  - Liljeström, Mia
+PY  - 2026
+DO  - 10.31234/osf.io/fr57u
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.31234/osf.io/fr57u
+ER  - 
+
+TY  - JOUR
+TI  - Literacy training in kindergarten children using pencil, virtual keyboard, or tablet stylus: Writing-medium effects on training-induced event-related potential modulations during letter viewing
+AU  - Hofmann, Carmen
+AU  - Wallner, Stefanie
+AU  - Budde-Spengler, Nora
+AU  - Braunert, Sabrina
+AU  - Arndt, Petra A.
+AU  - Kiefer, Markus
+PY  - 2026
+JO  - Trends Neurosci Educ
+DO  - 10.1016/j.tine.2026.100305
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.tine.2026.100305
+ER  - 
+
+TY  - JOUR
+TI  - Kinematic Features of Handwriting Speed: A Comparative Study of Autistic and Non-Autistic Youth.
+AU  - Orefice, Camilla
+AU  - Cardillo, Ramona
+AU  - D’Antrassi, Pierluigi
+AU  - Mammarella, Irene C.
+PY  - 2026
+JO  - Autism Res
+DO  - 10.1002/aur.70389
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1002/aur.70389
+ER  - 
+
+TY  - JOUR
+TI  - The influence of script type on handwriting in children with dyslexia: a comparison across Cyrillic and Latin scripts
+AU  - Vuković, Bojana
+AU  - Duranović, Mirela
+PY  - 2027
+JO  - J Exp Child Psychol
+DO  - 10.1016/j.jecp.2026.106673
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.jecp.2026.106673
+ER  - 
+
+TY  - JOUR
+TI  - Effects of Spatial Constraint on Bare-Hand Logographic Character Handwriting Performance in Virtual Reality
+AU  - Cheng, Xinru
+AU  - Zhang, Yining
+AU  - Wei, Yushi
+AU  - Jiang, Rui
+AU  - Hansen, Preben
+AU  - Liang, Hai-Ning
+PY  - 2026
+JO  - IEEE Trans Vis Comput Graph
+DO  - 10.1109/tvcg.2026.3747439
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1109/tvcg.2026.3747439
+ER  - 
+
+TY  - JOUR
+TI  - A Preliminary Study of the Immediate Effects of Spherical-Grip and Palmar-Support Handwriting Assistive Devices on Handwriting Kinematics During Numeric Copying in Children with Disabilities.
+AU  - Yun, Seong Ho
+AU  - Eun, Seon-Deok
+PY  - 2026
+JO  - Children (Basel)
+DO  - 10.3390/children13101385
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3390/children13101385
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC13703022.1/PMC13703022.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The effect of handwriting versus iPad writing on cervical alignment and pinch muscle strength among female university students: a cross-sectional study.
+AU  - Abd-Eltawab, Amany E.
+AU  - Elsherbini, Dalia Mahmoud Abdelmonem
+AU  - Alshammari, Rawabi Obaid
+AU  - Elazab, Khalid M.
+AU  - Ali, Mohamed A. M.
+AU  - Chaudhary, Anis Ahmad
+AU  - Al-Serwi, Rasha Hamed
+AU  - Shukry, Mustafa
+AU  - Abdelrahman, Mohamed Mahmoud Abdelfattah
+PY  - 2026
+JO  - BMC Musculoskelet Disord
+DO  - 10.1186/s12891-026-09933-4
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1186/s12891-026-09933-4
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC13335136.1/PMC13335136.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Which wins the race in French adult handwriting styles: cursive or script?
+AU  - Lirola, Rose-Marie
+AU  - Florence, Bara
+AU  - Paubel, Pierre-Vincent
+AU  - Guillet, Fanny
+AU  - Aline, FREY
+AU  - Gilhodes, Jean-Claude
+AU  - Velay, Jean-Luc
+AU  - Danna, Jérémy
+PY  - 2026
+DO  - 10.31234/osf.io/gdkjn_v1
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.31234/osf.io/gdkjn_v1
+ER  - 
+
+TY  - JOUR
+TI  - Drawing and handwriting dataset of Czech children with and without graphomotor disabilities
+AU  - Zvončáková, Katarína (Šafárová)
+AU  - Mekyska, Jiri
+AU  - Klocek, Adam
+AU  - Mucha, Ján
+AU  - Neprašová, Kateřina
+AU  - Ladislav, Richard
+PY  - 2026
+DO  - 10.31234/osf.io/t37cg_v1
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.31234/osf.io/t37cg_v1
+ER  - 
+
+TY  - JOUR
+TI  - Functional properties of the handwriting brain network: Effects of motor sequence and spatial adaptation constraints
+AU  - Véron-Delor, Lauriane
+AU  - Longcamp, Marieke
+AU  - Anton, Jean-Luc
+AU  - Nazarian, Bruno
+AU  - Sein, Julien
+AU  - Lemos, Kylian
+AU  - Habib, Michel
+AU  - Pinto, Serge
+AU  - Danna, Jérémy
+PY  - 2026
+JO  - Cortex
+DO  - 10.1016/j.cortex.2026.04.004
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.cortex.2026.04.004
+ER  - 
+
+TY  - JOUR
+TI  - How fast is fluent handwriting?
+AU  - Dziedzic, Tomasz
+AU  - Yilmaz, Aysegul Sen
+AU  - Szafrańska, Anna
+PY  - 2026
+JO  - Forensic Sci Int
+DO  - 10.1016/j.forsciint.2026.112896
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.forsciint.2026.112896
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting speed in left-handed children with right-sided neonatal brachial plexus palsy.
+AU  - De Pauw, Rani
+AU  - Tack, Laura
+AU  - Van Bladel, Anke
+AU  - Van der Looven, Ruth
+PY  - 2026
+JO  - Dev Med Child Neurol
+DO  - 10.1111/dmcn.70247
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1111/dmcn.70247
+L1  - https://biblio.ugent.be/publication/01KN25MXCS36DKP05YHTF97B59/file/01KNP6XQHSR836F4CWHVP1N94D.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Factors Affecting the Clarity of Nondominant Handwriting Versus Dominant Handwriting.
+AU  - Trotman, Andrew
+AU  - Tyler, Matt
+AU  - McAlister, Hayden
+AU  - Button, Chris
+AU  - Szymanski, Lech
+PY  - 2026
+JO  - J R Soc N Z
+DO  - 10.1002/snz2.70000
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1002/snz2.70000
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC12965008.1/PMC12965008.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The Development and Psychometric Properties of the Handwriting Assessment Tool for Primary School Students.
+AU  - Boonsirirot, Apichaya
+AU  - Chaimaha, Napalai
+AU  - Lersilp, Suchitporn
+PY  - 2025
+JO  - Occup Ther Health Care
+DO  - 10.1080/07380577.2025.2585829
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1080/07380577.2025.2585829
+ER  - 
+
+TY  - JOUR
+TI  - Comparing Sentence Observation Ratios During Reading and Writing in Japanese Students with Handwriting Difficulties.
+AU  - Omori, Mikimasa
+PY  - 2025
+JO  - J Vis Exp
+DO  - 10.3791/69228
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3791/69228
+ER  - 
+
+TY  - JOUR
+TI  - Temporal Characteristics of Handwriting in Children With Dyslexia in Transparent Orthography.
+AU  - Duranovic, Mirela
+AU  - Vukovic, Bojana
+PY  - 2025
+JO  - Dyslexia
+DO  - 10.1002/dys.70012
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1002/dys.70012
+ER  - 
+
+TY  - JOUR
+TI  - Multimodal Czech online handwriting and cognitive data from children with and without handwriting disabilities
+AU  - Zvončáková, Katarína (Šafárová)
+AU  - Mekyska, Jiri
+AU  - Klocek, Adam
+AU  - Mucha, Jan
+AU  - Galaz, Zoltan
+PY  - 2026
+DO  - 10.31234/osf.io/8t35e_v2
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.31234/osf.io/8t35e_v2
+ER  - 
+
+TY  - JOUR
+TI  - Screener of Handwriting Proficiency: Student Performance and Expectations from Kindergarten Through Fifth Grade
+AU  - Donica, Denise K.
+AU  - Vos, Paul
+PY  - 2026
+JO  - Occup Ther Health Care
+DO  - 10.1080/07380577.2026.2637667
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1080/07380577.2026.2637667
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting Challenges in Autistic Children: A Comparative Study of Legibility and Character Processing in Logographic Chinese Writing.
+AU  - Weng, Zhi-Chi
+AU  - Chang, Jung-Chi
+AU  - Chen, Hao-Ling
+AU  - Wang, Tien-Ni
+PY  - 2026
+JO  - J Autism Dev Disord
+DO  - 10.1007/s10803-026-07288-2
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/s10803-026-07288-2
+L1  - https://link.springer.com/content/pdf/10.1007/s10803-026-07288-2.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting to Digital Text Translation Using a Self-Powered Triboelectricity-Induced Piezoelectric Writing Pad through a Deep Learning Algorithm.
+AU  - Chowdhury, Shubhraja
+AU  - Hoque, Nur A.
+AU  - Ali, Asfak
+AU  - Ahammed, Tanbir
+AU  - Bera, Arnab
+AU  - Sk, Md Yousuf
+AU  - Chaudhuri, Sheli Sinha
+AU  - Acharya, Somobrata
+PY  - 2026
+JO  - ACS Appl Mater Interfaces
+DO  - 10.1021/acsami.5c22477
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1021/acsami.5c22477
+ER  - 
+
+TY  - JOUR
+TI  - A Geometric-Based Handwriting Intervention (GBHI) for Chinese Handwriting: Development, Feasibility, and Pilot Findings.
+AU  - Howe, Tsu-Hsin
+AU  - Pong, Jia Le
+AU  - Weng, Zhi-Chi
+AU  - Chen, Hao-Ling
+AU  - Wang, Tien-Ni
+PY  - 2026
+JO  - Hong Kong J Occup Ther
+DO  - 10.1177/15691861251357339
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1177/15691861251357339
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC12484060.2/PMC12484060.2.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting difficulties in children with dyslexia: Poorer legibility in dictation and alphabet tasks, slowness in the alphabet task.
+AU  - Van Heuverswyn, Elise
+AU  - Gosse, Claire
+AU  - Van Reybroeck, Marie
+PY  - 2024
+JO  - Dyslexia
+DO  - 10.1002/dys.1767
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1002/dys.1767
+ER  - 
+
+TY  - JOUR
+TI  - The internal structure of handwriting proficiency in beginning writers.
+AU  - Truxius, Lidia
+AU  - Maurer, Michelle N.
+AU  - Sägesser Wyss, Judith
+AU  - Roebers, Claudia M.
+PY  - 2024
+JO  - PLoS One
+DO  - 10.1371/journal.pone.0296096
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1371/journal.pone.0296096
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC10769097.1/PMC10769097.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting Evaluation Using Deep Learning with SensoGrip.
+AU  - Bublin, Mugdim
+AU  - Werner, Franz
+AU  - Kerschbaumer, Andrea
+AU  - Korak, Gernot
+AU  - Geyer, Sebastian
+AU  - Rettinger, Lena
+AU  - Schönthaler, Erna
+AU  - Schmid-Kietreiber, Matthias
+PY  - 2023
+JO  - Sensors (Basel)
+DO  - 10.3390/s23115215
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3390/s23115215
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC10255959.1/PMC10255959.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Handwriting processes when spelling morphologically complex words in children with and without Developmental Language Disorder.
+AU  - Critten, Sarah
+AU  - Connelly, Vincent
+AU  - Dockrell, Julie E.
+AU  - Mundy, Ian R.
+AU  - O’Rourke, Lynsey
+AU  - Callaghan, Laura
+AU  - Walter, Kirsty
+PY  - 2023
+JO  - Front Psychol
+DO  - 10.3389/fpsyg.2023.1112462
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3389/fpsyg.2023.1112462
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC10243193.1/PMC10243193.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Assessment of children's writing features: A pilot method study of pen-grip kinetics and writing surface pressure
+AU  - Hochhauser, Michal
+AU  - Wagner, Michael
+AU  - Shvalb, Nir
+PY  - 2023
+JO  - Assist Technol
+DO  - 10.1080/10400435.2021.1956640
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1080/10400435.2021.1956640
+ER  - 
+
+TY  - JOUR
+TI  - Enhancing Handwriting Performance of Children with Developmental Coordination Disorder (DCD) Using Computerized Visual Feedback.
+AU  - Bartov, Rachel
+AU  - Wagner, Michael
+AU  - Shvalb, Nir
+AU  - Hochhauser, Michal
+PY  - 2023
+JO  - Children (Basel)
+DO  - 10.3390/children10091534
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3390/children10091534
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC10529407.1/PMC10529407.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Advantage of Handwriting Over Typing on Learning Words: Evidence From an N400 Event-Related Potential Index.
+AU  - Ihara, Aya S.
+AU  - Nakajima, Kae
+AU  - Kake, Akiyuki
+AU  - Ishimaru, Kizuku
+AU  - Osugi, Kiyoyuki
+AU  - Naruse, Yasushi
+PY  - 2021
+JO  - Front Hum Neurosci
+DO  - 10.3389/fnhum.2021.679191
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3389/fnhum.2021.679191
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC8222525.1/PMC8222525.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Proximal and distal movement patterns during a graphomotor task in typically developing children and children with handwriting problems.
+AU  - Steinhart, Shoshana
+AU  - Weiss, Patrice L.
+AU  - Friedman, Jason
+PY  - 2021
+JO  - J Neuroeng Rehabil
+DO  - 10.1186/s12984-021-00970-9
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1186/s12984-021-00970-9
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC8690895.1/PMC8690895.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Motor and cognitive determinants of L2 handwriting fluency and legibility in 10-12-year-old girls: a cross-sectional study.
+AU  - Frikha, Mohamed
+AU  - Alsalman, Zainab Ali
+AU  - Chlif, Mehdi
+PY  - 2026
+JO  - Front Psychol
+DO  - 10.3389/fpsyg.2026.1757652
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.3389/fpsyg.2026.1757652
+L1  - https://pmc-oa-opendata.s3.amazonaws.com/PMC13149070.1/PMC13149070.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Relationship Between Chinese Character Conformational Features and the Legibility of Handwritten Chinese Characters for CFL Beginners.
+AU  - Lai, Yun
+AU  - Zhang, Xiwen
+AU  - Fan, Zixiang
+PY  - 2025
+JO  - J Psycholinguist Res
+DO  - 10.1007/s10936-025-10169-x
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1007/s10936-025-10169-x
+L1  - https://link.springer.com/content/pdf/10.1007/s10936-025-10169-x.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The impact of handwriting and typing practice in children's letter and word learning: Implications for literacy development
+AU  - Ibaibarriaga, Gorka
+AU  - Acha, Joana
+AU  - Perea, Manuel
+PY  - 2025
+JO  - J Exp Child Psychol
+DO  - 10.1016/j.jecp.2025.106195
+KW  - 手写笔人因/延伸阅读
+UR  - https://doi.org/10.1016/j.jecp.2025.106195
+L1  - https://www.uv.es/mperea/HandwritingJECP.pdf
+ER  - 
+
