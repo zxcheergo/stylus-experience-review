@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="268" viewBox="0 0 800 268" role="img" aria-labelledby="oppo-loop-title oppo-loop-desc" lang="zh-CN">
+  <title id="oppo-loop-title">平板手写笔体验的作用路径与动作反馈</title>
+  <desc id="oppo-loop-desc">从笔尖、表面和系统输出，到触感、声音和墨迹线索，再到动作调节。书写者可以借这些线索调整笔压、倾角和速度，进而改变下一刻的输入。分别衡量任务表现与主观体验，再观察不同情境中的选择。用户经验、任务类型与使用时长是解释这些关系的条件。</desc>
+  <defs>
+    <marker id="oppo-loop-tip" viewBox="0 0 8 8" refX="6.8" refY="4" markerWidth="6" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#33565c"/>
+    </marker>
+    <marker id="oppo-loop-back" viewBox="0 0 8 8" refX="6.8" refY="4" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#00776b"/>
+    </marker>
+    <style>
+      .oppo-loop text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; text-anchor: middle; fill: #16373e; }
+      .oppo-loop .oppo-title { font-size: 17px; font-weight: 650; }
+      .oppo-loop .oppo-detail { font-size: 14.5px; }
+      .oppo-loop .oppo-shape { fill: #fff; stroke: #91aaab; stroke-width: 1.15; }
+      .oppo-loop .oppo-path { fill: none; stroke: #33565c; stroke-width: 1.8; marker-end: url(#oppo-loop-tip); }
+    </style>
+  </defs>
+  <g class="oppo-loop">
+    <rect x="0" y="0" width="800" height="268" rx="13" fill="#f7faf9"/>
+    <path d="M83 81 V65 H720 V81 M242 65 V81 M398 65 V81 M560 65 V81" stroke="#67898a" stroke-dasharray="3.5 3.5" fill="none"/>
+    <rect x="185" y="13" width="430" height="42" rx="8" fill="#e7f0ee" stroke="#b9ccca"/>
+    <text x="400" y="40" style="font-size:16px;font-weight:580">调节条件　用户经验 · 任务类型 · 使用时长</text>
+    <path d="M400 55 V65" fill="none" stroke="#67898a" stroke-dasharray="3.5 3.5"/>
+
+    <rect class="oppo-shape" x="12" y="84" width="144" height="113" rx="9"/>
+    <text class="oppo-title" x="84" y="114">接触与系统输入</text>
+    <text class="oppo-detail" x="84" y="145">笔尖与表面</text>
+    <text class="oppo-detail" x="84" y="169">声振输出、渲染</text>
+
+    <path class="oppo-path" d="M158 140 H171"/>
+    <rect class="oppo-shape" x="175" y="84" width="136" height="113" rx="9"/>
+    <text class="oppo-title" x="243" y="114">可感知线索</text>
+    <text class="oppo-detail" x="243" y="145">粗糙感、书写声</text>
+    <text class="oppo-detail" x="243" y="169">笔尖与墨迹位置</text>
+
+    <path class="oppo-path" d="M313 140 H326"/>
+    <rect class="oppo-shape" x="330" y="84" width="136" height="113" rx="9"/>
+    <text class="oppo-title" x="398" y="114">动作调节</text>
+    <text class="oppo-detail" x="398" y="145">调整笔压、倾角</text>
+    <text class="oppo-detail" x="398" y="169">改变运笔速度</text>
+
+    <path class="oppo-path" d="M468 140 H481"/>
+    <rect x="485" y="84" width="149" height="113" rx="9" fill="#e8f3f0" stroke="#80a69f" stroke-width="1.15"/>
+    <text class="oppo-title" x="559.5" y="107">任务表现</text>
+    <text class="oppo-detail" x="559.5" y="129">用时、误差、漏笔</text>
+    <path d="M497 140 H622" stroke="#aac4bc"/>
+    <text class="oppo-title" x="559.5" y="162">主观体验</text>
+    <text class="oppo-detail" x="559.5" y="184">舒适、真实、可控</text>
+
+    <path class="oppo-path" d="M636 140 H649"/>
+    <rect class="oppo-shape" x="653" y="84" width="135" height="113" rx="9"/>
+    <text class="oppo-title" x="720.5" y="114">情境下的选择</text>
+    <text class="oppo-detail" x="720.5" y="145">偏好哪支笔</text>
+    <text class="oppo-detail" x="720.5" y="169">何时用它</text>
+
+    <path d="M398 198 V215 Q398 222 391 222 H91 Q84 222 84 215 V200" fill="none" stroke="#00776b" stroke-width="1.75" marker-end="url(#oppo-loop-back)"/>
+    <text x="242" y="248" style="font-size:15px;fill:#005f56;font-weight:560">动作反馈改变下一刻的接触与输入</text>
+  </g>
+</svg>
